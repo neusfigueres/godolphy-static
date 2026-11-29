@@ -29,10 +29,14 @@ CHIP = '<a href="{href}" style="display:inline-block;padding:10px 18px;border-ra
 PRO_MAX = 'Incluido en los planes Pro y Max, y en la prueba gratuita.'
 
 
-def img(src, alt, mobile=False):
+def img(src, alt, mobile=False, mobile_src=None):
+    """Captura de la funcionalidad. Clic → se amplía (lightbox). mobile_src: versión para pantallas estrechas."""
     w = 'max-width:340px;' if mobile else ''
-    return (f'<div class="feat-img" style="padding:24px;min-height:0;"><img src="{src}" alt="{html.escape(alt)}" loading="lazy" '
-            f'style="width:100%;{w}height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(2,2,30,.12);background:#fff;" /></div>')
+    tag = (f'<img class="zoomable" src="{src}" data-full="{src}" alt="{html.escape(alt)}" loading="lazy" '
+           f'style="width:100%;{w}height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(2,2,30,.12);background:#fff;cursor:zoom-in;" />')
+    if mobile_src:
+        tag = f'<picture><source media="(max-width:600px)" srcset="{mobile_src}" />{tag}</picture>'
+    return f'<div class="feat-img" style="padding:24px;min-height:0;">{tag}</div>'
 
 
 def roles_card():
@@ -341,6 +345,15 @@ PAGES = [
     links=[('/ayuda/usuarios-y-permisos/', 'Usuarios y permisos'), ('/ayuda/recepcionista/', 'Invitar a una recepcionista'), ('/ayuda/acceso-de-las-profesionales/', 'Qué ve una profesional')]),
 ]
 
+LIGHTBOX = ('<style>.zoom-ov{position:fixed;inset:0;background:rgba(2,2,30,.88);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out;overflow:auto;}'
+            '.zoom-ov.open{display:flex;}.zoom-ov img{max-width:100%;max-height:100%;border-radius:10px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.4);}'
+            '.zoom-ov .zoom-x{position:fixed;top:14px;right:18px;color:#fff;font-size:34px;line-height:1;background:none;border:0;cursor:pointer;}'
+            '@media(max-width:600px){.feat-img{padding:12px !important;}.zoom-ov{padding:8px;}}</style>'
+            '<div class="zoom-ov" id="zoomOv" role="dialog" aria-modal="true" aria-label="Imagen ampliada"><button class="zoom-x" aria-label="Cerrar">&times;</button><img alt="" /></div>'
+            '<script>(function(){var ov=document.getElementById("zoomOv"),im=ov.querySelector("img");'
+            'document.querySelectorAll("img.zoomable").forEach(function(e){e.addEventListener("click",function(){im.src=e.getAttribute("data-full")||e.currentSrc||e.src;im.alt=e.alt;ov.classList.add("open");document.body.style.overflow="hidden";});});'
+            'function c(){ov.classList.remove("open");document.body.style.overflow="";}ov.addEventListener("click",c);document.addEventListener("keydown",function(k){if(k.key==="Escape")c();});})();</script>')
+
 
 def faq_block(faq):
     items = []
@@ -388,6 +401,7 @@ def main_html(p):
 </section>
 
 {faq_block(p['faq'])}
+{LIGHTBOX}
 
 <section style="background:#fff;padding:20px 40px 90px;"><div style="max-width:780px;margin:0 auto;">
   <h2 class="font-gabarito" style="font-size:26px;color:#02021e;margin:0 0 20px;">Sigue leyendo</h2>

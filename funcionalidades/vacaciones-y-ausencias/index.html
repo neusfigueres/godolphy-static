@@ -156,7 +156,7 @@ function toggleMobileNav(){
       <h2>Marca los días y listo.</h2>
       <p>Vacaciones, baja, permiso o un día libre: eliges las fechas y, desde ese momento, nadie puede reservar con esa persona.</p>
     </div>
-    <div class="feat-img" style="padding:24px;min-height:0;"><img src="/ayuda/img/ausencias-anadir.jpg" alt="Añadir una ausencia" loading="lazy" style="width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(2,2,30,.12);background:#fff;" /></div>
+    <div class="feat-img" style="padding:24px;min-height:0;"><img class="zoomable" src="/ayuda/img/ausencias-anadir.jpg" data-full="/ayuda/img/ausencias-anadir.jpg" alt="Añadir una ausencia" loading="lazy" style="width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(2,2,30,.12);background:#fff;cursor:zoom-in;" /></div>
   </div>
 </section>
 <section class="feat-section alt">
@@ -165,7 +165,7 @@ function toggleMobileNav(){
       <h2>Las citas afectadas, resueltas.</h2>
       <p>Si ya tenía citas, Godolphy te las enseña. Pásalas a otra persona libre a la misma hora, con el mismo precio, o envía un enlace por email y WhatsApp.</p><p>Con el enlace, cada cliente elige otra persona, otro día u hora, o cancela sin coste. Si no responde, 24 horas antes Godolphy la pasa a quien esté libre o la cancela y lo devuelve todo.</p>
     </div>
-    <div class="feat-img" style="padding:24px;min-height:0;"><img src="/ayuda/img/ausencias-citas-afectadas.jpg" alt="Citas afectadas por una ausencia" loading="lazy" style="width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(2,2,30,.12);background:#fff;" /></div>
+    <div class="feat-img" style="padding:24px;min-height:0;"><img class="zoomable" src="/ayuda/img/ausencias-citas-afectadas.jpg" data-full="/ayuda/img/ausencias-citas-afectadas.jpg" alt="Citas afectadas por una ausencia" loading="lazy" style="width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(2,2,30,.12);background:#fff;cursor:zoom-in;" /></div>
   </div>
 </section>
 <section class="feat-section">
@@ -174,7 +174,7 @@ function toggleMobileNav(){
       <h2>Y si alguien deja el equipo.</h2>
       <p>Antes de desactivar su ficha, Godolphy te pide decidir qué pasa con sus citas futuras. Después, puedes enviar un email a su clientela habitual para que siga reservando con el resto del equipo.</p>
     </div>
-    <div class="feat-img" style="padding:24px;min-height:0;"><img src="/ayuda/img/desactivar-citas-pendientes.jpg" alt="Desactivar a una persona del equipo" loading="lazy" style="width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(2,2,30,.12);background:#fff;" /></div>
+    <div class="feat-img" style="padding:24px;min-height:0;"><img class="zoomable" src="/ayuda/img/desactivar-citas-pendientes.jpg" data-full="/ayuda/img/desactivar-citas-pendientes.jpg" alt="Desactivar a una persona del equipo" loading="lazy" style="width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(2,2,30,.12);background:#fff;cursor:zoom-in;" /></div>
   </div>
 </section>
 
@@ -193,6 +193,7 @@ function toggleMobileNav(){
 <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">¿Qué pasa con las citas ya cobradas?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Lo pagado online y los bonos se devuelven solos. Si se cancela una cita cobrada en el salón, te avisamos por email para que devuelvas el importe.</p></div></div>
 </div></section>
 <script>function toggleFaq(btn){var body=btn.nextElementSibling;var icon=btn.querySelector(".faq-icon");body.classList.toggle("open");icon.classList.toggle("open");}</script>
+<style>.zoom-ov{position:fixed;inset:0;background:rgba(2,2,30,.88);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out;overflow:auto;}.zoom-ov.open{display:flex;}.zoom-ov img{max-width:100%;max-height:100%;border-radius:10px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.4);}.zoom-ov .zoom-x{position:fixed;top:14px;right:18px;color:#fff;font-size:34px;line-height:1;background:none;border:0;cursor:pointer;}@media(max-width:600px){.feat-img{padding:12px !important;}.zoom-ov{padding:8px;}}</style><div class="zoom-ov" id="zoomOv" role="dialog" aria-modal="true" aria-label="Imagen ampliada"><button class="zoom-x" aria-label="Cerrar">&times;</button><img alt="" /></div><script>(function(){var ov=document.getElementById("zoomOv"),im=ov.querySelector("img");document.querySelectorAll("img.zoomable").forEach(function(e){e.addEventListener("click",function(){im.src=e.getAttribute("data-full")||e.currentSrc||e.src;im.alt=e.alt;ov.classList.add("open");document.body.style.overflow="hidden";});});function c(){ov.classList.remove("open");document.body.style.overflow="";}ov.addEventListener("click",c);document.addEventListener("keydown",function(k){if(k.key==="Escape")c();});})();</script>
 
 <section style="background:#fff;padding:20px 40px 90px;"><div style="max-width:780px;margin:0 auto;">
   <h2 class="font-gabarito" style="font-size:26px;color:#02021e;margin:0 0 20px;">Sigue leyendo</h2>
