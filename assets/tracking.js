@@ -120,7 +120,7 @@
   document.addEventListener('click', handOver, true);
   document.addEventListener('auxclick', handOver, true);
 
-  // ── Lead: alta en la lista de espera ──
+  // ── Lead: envío de un formulario (plantillas, guías…). Antes se llamaba waitlist_submitted ──
   window.gdTrackLead = function (extra) {
     var props = extra || {}, u = window.gdGetUtm();
     UTM_KEYS.forEach(function (k) { if (u[k]) props[k] = u[k]; });
@@ -141,7 +141,7 @@
       else fetch('/api/capi', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: body, keepalive: true });
     } catch (e) {}
     try { if (window.ttq) ttq.track('SubmitForm', props); } catch (e) {}
-    try { if (window.posthog) posthog.capture('waitlist_submitted', props); } catch (e) {}
+    try { if (window.posthog) posthog.capture('lead_submitted', props); } catch (e) {}
   };
 
   // ── Banner (guía AEPD: aceptar y rechazar al mismo nivel y tamaño, sin cookie wall) ──
