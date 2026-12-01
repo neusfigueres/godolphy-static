@@ -360,7 +360,7 @@ function toggleMobileNav(){
   </div>
 
   <script>
-  // Alta → ActiveCampaign, formulario 11 "excel facturación plantilla 2" (lista "Inbound - descarga contenidos")
+  // Alta → API de Godolphy (/public/leads, formulario «plantilla-facturacion»). Antes: ActiveCampaign formulario 11.
   function plantillaDone(){
     document.getElementById('plantilla-form-wrapper').style.display='none';
     document.getElementById('plantilla-thanks').style.display='block';
@@ -374,10 +374,6 @@ function toggleMobileNav(){
     if(!el){ el=document.createElement('p'); el.id='pf-error'; el.style.cssText='color:#dc2626;font-size:13px;text-align:center;margin:8px 0 0;'; btn.parentNode.insertBefore(el,btn.nextSibling); }
     el.textContent=message||'Ha ocurrido un error. Inténtalo de nuevo.';
   };
-  // Campos de ActiveCampaign (formulario 11)
-  var AC_PHONE_PARAM='phone';          // teléfono (campo estándar de contacto)
-  var AC_WA_CONSENT_FIELD='19';        // «Consentimiento WhatsApp» (texto Sí/No)
-  var AC_WA_DATE_FIELD='20';           // «Fecha consentimiento WhatsApp» (AAAA-MM-DD), solo si acepta
   // Normaliza y valida el WhatsApp: devuelve "+34600111222" o '' si no es válido.
   function pfNormPhone(v){
     var d=String(v||'').replace(/[^\d+]/g,'');
@@ -404,20 +400,29 @@ function toggleMobileNav(){
     var waOk=document.getElementById('pf-wa-consent').checked;
     btn.disabled=true;
     btn.textContent='Enviando...';
-    var q=new URLSearchParams();
-    q.append('u','11'); q.append('f','11'); q.append('s',''); q.append('c','0'); q.append('m','0'); q.append('act','sub'); q.append('v','2');
-    q.append('firstname',document.getElementById('pf-nombre').value.trim());
-    q.append('email',document.getElementById('pf-email').value.trim());
-    q.append(AC_PHONE_PARAM,phone);
-    if(AC_WA_CONSENT_FIELD) q.append('field['+AC_WA_CONSENT_FIELD+']', waOk?'Sí':'No');
-    if(waOk && AC_WA_DATE_FIELD) q.append('field['+AC_WA_DATE_FIELD+']', new Date().toISOString().slice(0,10));
+    var labelTxt=function(id){ var l=document.querySelector('label[for='+id+']'); return l?l.textContent.replace(/\s+/g,' ').trim():''; };
+    var consentText=labelTxt('pf-consent')+(waOk?' | '+labelTxt('pf-wa-consent'):'');
     var utm=window.gdGetUtm?window.gdGetUtm():{};
-    [['14','utm_source'],['15','utm_medium'],['16','utm_campaign'],['17','utm_content'],['18','utm_term']].forEach(function(x){ if(utm[x[1]]) q.append('field['+x[0]+']',utm[x[1]]); });
-    q.append('jsonp','true');
-    var sc=document.createElement('script');
-    sc.src='https://godolphy.activehosted.com/proc.php?'+q.toString();
-    document.head.appendChild(sc);
-    setTimeout(function(){ if(document.getElementById('plantilla-thanks').style.display!=='block' && !document.getElementById('pf-error')) plantillaDone(); },6000);
+    fetch('https://api.godolphy.com/public/leads',{
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        form:'plantilla-facturacion',
+        nombre:document.getElementById('pf-nombre').value.trim(),
+        email:document.getElementById('pf-email').value.trim(),
+        telefono:phone,
+        privacy_accepted:document.getElementById('pf-consent').checked,
+        whatsapp_consent:waOk,
+        consent_text:consentText,
+        page_url:location.href.split('#')[0],
+        utm:{utm_source:utm.utm_source||'',utm_medium:utm.utm_medium||'',utm_campaign:utm.utm_campaign||'',utm_content:utm.utm_content||'',utm_term:utm.utm_term||''},
+        website:document.getElementById('pf-website').value
+      })
+    }).then(function(r){
+      if(r.ok){ plantillaDone(); return; }
+      return r.json().catch(function(){return {};}).then(function(d){
+        window._show_error(null, d&&d.code==='invalid_email' ? 'Revisa el email, parece que no es correcto.' : (d&&d.code==='rate_limited' ? 'Demasiados intentos. Prueba de nuevo en un rato.' : 'Ha ocurrido un error. Inténtalo de nuevo.'));
+      });
+    }).catch(function(){ window._show_error(null,'No hemos podido conectar. Revisa tu conexión e inténtalo de nuevo.'); });
     return false;
   }
   </script>
