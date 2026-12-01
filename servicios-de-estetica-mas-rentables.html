@@ -236,13 +236,14 @@ function toggleMobileNav(){
     <script>
     function calcDone(){document.getElementById('calc-form-wrapper').style.display='none';document.getElementById('calc-thanks').style.display='block';if(!window._gdCalcSent&&window.gdTrackLead){window._gdCalcSent=true;window.gdTrackLead({form:'calculadora-precios'});}}
     function handleCalcSubmit(e){e.preventDefault();var b=document.getElementById('cf-submit');if(b.disabled)return false;if(document.getElementById('cf-website').value){calcDone();return false;}
-      b.disabled=true;b.textContent='Enviando...';var q=new URLSearchParams();
-      q.append('u','21');q.append('f','21');q.append('s','');q.append('c','0');q.append('m','0');q.append('act','sub');q.append('v','2');
-      q.append('firstname',document.getElementById('cf-nombre').value.trim());q.append('email',document.getElementById('cf-email').value.trim());
-      var utm=window.gdGetUtm?window.gdGetUtm():{};[['14','utm_source'],['15','utm_medium'],['16','utm_campaign'],['17','utm_content'],['18','utm_term']].forEach(function(x){if(utm[x[1]])q.append('field['+x[0]+']',utm[x[1]]);});
-      q.append('jsonp','true');window._show_thank_you=function(){calcDone();};window._show_error=function(id,m){b.disabled=false;b.textContent='Descargar la calculadora';alert(m||'Ha ocurrido un error. Inténtalo de nuevo.');};
-      var sc=document.createElement('script');sc.src='https://godolphy.activehosted.com/proc.php?'+q.toString();document.head.appendChild(sc);
-      setTimeout(function(){if(document.getElementById('calc-thanks').style.display!=='block')calcDone();},6000);return false;}
+      b.disabled=true;b.textContent='Enviando...';
+      var showErr=function(m){b.disabled=false;b.textContent='Descargar la calculadora';var el=document.getElementById('cf-error');if(!el){el=document.createElement('p');el.id='cf-error';el.style.cssText='color:#dc2626;font-size:13px;margin:4px 0 0;';b.parentNode.appendChild(el);}el.textContent=m||'Ha ocurrido un error. Inténtalo de nuevo.';};
+      var utm=window.gdGetUtm?window.gdGetUtm():{};var lbl=document.getElementById('cf-consent').parentNode.textContent.replace(/\s+/g,' ').trim();
+      // Alta → API de Godolphy (/public/leads). Antes: ActiveCampaign formulario 21.
+      fetch('https://api.godolphy.com/public/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({form:'servicios-mas-rentables',nombre:document.getElementById('cf-nombre').value.trim(),email:document.getElementById('cf-email').value.trim(),privacy_accepted:document.getElementById('cf-consent').checked,consent_text:lbl,page_url:location.href.split('#')[0],utm:{utm_source:utm.utm_source||'',utm_medium:utm.utm_medium||'',utm_campaign:utm.utm_campaign||'',utm_content:utm.utm_content||'',utm_term:utm.utm_term||''},website:document.getElementById('cf-website').value})})
+        .then(function(r){if(r.ok){calcDone();return;}return r.json().catch(function(){return {};}).then(function(d){showErr(d&&d.code==='invalid_email'?'Revisa el email, parece que no es correcto.':(d&&d.code==='rate_limited'?'Demasiados intentos. Prueba de nuevo en un rato.':null));});})
+        .catch(function(){showErr('No hemos podido conectar. Revisa tu conexión e inténtalo de nuevo.');});
+      return false;}
     </script>
 
     <h2>Cómo hacer tu propio ranking</h2>

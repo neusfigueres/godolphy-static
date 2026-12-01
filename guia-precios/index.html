@@ -217,7 +217,9 @@
     btn.disabled=true;btn.textContent='Un momento…';
     // El lead queda registrado en la analítica aunque falle el envío
     try{if(window.posthog){posthog.identify(email,{name:nombre});posthog.capture('lead_magnet_submit',{magnet:'guia-precios',marketing_consent:mkt});}}catch(_){}
-    var payload=JSON.stringify({source:'guia-precios',nombre:nombre,email:email,privacy_accepted:true,marketing_consent:mkt});
+    var lbl=function(id){var x=document.getElementById(id);return x&&x.parentNode?x.parentNode.textContent.replace(/\s+/g,' ').trim():'';};
+    var utm=window.gdGetUtm?window.gdGetUtm():{};
+    var payload=JSON.stringify({form:'guia-precios',source:'guia-precios',nombre:nombre,email:email,privacy_accepted:true,marketing_consent:mkt,consent_text:lbl('gp-priv')+(mkt?' | '+lbl('gp-mkt'):''),page_url:location.href.split('#')[0],utm:{utm_source:utm.utm_source||'',utm_medium:utm.utm_medium||'',utm_campaign:utm.utm_campaign||'',utm_content:utm.utm_content||'',utm_term:utm.utm_term||''}});
     function post(url){return fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:payload}).then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!j||!j.download){var e=new Error('http '+r.status);e.status=r.status;throw e;}return j;});});}
     function done(url,saved,how){
       document.getElementById('gp-dl').href=url;
@@ -225,11 +227,12 @@
       try{if(!window._gdLeadSent&&window.gdTrackLead){window._gdLeadSent=true;window.gdTrackLead({form:'guia-precios',email:email});}}catch(_){}
       try{if(window.posthog)posthog.capture(saved?'lead_magnet_signup':'lead_magnet_signup_unsaved',{magnet:'guia-precios',marketing_consent:mkt,via:how});}catch(_){}
     }
-    post('/api/lead')
+    // Alta → API de Godolphy (/public/leads). Antes: /api/lead → ActiveCampaign.
+    post('https://api.godolphy.com/public/leads')
       .then(function(j){done(j.download,j.saved!==false,'api');})
       .catch(function(e){
         if(e&&e.status===400){throw e;}
-        return post('https://dashboard.godolphy.com/api/activecampaign-signup').then(function(j){done(j.download,j.saved!==false,'direct');});
+        return post('/api/lead').then(function(j){done(j.download,j.saved!==false,'direct');});
       })
       .catch(function(e){
         if(e&&e.status===400){showErr('Revisa tu nombre y tu email.');return;}

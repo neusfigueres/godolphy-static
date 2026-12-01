@@ -81,12 +81,18 @@
       if (tel.replace(/\D/g, '').length < 9) { err.textContent = 'Revisa el teléfono.'; return; }
       if (!f.privacy.checked) { err.textContent = 'Tienes que aceptar la política de privacidad.'; return; }
       b.disabled = true; b.textContent = 'Enviando…';
-      fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ source: 'demo-neus', nombre: nombre, email: email, telefono: tel, nombre_negocio: f.nombre_negocio.value.trim(),
-          tipo_negocio: sector, privacy_accepted: true, marketing_consent: f.mkt.checked }) })
+      var utm = window.gdGetUtm ? window.gdGetUtm() : {};
+      var lbl = function (n) { var x = f.querySelector('input[name=' + n + ']'); return x && x.parentNode ? x.parentNode.textContent.replace(/\s+/g, ' ').trim() : ''; };
+      // Alta → API de Godolphy (/public/leads, avisa a Neus por email). Antes: /api/lead → ActiveCampaign.
+      fetch('https://api.godolphy.com/public/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ form: 'demo-neus', nombre: nombre, email: email, telefono: tel,
+          extra: { negocio: f.nombre_negocio.value.trim(), sector: sector },
+          privacy_accepted: true, marketing_consent: f.mkt.checked,
+          consent_text: lbl('privacy') + (f.mkt.checked ? ' | ' + lbl('mkt') : ''), page_url: location.href.split('#')[0],
+          utm: { utm_source: utm.utm_source || '', utm_medium: utm.utm_medium || '', utm_campaign: utm.utm_campaign || '', utm_content: utm.utm_content || '', utm_term: utm.utm_term || '' } }) })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (x) {
-          if (!x.ok || !x.j || x.j.saved === false) throw new Error('save');
+          if (!x.ok || !x.j || x.j.success === false) throw new Error('save');
           track('lp_demo_requested', { sector: sector });
           try { if (window.fbq) fbq('track', 'Lead', { content_name: 'demo-neus' }); } catch (e2) {}
           f.innerHTML = '<button type="button" class="gdm-x" aria-label="Cerrar">×</button><div class="gdm-ok"><b>¡Hecho, ' + nombre.replace(/[<>&"]/g, '') + '!</b><p>Te escribiré para buscar un día. Mientras tanto, puedes probar Godolphy gratis 30 días.</p>' +
