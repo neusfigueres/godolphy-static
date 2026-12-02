@@ -1,0 +1,962 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.3,
+  "word": " Hay"
+ },
+ {
+  "start": 0.3,
+  "end": 0.56,
+  "word": " algo"
+ },
+ {
+  "start": 0.56,
+  "end": 0.78,
+  "word": " que"
+ },
+ {
+  "start": 0.78,
+  "end": 0.96,
+  "word": " hace"
+ },
+ {
+  "start": 0.96,
+  "end": 1.4,
+  "word": " Zapos"
+ },
+ {
+  "start": 1.4,
+  "end": 1.68,
+  "word": " que"
+ },
+ {
+  "start": 1.68,
+  "end": 1.92,
+  "word": " tú"
+ },
+ {
+  "start": 1.92,
+  "end": 2.36,
+  "word": " podrías"
+ },
+ {
+  "start": 2.36,
+  "end": 2.54,
+  "word": " hacer"
+ },
+ {
+  "start": 2.54,
+  "end": 2.74,
+  "word": " en"
+ },
+ {
+  "start": 2.74,
+  "end": 2.88,
+  "word": " tu"
+ },
+ {
+  "start": 2.88,
+  "end": 3.26,
+  "word": " salón"
+ },
+ {
+  "start": 3.26,
+  "end": 3.48,
+  "word": " para"
+ },
+ {
+  "start": 3.48,
+  "end": 3.62,
+  "word": " que"
+ },
+ {
+  "start": 3.62,
+  "end": 3.8,
+  "word": " tus"
+ },
+ {
+  "start": 3.8,
+  "end": 4.26,
+  "word": " clientes"
+ },
+ {
+  "start": 4.26,
+  "end": 4.52,
+  "word": " te"
+ },
+ {
+  "start": 4.52,
+  "end": 5.42,
+  "word": " recomienden."
+ },
+ {
+  "start": 5.62,
+  "end": 5.88,
+  "word": " Quédate"
+ },
+ {
+  "start": 5.88,
+  "end": 6.06,
+  "word": " hasta"
+ },
+ {
+  "start": 6.06,
+  "end": 6.22,
+  "word": " el"
+ },
+ {
+  "start": 6.22,
+  "end": 6.44,
+  "word": " final"
+ },
+ {
+  "start": 6.44,
+  "end": 6.66,
+  "word": " que"
+ },
+ {
+  "start": 6.66,
+  "end": 7.0,
+  "word": " te"
+ },
+ {
+  "start": 7.0,
+  "end": 7.36,
+  "word": " explico"
+ },
+ {
+  "start": 7.36,
+  "end": 7.66,
+  "word": " cómo"
+ },
+ {
+  "start": 7.66,
+  "end": 8.3,
+  "word": " aplicarlo."
+ },
+ {
+  "start": 8.68,
+  "end": 8.82,
+  "word": " Tus"
+ },
+ {
+  "start": 8.82,
+  "end": 9.32,
+  "word": " clientes"
+ },
+ {
+  "start": 9.32,
+  "end": 9.86,
+  "word": " repiten,"
+ },
+ {
+  "start": 10.0,
+  "end": 10.26,
+  "word": " pero"
+ },
+ {
+  "start": 10.26,
+  "end": 10.52,
+  "word": " no"
+ },
+ {
+  "start": 10.52,
+  "end": 10.8,
+  "word": " te"
+ },
+ {
+  "start": 10.8,
+  "end": 11.42,
+  "word": " recomiendan."
+ },
+ {
+  "start": 11.62,
+  "end": 11.68,
+  "word": " Y"
+ },
+ {
+  "start": 11.68,
+  "end": 11.88,
+  "word": " sin"
+ },
+ {
+  "start": 11.88,
+  "end": 12.7,
+  "word": " recomendaciones,"
+ },
+ {
+  "start": 13.12,
+  "end": 13.18,
+  "word": " cada"
+ },
+ {
+  "start": 13.18,
+  "end": 13.68,
+  "word": " cliente"
+ },
+ {
+  "start": 13.68,
+  "end": 13.9,
+  "word": " nuevo"
+ },
+ {
+  "start": 13.9,
+  "end": 14.16,
+  "word": " te"
+ },
+ {
+  "start": 14.16,
+  "end": 14.48,
+  "word": " cuesta"
+ },
+ {
+  "start": 14.48,
+  "end": 14.8,
+  "word": " dinero"
+ },
+ {
+  "start": 14.8,
+  "end": 15.02,
+  "word": " en"
+ },
+ {
+  "start": 15.02,
+  "end": 15.82,
+  "word": " anuncios."
+ },
+ {
+  "start": 15.94,
+  "end": 16.2,
+  "word": " ¿Cómo"
+ },
+ {
+  "start": 16.2,
+  "end": 16.72,
+  "word": " consiguió"
+ },
+ {
+  "start": 16.72,
+  "end": 16.94,
+  "word": " una"
+ },
+ {
+  "start": 16.94,
+  "end": 17.24,
+  "word": " tienda"
+ },
+ {
+  "start": 17.24,
+  "end": 17.58,
+  "word": " online"
+ },
+ {
+  "start": 17.58,
+  "end": 17.8,
+  "word": " de"
+ },
+ {
+  "start": 17.8,
+  "end": 18.22,
+  "word": " zapatos"
+ },
+ {
+  "start": 18.22,
+  "end": 18.48,
+  "word": " que"
+ },
+ {
+  "start": 18.48,
+  "end": 18.7,
+  "word": " sus"
+ },
+ {
+  "start": 18.7,
+  "end": 19.14,
+  "word": " clientes"
+ },
+ {
+  "start": 19.14,
+  "end": 19.52,
+  "word": " hablaran"
+ },
+ {
+  "start": 19.52,
+  "end": 19.78,
+  "word": " de"
+ },
+ {
+  "start": 19.78,
+  "end": 19.96,
+  "word": " ellas"
+ },
+ {
+  "start": 19.96,
+  "end": 20.3,
+  "word": " sin"
+ },
+ {
+  "start": 20.3,
+  "end": 20.58,
+  "word": " pagar"
+ },
+ {
+  "start": 20.58,
+  "end": 21.2,
+  "word": " publicidad?"
+ },
+ {
+  "start": 21.6,
+  "end": 22.12,
+  "word": " Zapos"
+ },
+ {
+  "start": 22.12,
+  "end": 22.56,
+  "word": " prometía"
+ },
+ {
+  "start": 22.56,
+  "end": 22.96,
+  "word": " entregar"
+ },
+ {
+  "start": 22.96,
+  "end": 23.18,
+  "word": " en"
+ },
+ {
+  "start": 23.18,
+  "end": 23.48,
+  "word": " cuatro"
+ },
+ {
+  "start": 23.48,
+  "end": 23.66,
+  "word": " o"
+ },
+ {
+  "start": 23.66,
+  "end": 23.96,
+  "word": " cinco"
+ },
+ {
+  "start": 23.96,
+  "end": 24.3,
+  "word": " días,"
+ },
+ {
+  "start": 24.56,
+  "end": 24.76,
+  "word": " lo"
+ },
+ {
+  "start": 24.76,
+  "end": 25.12,
+  "word": " normal,"
+ },
+ {
+  "start": 25.52,
+  "end": 25.74,
+  "word": " pero"
+ },
+ {
+  "start": 25.74,
+  "end": 25.94,
+  "word": " la"
+ },
+ {
+  "start": 25.94,
+  "end": 26.28,
+  "word": " mayoría"
+ },
+ {
+  "start": 26.28,
+  "end": 26.52,
+  "word": " de"
+ },
+ {
+  "start": 26.52,
+  "end": 26.88,
+  "word": " pedidos"
+ },
+ {
+  "start": 26.88,
+  "end": 27.42,
+  "word": " llegaban"
+ },
+ {
+  "start": 27.42,
+  "end": 27.68,
+  "word": " al"
+ },
+ {
+  "start": 27.68,
+  "end": 27.88,
+  "word": " día"
+ },
+ {
+  "start": 27.88,
+  "end": 28.36,
+  "word": " siguiente."
+ },
+ {
+  "start": 28.36,
+  "end": 28.88,
+  "word": " Y"
+ },
+ {
+  "start": 28.88,
+  "end": 29.08,
+  "word": " lo"
+ },
+ {
+  "start": 29.08,
+  "end": 29.3,
+  "word": " más"
+ },
+ {
+  "start": 29.3,
+  "end": 29.74,
+  "word": " raro,"
+ },
+ {
+  "start": 30.14,
+  "end": 30.48,
+  "word": " dejaron"
+ },
+ {
+  "start": 30.48,
+  "end": 30.66,
+  "word": " de"
+ },
+ {
+  "start": 30.66,
+  "end": 31.36,
+  "word": " anunciarlo."
+ },
+ {
+  "start": 31.56,
+  "end": 31.8,
+  "word": " ¿Por"
+ },
+ {
+  "start": 31.8,
+  "end": 32.0,
+  "word": " qué"
+ },
+ {
+  "start": 32.0,
+  "end": 32.38,
+  "word": " esconder"
+ },
+ {
+  "start": 32.38,
+  "end": 32.56,
+  "word": " lo"
+ },
+ {
+  "start": 32.56,
+  "end": 32.76,
+  "word": " mejor"
+ },
+ {
+  "start": 32.76,
+  "end": 32.98,
+  "word": " que"
+ },
+ {
+  "start": 32.98,
+  "end": 33.26,
+  "word": " tenían?"
+ },
+ {
+  "start": 33.62,
+  "end": 33.9,
+  "word": " Porque"
+ },
+ {
+  "start": 33.9,
+  "end": 34.08,
+  "word": " lo"
+ },
+ {
+  "start": 34.08,
+  "end": 34.22,
+  "word": " que"
+ },
+ {
+  "start": 34.22,
+  "end": 34.46,
+  "word": " se"
+ },
+ {
+  "start": 34.46,
+  "end": 34.74,
+  "word": " espera"
+ },
+ {
+  "start": 34.74,
+  "end": 35.18,
+  "word": " no"
+ },
+ {
+  "start": 35.18,
+  "end": 35.36,
+  "word": " se"
+ },
+ {
+  "start": 35.36,
+  "end": 35.68,
+  "word": " cuenta."
+ },
+ {
+  "start": 35.96,
+  "end": 36.12,
+  "word": " Lo"
+ },
+ {
+  "start": 36.12,
+  "end": 36.3,
+  "word": " que"
+ },
+ {
+  "start": 36.3,
+  "end": 36.96,
+  "word": " sorprende,"
+ },
+ {
+  "start": 37.16,
+  "end": 37.36,
+  "word": " sí."
+ },
+ {
+  "start": 37.72,
+  "end": 37.94,
+  "word": " ¿Y"
+ },
+ {
+  "start": 37.94,
+  "end": 38.22,
+  "word": " cómo"
+ },
+ {
+  "start": 38.22,
+  "end": 38.58,
+  "word": " sabían"
+ },
+ {
+  "start": 38.58,
+  "end": 38.78,
+  "word": " si"
+ },
+ {
+  "start": 38.78,
+  "end": 39.4,
+  "word": " funcionaba?"
+ },
+ {
+  "start": 39.6,
+  "end": 39.9,
+  "word": " No"
+ },
+ {
+  "start": 39.9,
+  "end": 40.26,
+  "word": " miraban"
+ },
+ {
+  "start": 40.26,
+  "end": 40.5,
+  "word": " las"
+ },
+ {
+  "start": 40.5,
+  "end": 41.1,
+  "word": " ventas."
+ },
+ {
+  "start": 41.26,
+  "end": 41.78,
+  "word": " Contaban"
+ },
+ {
+  "start": 41.78,
+  "end": 42.3,
+  "word": " cuántos"
+ },
+ {
+  "start": 42.3,
+  "end": 42.64,
+  "word": " correos"
+ },
+ {
+  "start": 42.64,
+  "end": 42.88,
+  "word": " de"
+ },
+ {
+  "start": 42.88,
+  "end": 43.26,
+  "word": " clientes"
+ },
+ {
+  "start": 43.26,
+  "end": 43.74,
+  "word": " decían"
+ },
+ {
+  "start": 43.74,
+  "end": 44.52,
+  "word": " ¡Wow!"
+ },
+ {
+  "start": 44.9,
+  "end": 45.04,
+  "word": " En"
+ },
+ {
+  "start": 45.04,
+  "end": 45.24,
+  "word": " tu"
+ },
+ {
+  "start": 45.24,
+  "end": 45.7,
+  "word": " salón"
+ },
+ {
+  "start": 45.7,
+  "end": 45.98,
+  "word": " haz"
+ },
+ {
+  "start": 45.98,
+  "end": 46.18,
+  "word": " lo"
+ },
+ {
+  "start": 46.18,
+  "end": 46.48,
+  "word": " mismo."
+ },
+ {
+  "start": 46.82,
+  "end": 46.96,
+  "word": " Un"
+ },
+ {
+  "start": 46.96,
+  "end": 47.3,
+  "word": " extra"
+ },
+ {
+  "start": 47.3,
+  "end": 47.58,
+  "word": " que"
+ },
+ {
+  "start": 47.58,
+  "end": 47.82,
+  "word": " no"
+ },
+ {
+  "start": 47.82,
+  "end": 47.98,
+  "word": " esté"
+ },
+ {
+  "start": 47.98,
+  "end": 48.12,
+  "word": " en"
+ },
+ {
+  "start": 48.12,
+  "end": 48.28,
+  "word": " la"
+ },
+ {
+  "start": 48.28,
+  "end": 48.5,
+  "word": " carta."
+ },
+ {
+  "start": 48.88,
+  "end": 49.02,
+  "word": " Un"
+ },
+ {
+  "start": 49.02,
+  "end": 49.34,
+  "word": " masaje"
+ },
+ {
+  "start": 49.34,
+  "end": 49.54,
+  "word": " de"
+ },
+ {
+  "start": 49.54,
+  "end": 49.8,
+  "word": " manos"
+ },
+ {
+  "start": 49.8,
+  "end": 50.14,
+  "word": " mientras"
+ },
+ {
+  "start": 50.14,
+  "end": 50.5,
+  "word": " actúa"
+ },
+ {
+  "start": 50.5,
+  "end": 50.66,
+  "word": " el"
+ },
+ {
+  "start": 50.66,
+  "end": 51.16,
+  "word": " tratamiento."
+ },
+ {
+  "start": 51.5,
+  "end": 51.76,
+  "word": " Un"
+ },
+ {
+  "start": 51.76,
+  "end": 52.1,
+  "word": " detalle"
+ },
+ {
+  "start": 52.1,
+  "end": 52.3,
+  "word": " el"
+ },
+ {
+  "start": 52.3,
+  "end": 52.48,
+  "word": " día"
+ },
+ {
+  "start": 52.48,
+  "end": 52.62,
+  "word": " de"
+ },
+ {
+  "start": 52.62,
+  "end": 52.74,
+  "word": " su"
+ },
+ {
+  "start": 52.74,
+  "end": 53.38,
+  "word": " cumpleaños."
+ },
+ {
+  "start": 53.64,
+  "end": 53.86,
+  "word": " Y"
+ },
+ {
+  "start": 53.86,
+  "end": 54.06,
+  "word": " no"
+ },
+ {
+  "start": 54.06,
+  "end": 54.3,
+  "word": " lo"
+ },
+ {
+  "start": 54.3,
+  "end": 54.8,
+  "word": " anuncies,"
+ },
+ {
+  "start": 55.08,
+  "end": 55.32,
+  "word": " deja"
+ },
+ {
+  "start": 55.32,
+  "end": 55.5,
+  "word": " que"
+ },
+ {
+  "start": 55.5,
+  "end": 55.68,
+  "word": " lo"
+ },
+ {
+  "start": 55.68,
+  "end": 56.02,
+  "word": " cuenten"
+ },
+ {
+  "start": 56.02,
+  "end": 56.32,
+  "word": " ellos."
+ },
+ {
+  "start": 56.32,
+  "end": 57.06,
+  "word": " Promete"
+ },
+ {
+  "start": 57.06,
+  "end": 57.24,
+  "word": " un"
+ },
+ {
+  "start": 57.24,
+  "end": 57.46,
+  "word": " poco"
+ },
+ {
+  "start": 57.46,
+  "end": 57.84,
+  "word": " menos"
+ },
+ {
+  "start": 57.84,
+  "end": 58.16,
+  "word": " y"
+ },
+ {
+  "start": 58.16,
+  "end": 58.46,
+  "word": " da"
+ },
+ {
+  "start": 58.46,
+  "end": 58.78,
+  "word": " un"
+ },
+ {
+  "start": 58.78,
+  "end": 58.98,
+  "word": " poco"
+ },
+ {
+  "start": 58.98,
+  "end": 59.38,
+  "word": " más."
+ },
+ {
+  "start": 59.78,
+  "end": 60.16,
+  "word": " Comenta"
+ },
+ {
+  "start": 60.16,
+  "end": 60.78,
+  "word": " sorpresa"
+ },
+ {
+  "start": 60.78,
+  "end": 61.1,
+  "word": " y"
+ },
+ {
+  "start": 61.1,
+  "end": 61.32,
+  "word": " te"
+ },
+ {
+  "start": 61.32,
+  "end": 61.52,
+  "word": " paso"
+ },
+ {
+  "start": 61.52,
+  "end": 62.14,
+  "word": " 40"
+ },
+ {
+  "start": 62.14,
+  "end": 62.52,
+  "word": " ideas"
+ },
+ {
+  "start": 62.52,
+  "end": 62.8,
+  "word": " para"
+ },
+ {
+  "start": 62.8,
+  "end": 63.26,
+  "word": " sorprender"
+ },
+ {
+  "start": 63.26,
+  "end": 63.38,
+  "word": " a"
+ },
+ {
+  "start": 63.38,
+  "end": 63.5,
+  "word": " tus"
+ },
+ {
+  "start": 63.5,
+  "end": 64.18,
+  "word": " clientes."
+ },
+ {
+  "start": 64.58,
+  "end": 64.72,
+  "word": " Y"
+ },
+ {
+  "start": 64.72,
+  "end": 65.26,
+  "word": " sígueme,"
+ },
+ {
+  "start": 65.56,
+  "end": 65.66,
+  "word": " cada"
+ },
+ {
+  "start": 65.66,
+  "end": 66.1,
+  "word": " semana"
+ },
+ {
+  "start": 66.1,
+  "end": 66.62,
+  "word": " una"
+ },
+ {
+  "start": 66.62,
+  "end": 66.9,
+  "word": " gran"
+ },
+ {
+  "start": 66.9,
+  "end": 67.2,
+  "word": " marca"
+ },
+ {
+  "start": 67.2,
+  "end": 67.82,
+  "word": " aplicada"
+ },
+ {
+  "start": 67.82,
+  "end": 67.92,
+  "word": " a"
+ },
+ {
+  "start": 67.92,
+  "end": 68.04,
+  "word": " tu"
+ },
+ {
+  "start": 68.04,
+  "end": 68.32,
+  "word": " salón."
+ }
+]
