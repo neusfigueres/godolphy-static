@@ -146,7 +146,7 @@ a.ay-card:hover{border-color:var(--lila);box-shadow:0 6px 20px rgba(99,28,255,.1
 @media(max-width:960px){.ay-wrap{grid-template-columns:1fr;gap:32px}.ay-side{position:static;max-height:none;order:2;border-top:1px solid var(--line);padding-top:24px}}
 @media(max-width:768px){.ay-hero{padding:104px 20px 40px}.ay-hero h1{font-size:30px}.ay-hero p{font-size:15px}.ay-wrap,.ay-index-wrap{padding:36px 20px 64px}.ay-art h2{font-size:24px}.tip{padding:24px 20px 10px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Cómo reserva tu cliente paso a paso", "description": "Lo que ve tu cliente en tu página de reservas de Godolphy: a domicilio o en el local, servicio, opciones y extras, profesional, día y hora, y el resumen con el pago.", "dateModified": "2026-10-19", "inLanguage": "es", "mainEntityOfPage": "https://www.godolphy.com/ayuda/como-reserva-tu-cliente/", "publisher": {"@type": "Organization", "name": "Godolphy", "url": "https://www.godolphy.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Cómo reserva tu cliente paso a paso", "description": "Lo que ve tu cliente en tu página de reservas de Godolphy: a domicilio o en el local, servicio, opciones y extras, profesional, día y hora, y el resumen con el pago.", "dateModified": "2026-12-03", "inLanguage": "es", "mainEntityOfPage": "https://www.godolphy.com/ayuda/como-reserva-tu-cliente/", "publisher": {"@type": "Organization", "name": "Godolphy", "url": "https://www.godolphy.com"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Centro de ayuda", "item": "https://www.godolphy.com/ayuda/"}, {"@type": "ListItem", "position": 2, "name": "Cómo reserva tu cliente paso a paso", "item": "https://www.godolphy.com/ayuda/como-reserva-tu-cliente/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mi cliente no ve a una profesional", "acceptedAnswer": {"@type": "Answer", "text": "Esa profesional no tiene asignado el servicio, no trabaja en ese sitio (local o domicilio) o no tiene horario. Revisa sus servicios y sus horarios."}}, {"@type": "Question", "name": "Sale «No hay horas disponibles» todos los días", "acceptedAnswer": {"@type": "Answer", "text": "Las profesionales que hacen ese servicio no tienen horario esos días o ya están ocupadas. Si es a domicilio, revisa también su horario de domicilio y sus zonas."}}]}</script>
 </head>
@@ -200,7 +200,7 @@ function toggleMobileNav(){
 <p class="ay-crumbs"><a href="/ayuda/">Centro de ayuda</a> › Tu web de reservas</p>
 <h1>Cómo reserva tu cliente paso a paso</h1>
 <p>Recorre tu página de reservas como la ve tu cliente, pantalla a pantalla, para saber qué le saldrá y qué tienes que tener configurado.</p>
-<p class="ay-meta">Lectura: 5 min · Actualizado el 19 de octubre de 2026</p>
+<p class="ay-meta">Lectura: 5 min · Actualizado el 3 de diciembre de 2026</p>
 </div></section>
 <div class="ay-wrap">
 <nav class="ay-side" aria-label="Índice del centro de ayuda">
@@ -282,6 +282,7 @@ function toggleMobileNav(){
 </ul>
 <h3>Tu cuenta</h3><ul>
 <li><a href="/ayuda/plan-y-facturacion/">Tu plan y tu factura de Godolphy</a></li>
+<li><a href="/ayuda/plan-gratuito/">El plan gratuito: qué puedes seguir usando sin pagar</a></li>
 </ul>
 </nav>
 <article class="ay-art">
@@ -297,8 +298,9 @@ function toggleMobileNav(){
 <figure class="shot has-img"><img src="/ayuda/img/booking-direccion.jpg" width="1568" height="750" alt="«Especifica tu dirección», para las citas a domicilio" loading="lazy"/><figcaption>«Especifica tu dirección», para las citas a domicilio</figcaption></figure>
 
 <h3 id="servicio">2. El servicio</h3>
-<p>En <strong>Selecciona un servicio</strong> ve tus categorías. Al abrir una, ve sus servicios con la descripción, el precio y la duración, y pulsa <strong>Añadir a mi cesta</strong>.</p>
-<figure class="shot has-img"><img src="/ayuda/img/booking-servicios.jpg" width="1568" height="708" alt="Servicios de una categoría" loading="lazy"/><figcaption>Servicios de una categoría</figcaption></figure>
+<p>En <strong>Selecciona un servicio</strong> ve tus categorías. Al abrir una, ve una tarjeta por servicio, con la foto, el nombre, la descripción, el precio y la duración. Pulsa <strong>Añadir a mi cesta</strong> (en el móvil, <strong>Añadir +</strong>). Con <strong>Ver detalles</strong> ve la foto más grande, el precio, la duración y la descripción.</p>
+<p>Si un servicio no tiene foto, se ve un fondo gris claro con un icono. Por eso conviene <a href="/ayuda/crear-categorias-y-servicios/#foto">subir una foto a cada servicio</a>.</p>
+<figure class="shot has-img"><img src="/ayuda/img/booking-servicios.jpg" width="1550" height="769" alt="Servicios de una categoría" loading="lazy"/><figcaption>Servicios de una categoría</figcaption></figure>
 
 <h3 id="extras">3. Opciones y extras</h3>
 <p>Si el servicio tiene <a href="/ayuda/extras-de-servicio/">extras</a>, aquí aparecen:</p>
@@ -307,15 +309,15 @@ function toggleMobileNav(){
   <li><strong>¿Algo más que añadir?</strong>: puede sumar los que quiera o seguir sin ninguno. Desde aquí también puede pulsar <strong>Añadir otro servicio</strong>.</li>
 </ul>
 <p>Todo lo que elige se va sumando en <strong>Mi cesta</strong>, a la derecha.</p>
-<figure class="shot has-img"><img src="/ayuda/img/booking-extra-obligatorio.jpg" width="1568" height="746" alt="Una opción obligatoria y la cesta" loading="lazy"/><figcaption>Una opción obligatoria y la cesta</figcaption></figure>
+<figure class="shot has-img"><img src="/ayuda/img/booking-extra-obligatorio.jpg" width="1568" height="615" alt="Una opción obligatoria y la cesta" loading="lazy"/><figcaption>Una opción obligatoria y la cesta</figcaption></figure>
 
 <h3 id="profesional">4. La profesional</h3>
 <p>En <strong>Escoge quién te atiende</strong> elige a una profesional o <strong>Cualquier profesional disponible</strong>. Solo salen las profesionales que hacen ese servicio en el sitio que ha elegido, local o domicilio.</p>
-<figure class="shot has-img"><img src="/ayuda/img/booking-profesional.jpg" width="1568" height="681" alt="Escoge quién te atiende" loading="lazy"/><figcaption>Escoge quién te atiende</figcaption></figure>
+<figure class="shot has-img"><img src="/ayuda/img/booking-profesional.jpg" width="1568" height="646" alt="Escoge quién te atiende" loading="lazy"/><figcaption>Escoge quién te atiende</figcaption></figure>
 
 <h3 id="fecha">5. El día y la hora</h3>
 <p>En <strong>Selecciona fecha y hora</strong> elige el día y una de las horas libres. Los días sin hueco salen en gris. Empieza por el primer día con horas libres y nunca enseña días pasados. Si un día no tiene horas, verá «No hay horas disponibles».</p>
-<figure class="shot has-img"><img src="/ayuda/img/booking-fecha-hora.jpg" width="1568" height="681" alt="Selecciona fecha y hora" loading="lazy"/><figcaption>Selecciona fecha y hora</figcaption></figure>
+<figure class="shot has-img"><img src="/ayuda/img/booking-fecha-hora.jpg" width="1568" height="615" alt="Selecciona fecha y hora" loading="lazy"/><figcaption>Selecciona fecha y hora</figcaption></figure>
 
 <h3 id="resumen">6. El resumen y el pago</h3>
 <p>Al final ve su reserva: el día, la hora, la profesional y los servicios. A la derecha tiene:</p>

@@ -146,7 +146,7 @@ a.ay-card:hover{border-color:var(--lila);box-shadow:0 6px 20px rgba(99,28,255,.1
 @media(max-width:960px){.ay-wrap{grid-template-columns:1fr;gap:32px}.ay-side{position:static;max-height:none;order:2;border-top:1px solid var(--line);padding-top:24px}}
 @media(max-width:768px){.ay-hero{padding:104px 20px 40px}.ay-hero h1{font-size:30px}.ay-hero p{font-size:15px}.ay-wrap,.ay-index-wrap{padding:36px 20px 64px}.ay-art h2{font-size:24px}.tip{padding:24px 20px 10px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Crear categorías y servicios", "description": "Paso a paso para crear las categorías y los servicios de tu salón en Godolphy: nombre, duración, precio con IVA y consejos para montar una carta de servicios clara.", "dateModified": "2026-10-24", "inLanguage": "es", "mainEntityOfPage": "https://www.godolphy.com/ayuda/crear-categorias-y-servicios/", "publisher": {"@type": "Organization", "name": "Godolphy", "url": "https://www.godolphy.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Crear categorías y servicios", "description": "Paso a paso para crear las categorías y los servicios de tu salón en Godolphy: nombre, duración, precio con IVA y consejos para montar una carta de servicios clara.", "dateModified": "2026-12-03", "inLanguage": "es", "mainEntityOfPage": "https://www.godolphy.com/ayuda/crear-categorias-y-servicios/", "publisher": {"@type": "Organization", "name": "Godolphy", "url": "https://www.godolphy.com"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Centro de ayuda", "item": "https://www.godolphy.com/ayuda/"}, {"@type": "ListItem", "position": 2, "name": "Crear categorías y servicios", "item": "https://www.godolphy.com/ayuda/crear-categorias-y-servicios/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "No me deja guardar el servicio", "acceptedAnswer": {"@type": "Answer", "text": "Revisa que tenga nombre y descripción corta en español (y en cada idioma en el que hayas puesto nombre), una categoría elegida y una duración de al menos 1 minuto. Si todavía no tienes ninguna categoría, créala primero."}}, {"@type": "Question", "name": "He puesto el precio sin IVA", "acceptedAnswer": {"@type": "Answer", "text": "El campo es Precio (IVA incluido): escribe lo que paga tu cliente. Godolphy calcula la base sin IVA a partir de ese precio y del tipo de IVA."}}, {"@type": "Question", "name": "Al crear una reserva no aparece ninguna profesional", "acceptedAnswer": {"@type": "Answer", "text": "El servicio no está asignado a nadie. Ve a Equipo, abre la ficha de la profesional y márcalo en la pestaña Servicios."}}, {"@type": "Question", "name": "No encuentro la información extra ni los extras al crear el servicio", "acceptedAnswer": {"@type": "Answer", "text": "Esas pestañas se activan cuando el servicio ya está guardado. Guárdalo y vuelve a abrirlo con el lápiz."}}]}</script>
 </head>
@@ -200,7 +200,7 @@ function toggleMobileNav(){
 <p class="ay-crumbs"><a href="/ayuda/">Centro de ayuda</a> › Servicios</p>
 <h1>Crear categorías y servicios</h1>
 <p>Las categorías agrupan tus servicios y los servicios son lo que tus clientes reservan. Necesitas al menos una categoría antes de crear tu primer servicio.</p>
-<p class="ay-meta">Lectura: 5 min · Actualizado el 24 de octubre de 2026</p>
+<p class="ay-meta">Lectura: 5 min · Actualizado el 3 de diciembre de 2026</p>
 </div></section>
 <div class="ay-wrap">
 <nav class="ay-side" aria-label="Índice del centro de ayuda">
@@ -282,6 +282,7 @@ function toggleMobileNav(){
 </ul>
 <h3>Tu cuenta</h3><ul>
 <li><a href="/ayuda/plan-y-facturacion/">Tu plan y tu factura de Godolphy</a></li>
+<li><a href="/ayuda/plan-gratuito/">El plan gratuito: qué puedes seguir usando sin pagar</a></li>
 </ul>
 </nav>
 <article class="ay-art">
@@ -333,12 +334,17 @@ function toggleMobileNav(){
 <h3 id="foto">Añade una foto al servicio</h3>
 <p>En la ficha del servicio, arrastra una imagen al recuadro <strong>Foto de servicio</strong> o haz clic en él para elegirla (imágenes de hasta 10 MB). Pulsa <strong>Guardar cambios</strong>.</p>
 <figure class="shot has-img"><img src="/ayuda/img/servicio-foto.jpg" width="800" height="576" alt="Foto de servicio en la ficha del servicio" loading="lazy"/><figcaption>Foto de servicio en la ficha del servicio</figcaption></figure>
-<p>En tu web de reservas, la foto sale de fondo en la tarjeta del servicio y, más grande, al pulsar <strong>Ver detalles</strong>.</p>
-<figure class="shot has-img"><img src="/ayuda/img/servicio-foto-booking.jpg" width="500" height="888" alt="La foto de fondo en la tarjeta del servicio, en el móvil" loading="lazy"/><figcaption>La foto de fondo en la tarjeta del servicio, en el móvil</figcaption></figure>
-<figure class="shot has-img"><img src="/ayuda/img/servicio-foto-detalles.jpg" width="500" height="875" alt="La foto en «Ver detalles», en el móvil" loading="lazy"/><figcaption>La foto en «Ver detalles», en el móvil</figcaption></figure>
+<p>En tu web de reservas, la foto es lo primero que ve tu cliente en la tarjeta del servicio:</p>
+<ul>
+  <li><strong>En el ordenador</strong>: la foto va arriba y, debajo, el nombre, la descripción, el precio con la duración, <strong>Ver detalles</strong> y <strong>Añadir a mi cesta</strong>.</li>
+  <li><strong>En el móvil</strong>: la foto, cuadrada, a la izquierda y el texto a la derecha, con el botón <strong>Añadir +</strong>.</li>
+</ul>
+<p>Al pulsar <strong>Ver detalles</strong>, la foto sale más grande. Si un servicio no tiene foto, en su lugar se ve un fondo gris claro con un icono.</p>
+<figure class="shot has-img"><img src="/ayuda/img/servicio-foto-booking.jpg" width="500" height="865" alt="Las tarjetas de los servicios, en el móvil" loading="lazy"/><figcaption>Las tarjetas de los servicios, en el móvil</figcaption></figure>
+<figure class="shot has-img"><img src="/ayuda/img/servicio-foto-detalles.jpg" width="500" height="1083" alt="La foto en «Ver detalles», en el móvil" loading="lazy"/><figcaption>La foto en «Ver detalles», en el móvil</figcaption></figure>
 <div class="callout">
-  <strong>Qué foto elegir</strong>
-  <p>Usa una foto tuya del resultado: unas manos recién hechas, un peinado terminado. Mejor de cerca, con buena luz y sin texto encima.</p>
+  <strong>Sube una foto a cada servicio</strong>
+  <p>La foto ocupa buena parte de la tarjeta, así que un servicio sin foto se nota mucho al lado de los que la tienen. Usa una foto tuya del resultado: unas manos recién hechas, un peinado terminado. Mejor de cerca, con buena luz y sin texto encima.</p>
 </div>
 
 <h2 id="completar-servicio">3. Completa el servicio (opcional)</h2>
@@ -350,13 +356,13 @@ function toggleMobileNav(){
 </ul>
 
 <h2 id="siguiente-paso">4. Siguiente paso: asigna los servicios a tu equipo</h2>
-<p>Un servicio creado todavía no lo hace nadie. En <strong>Equipo</strong>, abre la ficha de cada profesional y, en la pestaña <strong>Servicios</strong>, marca los que hace. Puedes marcar una categoría entera o servicio a servicio. Al crear una reserva, solo aparecen las profesionales que tienen asignado ese servicio.</p>
+<p>Un servicio creado todavía no lo hace nadie. En <strong>Equipo</strong>, abre la ficha de cada profesional y, en la pestaña <strong>Servicios</strong>, marca los que hace. Puedes marcar una categoría entera o servicio a servicio. Al crear una reserva, solo aparece quien tiene asignado ese servicio.</p>
 <p>Lo explicamos paso a paso en <a href="/ayuda/servicios-por-profesional/">Asignar servicios a cada profesional</a>.</p>
 
 <div class="tip">
   <span class="tip-label">Consejo</span>
   <h2 id="consejo">Cómo montar una carta de servicios que se reserve sola</h2>
-  <p><strong>Organiza las categorías como piensa tu cliente, no como trabajas tú.</strong> Ella busca «manicura» o «pedicura», no «técnicas de gel». Pocas categorías y claras hacen que encuentre su servicio en segundos.</p>
+  <p><strong>Organiza las categorías como piensa tu cliente, no como trabajas tú.</strong> Busca «manicura» o «pedicura», no «técnicas de gel». Pocas categorías y claras hacen que encuentre su servicio en segundos.</p>
   <p><strong>Pon la duración real, no la ideal.</strong> Si una manicura semipermanente te lleva 45 minutos con la limpieza, no pongas 30: se te encadenarán las citas y irás con retraso todo el día. La agenda solo es fiable si la duración lo es.</p>
   <p><strong>No dupliques servicios por pequeñas variantes.</strong> En lugar de crear «Manicura semipermanente» y «Manicura semipermanente con retirada», crea un solo servicio y añade la retirada como <a href="/ayuda/extras-de-servicio/">extra</a> con su tiempo y su precio. La carta queda más corta y cada extra suma al ticket.</p>
   <p><strong>Usa la descripción corta para vender.</strong> Una línea que diga qué incluye y cuánto dura el resultado («Esmaltado semipermanente con limado y cutículas. Dura hasta 3 semanas») resuelve las dudas antes de que te escriban por WhatsApp.</p>

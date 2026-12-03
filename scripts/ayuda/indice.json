@@ -357,6 +357,11 @@
           "slug": "plan-y-facturacion",
           "titulo": "Tu plan y tu factura de Godolphy",
           "publicado": true
+        },
+        {
+          "slug": "plan-gratuito",
+          "titulo": "El plan gratuito: qué puedes seguir usando sin pagar",
+          "publicado": true
         }
       ]
     }
