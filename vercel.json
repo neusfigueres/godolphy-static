@@ -563,12 +563,6 @@
       "permanent": true
     }
   ],
-  "rewrites": [
-    {
-      "source": "/api/lead/",
-      "destination": "/api/lead"
-    }
-  ],
   "headers": [
     {
       "source": "/plan-negocio-2027/(.*)",

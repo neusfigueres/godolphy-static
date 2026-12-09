@@ -231,10 +231,6 @@
     post('https://api.godolphy.com/public/leads')
       .then(function(j){done(j.download,j.saved!==false,'api');})
       .catch(function(e){
-        if(e&&e.status===400){throw e;}
-        return post('/api/lead').then(function(j){done(j.download,j.saved!==false,'direct');});
-      })
-      .catch(function(e){
         if(e&&e.status===400){showErr('Revisa tu nombre y tu email.');return;}
         // Último recurso: que nadie se quede sin la guía por un fallo técnico
         done(atob('aHR0cHM6Ly9kYXNoYm9hcmQuZ29kb2xwaHkuY29tL2QvZ3AtZTFhMjAxMzkzOGYyYzcyNS9Hb2RvbHBoeS1uby1zdWJhcy1sb3MtcHJlY2lvcy1kZS10dS1zYWxvbi5wZGY='),false,'fallback');
