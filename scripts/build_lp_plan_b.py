@@ -188,7 +188,7 @@ def page():
     <div>
       <p class="tag"><i>●</i> Mueve el culo · Plan 2027</p>
       <h1>Incrementa tu {mark('beneficio')} un {mark('20&nbsp;%')} <span class="nw">este 2027</span> <span class="big">creando tu <span class="nw">{circ('<span class="grad">PLAN financiero</span>')}.</span></span></h1>
-      <p class="sub">Godolphy convierte tu +20 % en una cifra para cada mes y te avisa si te desvías. <b>Empiezas hoy</b>, sin saber de finanzas.<span id="cd" hidden> Quedan <b id="cd-n"></b> para enero.</span></p>
+      <p class="sub">Godolphy convierte tu +20 % en una cifra para cada mes y te avisa si te desvías. <b>Gratis, sin Excel</b> y sin saber de finanzas.<span id="cd" hidden> Quedan <b id="cd-n"></b> para enero.</span></p>
       {cta('hero')}
       <ul class="fud">{fud}</ul>
       <div class="proof">
