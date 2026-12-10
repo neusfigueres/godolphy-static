@@ -210,6 +210,11 @@ a{color:inherit;}
 }
 
 .nw{white-space:nowrap;}
+.for{margin:-6px 0 18px;font-size:14px;font-weight:700;color:var(--v);}
+.lead2{font-size:18px;line-height:1.6;color:var(--muted);max-width:760px;margin:-6px 0 26px;}
+.what2{max-width:820px;}
+.what2 p{font-size:18px;line-height:1.6;color:var(--ink);margin:0;}
+.bstack{display:grid;gap:14px;}
 .tag{display:inline-flex;align-items:center;gap:8px;background:#02021e;color:#fff;font:800 13px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:9px 14px;border-radius:999px;margin:0 0 18px;}
 .tag i{font-style:normal;color:var(--y);}
 .hero2 h1 .big{display:block;}
@@ -240,6 +245,7 @@ a{color:inherit;}
   .vs,.ben{grid-template-columns:1fr;gap:22px;}
   .ben.rev > :first-child{order:0;}
   .ben p.t{font-size:16px;}
+  .lead2,.what2 p{font-size:16px;}
   .proof p{font-size:12.5px;padding:9px 11px;}
   .tag{margin:0 0 12px;}
 }
@@ -305,7 +311,8 @@ a{color:inherit;}
     <div>
       <p class="tag"><i>●</i> Mueve el culo · Plan 2027</p>
       <h1>Incrementa tu <span class="mark">beneficio</span> un <span class="mark">20&nbsp;%</span> <span class="nw">este 2027</span> <span class="big">creando tu <span class="nw"><span class="circ"><span class="grad">PLAN financiero</span><svg class="circ-svg" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path d="M52 16C128 2 262 4 291 38c22 34-78 60-170 58C46 94 4 76 10 48 16 22 78 10 168 8"/></svg></span>.</span></span></h1>
-      <p class="sub">Godolphy convierte tu +20 % en una cifra para cada mes y te avisa si te desvías. <b>Gratis, sin Excel</b> y sin saber de finanzas.<span id="cd" hidden> Quedan <b id="cd-n"></b> para enero.</span></p>
+      <p class="sub">Una inteligencia artificial que funciona como tu consultora: tú pones tus números y ella te crea el plan, paso a paso. <b>Gratis, sin Excel</b> y sin saber de finanzas.<span id="cd" hidden> Quedan <b id="cd-n"></b> para enero.</span></p>
+      <p class="for">Para peluquerías, centros de estética y salones de uñas</p>
       <a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=plan" data-cta="hero" data-gd-direct>Crear mi plan gratis →</a>
       <ul class="fud"><li>30 días gratis</li><li>Sin tarjeta</li><li>Si no eliges plan, no pagas nada</li></ul>
       <div class="proof">
@@ -321,11 +328,22 @@ a{color:inherit;}
   </div>
 </section>
 
-<section class="sec sec--soft"><div class="w"><h2 class="h2">Ellas ya tienen <span class="grad">su plan 2027</span></h2><div class="tsts"><figure class="tst"><blockquote>«Ha sido muy fácil configurar el plan. Creo que este será mi año.»</blockquote><figcaption><img src="/lp/plan-financiero-2027/natalia-kilova.webp" alt="Natalia Kilova" width="320" height="320" loading="lazy"><span><b>Natalia Kilova</b>Propietaria de peluquería · Barcelona</span></figcaption></figure><figure class="tst"><blockquote>«Sabía que necesitaba tener un plan financiero, pero no sabía por dónde empezar.»</blockquote><figcaption><img src="/lp/plan-financiero-2027/silvia-moreno.webp" alt="Sílvia Moreno" width="320" height="320" loading="lazy"><span><b>Sílvia Moreno</b>Propietaria de salón de uñas · Toledo</span></figcaption></figure></div></div></section>
+<section class="sec" id="como">
+  <div class="w">
+    <h2 class="h2">Tu plan 2027 en 3 pasos: <span class="grad">tú pones los números, la IA calcula</span></h2>
+    <p class="lead2">Sin Excel y sin saber de finanzas. Un Excel lo descargas y te olvidas; aquí el plan se actualiza solo con tu día a día. Si ya usas Godolphy, partimos de tus citas y gastos reales.</p>
+    <div class="vid"><div class="vbox"><video muted playsinline loop preload="none" data-vid="tutorial-plan" poster="/lp/plan-financiero-2027/tutorial-poster.webp" width="1280" height="720"><source src="/lp/plan-financiero-2027/tutorial-plan-financiero.mp4" type="video/mp4"></video><button type="button" class="vsound" aria-label="Activar el sonido del vídeo"><span class="ico--i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/></svg></span> Activa la voz</button></div><p>Así se crea el plan, paso a paso (2 min).</p></div>
+    <div class="steps2"><div class="step2"><span class="n grad">01</span><h3>Pones tus números.</h3><p>Tu facturación del año pasado (subes un documento o la escribes) y tus gastos. Si ya usas Godolphy, partimos de tus citas y gastos reales.</p><div class="ph-wrap " data-ph="paso-numeros.webp · 1270×650 px · números de partida"><img src="/lp/plan-financiero-2027/paso-numeros.webp" alt="Paso 1 del plan: tus números de partida" width="1270" height="650" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div></div><div class="step2"><span class="n grad">02</span><h3>Eliges +20 % (o lo que tú quieras).</h3><p>Godolphy reparte el objetivo en una cifra para cada mes.</p><div class="ph-wrap " data-ph="paso-crecer.webp · 1360×760 px · % de crecimiento"><img src="/lp/plan-financiero-2027/paso-crecer.webp" alt="Paso 2 del plan: cuánto quieres crecer en 2027" width="1360" height="760" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div></div><div class="step2"><span class="n grad">03</span><h3>Haces el seguimiento mes a mes.</h3><p>Ves lo real frente a lo planificado y, si te desvías, la IA te avisa a tiempo.</p><div class="ph-wrap " data-ph="real-vs-plan.webp · 1420×540 px · seguimiento mes a mes"><img src="/lp/plan-financiero-2027/real-vs-plan.webp" alt="Seguimiento mes a mes: beneficio previsto y real" width="1420" height="540" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div></div></div>
+    <a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=plan" data-cta="steps" data-gd-direct>Crear mi plan gratis →</a>
+  </div>
+</section>
 
-<section class="sec"><div class="w"><h2 class="h2">Hecho para salones: <span class="grad">peluquerías, centros de estética y salones de uñas</span></h2><div class="salons"><figure><img src="/lp/plan-financiero-2027/salon-peluqueria.webp" alt="Peluquería con el equipo trabajando" width="900" height="600" loading="lazy"><figcaption>Peluquerías</figcaption></figure><figure><img src="/lp/plan-financiero-2027/salon-estetica.webp" alt="Cabinas de un centro de estética" width="900" height="600" loading="lazy"><figcaption>Centros de estética</figcaption></figure><figure><img src="/lp/plan-financiero-2027/salon-detalle.webp" alt="Plan de Godolphy en el móvil, en el tocador de un salón" width="900" height="600" loading="lazy"><figcaption>Tu plan, también en el móvil</figcaption></figure></div></div></section>
-
-<section class="sec"><div class="w"><h2 class="h2">Un plan financiero es tu objetivo del año, <span class="grad">convertido en números de cada mes</span></h2><div class="wgrid"><div class="wcol"><h3>¿Qué es?</h3><p>Tu hoja de ruta del año: cuánto quieres facturar, cuánto vas a gastar y cuánto te quedará, mes a mes.</p></div><div class="wcol"><h3>¿Para qué sirve?</h3><p>Para saber si vas bien antes de que acabe el año, decidir con números (contratar, subir precios, invertir), preparar los meses flojos y tenerlo listo si un día vas al banco.</p></div><div class="wcol"><h3>¿Cuándo hacerlo?</h3><p>Ahora, antes de que empiece 2027. Así enero arranca con un objetivo y no con un «a ver qué tal».</p></div></div><div class="mcta"><a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=plan" data-cta="what" data-gd-direct>Crear mi plan gratis →</a></div></div></section>
+<section class="sec sec--soft">
+  <div class="w what2">
+    <h2 class="h2">¿Qué es un <span class="grad">plan financiero</span>?</h2>
+    <p>Es tu objetivo del año convertido en números de cada mes: cuánto tienes que facturar, cuánto puedes gastar y cuánto te queda. Así sabes cada mes si vas bien o si tienes que cambiar algo.</p>
+  </div>
+</section>
 
 <section class="sec">
   <div class="w">
@@ -337,51 +355,16 @@ a{color:inherit;}
   </div>
 </section>
 
-<section class="sec sec--soft">
-  <div class="w">
-    <h2 class="h2">Por qué un plan financiero: <span class="grad">quien se marca un objetivo llega más lejos</span></h2>
-    <div class="why4"><div class="stat"><b class="grad">16 %</b><p>más probabilidades de que el negocio salga adelante si escribes un plan.</p><small>Greene y Hopp, Strategic Entrepreneurship Journal, 2017 (recogido en Harvard Business Review)</small></div><div class="stat"><b class="grad">35 años</b><p>de estudios sobre objetivos llegan a la misma conclusión: una meta concreta y exigente rinde más que «hacerlo lo mejor posible».</p><small>Locke y Latham, American Psychologist, 2002</small></div><div class="stat"><b class="grad">4 de cada 10</b><p>pymes en España no planifican sus finanzas. Con un plan, ya vas por delante de casi la mitad.</p><small>Fundación IE, 2025</small></div><div class="stat"><b class="grad">+</b><p>Planificar mejora los resultados de las pequeñas empresas: lo confirma un análisis que reúne decenas de estudios.</p><small>Brinckmann, Grichnik y Kapsa, Journal of Business Venturing, 2010</small></div></div><blockquote class="quote quote--w">«Los planes no sirven de nada, pero planificar lo es todo.»<cite>Dwight D. Eisenhower</cite></blockquote>
-    <div class="mcta"><a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=plan" data-cta="why" data-gd-direct>Crear mi plan gratis →</a></div>
-  </div>
-</section>
+<section class="sec sec--soft"><div class="w"><h2 class="h2">Ellas ya tienen <span class="grad">su plan 2027</span></h2><div class="tsts"><figure class="tst"><blockquote>«Ha sido muy fácil configurar el plan. Creo que este será mi año.»</blockquote><figcaption><img src="/lp/plan-financiero-2027/natalia-kilova.webp" alt="Natalia Kilova" width="320" height="320" loading="lazy"><span><b>Natalia Kilova</b>Propietaria de peluquería · Barcelona</span></figcaption></figure><figure class="tst"><blockquote>«Sabía que necesitaba tener un plan financiero, pero no sabía por dónde empezar.»</blockquote><figcaption><img src="/lp/plan-financiero-2027/silvia-moreno.webp" alt="Sílvia Moreno" width="320" height="320" loading="lazy"><span><b>Sílvia Moreno</b>Propietaria de salón de uñas · Toledo</span></figcaption></figure></div></div></section>
 
 <section class="sec sec--soft">
   <div class="w ben">
     <div>
-      <h2 class="h2">Tu +20 % convertido en <span class="grad">una cifra para cada mes</span></h2>
-      <p class="t">«Facturar más» no se puede perseguir. «Facturar X este mes» sí. Pones tus números de partida, eliges el +20 % y Godolphy te dice cuánto te toca facturar cada mes para llegar.</p>
-      <a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=plan" data-cta="ben1" data-gd-direct>Crear mi plan gratis →</a>
+      <h2 class="h2">Tu +20 % convertido en <span class="grad">una cifra para cada mes</span>, y la IA te avisa si te desvías</h2>
+      <p class="t">«Facturar más» no se puede perseguir. «Facturar X este mes» sí. Godolphy reparte tu objetivo en una cifra para cada mes y, cada mes, te enseña lo real frente a lo planificado. Si vas por debajo, la IA te avisa a tiempo para reaccionar, no en diciembre.</p>
+      <a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=plan" data-cta="ben" data-gd-direct>Crear mi plan gratis →</a>
     </div>
-    <div><div class="ph-wrap " data-ph="objetivos-mes.webp · 720×680 px · objetivos del mes"><img src="/lp/plan-financiero-2027/objetivos-mes.webp" alt="Objetivos de un mes del plan: citas, facturación y gastos" width="720" height="680" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div></div>
-  </div>
-</section>
-<section class="sec">
-  <div class="w ben rev">
-    <div>
-      <h2 class="h2">¿Vas por detrás? <span class="grad">Lo sabes este mes, no en diciembre</span></h2>
-      <p class="t">Cada mes ves lo real frente a lo planificado. Y si un mes vas por debajo, la IA te avisa a tiempo para reaccionar.</p>
-      <a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=plan" data-cta="ben2" data-gd-direct>Crear mi plan gratis →</a>
-    </div>
-    <div><div class="ph-wrap " data-ph="real-vs-plan.webp · 1420×540 px · gráfico real vs plan"><img src="/lp/plan-financiero-2027/real-vs-plan.webp" alt="Gráfico del plan 2027: beneficio previsto y real de cada mes" width="1420" height="540" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div></div>
-  </div>
-</section>
-<section class="sec sec--soft">
-  <div class="w ben">
-    <div>
-      <h2 class="h2">Sin Excel <span class="grad">y sin saber de finanzas</span></h2>
-      <p class="t">Un Excel lo descargas y te olvidas. Aquí el plan se actualiza solo con tu día a día: si ya usas Godolphy, partimos de tus citas y gastos reales. Tú pones los números, Godolphy hace los cálculos.</p>
-      <a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=plan" data-cta="ben3" data-gd-direct>Crear mi plan gratis →</a>
-    </div>
-    <div><div class="ph-wrap " data-ph="paso-meses.webp · 1200×900 px · tabla de 12 meses"><img src="/lp/plan-financiero-2027/paso-meses.webp" alt="Facturación de los últimos 12 meses leída de un documento" width="1200" height="900" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div></div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="w">
-    <h2 class="h2">Tu plan 2027 en 3 pasos: <span class="grad">tú pones los números, Godolphy calcula</span></h2>
-    <div class="vid"><div class="vbox"><video muted playsinline loop preload="none" data-vid="tutorial-plan" poster="/lp/plan-financiero-2027/tutorial-poster.webp" width="1280" height="720"><source src="/lp/plan-financiero-2027/tutorial-plan-financiero.mp4" type="video/mp4"></video><button type="button" class="vsound" aria-label="Activar el sonido del vídeo"><span class="ico--i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/></svg></span> Activa la voz</button></div><p>Así se crea el plan, paso a paso (2 min).</p></div>
-    <div class="steps2"><div class="step2"><span class="n grad">01</span><h3>Pones tus números.</h3><p>Tu facturación del año pasado (subes un documento o la escribes) y tus gastos. Si ya usas Godolphy, partimos de tus citas y gastos reales.</p><div class="ph-wrap " data-ph="paso-numeros.webp · 1270×650 px · números de partida"><img src="/lp/plan-financiero-2027/paso-numeros.webp" alt="Paso 1 del plan: tus números de partida" width="1270" height="650" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div></div><div class="step2"><span class="n grad">02</span><h3>Eliges +20 % (o lo que tú quieras).</h3><p>Godolphy reparte el objetivo en una cifra para cada mes.</p><div class="ph-wrap " data-ph="paso-crecer.webp · 1360×760 px · % de crecimiento"><img src="/lp/plan-financiero-2027/paso-crecer.webp" alt="Paso 2 del plan: cuánto quieres crecer en 2027" width="1360" height="760" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div></div><div class="step2"><span class="n grad">03</span><h3>Haces el seguimiento mes a mes.</h3><p>Ves lo real frente a lo planificado y, si te desvías, la IA te avisa a tiempo.</p><div class="ph-wrap " data-ph="real-vs-plan.webp · 1420×540 px · seguimiento mes a mes"><img src="/lp/plan-financiero-2027/real-vs-plan.webp" alt="Seguimiento mes a mes: beneficio previsto y real" width="1420" height="540" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div></div></div>
-    <a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=plan" data-cta="steps" data-gd-direct>Crear mi plan gratis →</a>
+    <div class="bstack"><div class="ph-wrap " data-ph="objetivos-mes.webp · 720×680 px · objetivos del mes"><img src="/lp/plan-financiero-2027/objetivos-mes.webp" alt="Objetivos de un mes del plan: citas, facturación y gastos" width="720" height="680" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div><div class="ph-wrap " data-ph="real-vs-plan.webp · 1420×540 px · gráfico real vs plan"><img src="/lp/plan-financiero-2027/real-vs-plan.webp" alt="Gráfico del plan 2027: beneficio previsto y real de cada mes" width="1420" height="540" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove();"></div></div>
   </div>
 </section>
 
@@ -391,8 +374,6 @@ a{color:inherit;}
     <div class="faq"><details><summary>¿El +20 % está garantizado?</summary><p>No. El +20 % es el objetivo que te marcas tú. Godolphy lo convierte en una cifra para cada mes y te enseña si vas bien, para que puedas reaccionar a tiempo. Si prefieres otro porcentaje, eliges el que quieras.</p></details><details><summary>¿Necesito saber de finanzas?</summary><p>No. Pones tus números y Godolphy hace los cálculos.</p></details><details><summary>¿Sirve si no tengo historial?</summary><p>Sí, empiezas con tus números de partida.</p></details><details><summary>¿Necesito tarjeta?</summary><p>No. Te das de alta solo con tu email.</p></details><details><summary>¿Cuánto cuesta después?</summary><p>Los primeros 30 días son gratis. Después, el plan financiero está incluido en el plan Pro, desde 45 €/mes. Si no eliges plan, no pagas nada.</p></details></div>
   </div>
 </section>
-
-<section class="sec sec--soft"><div class="w"><h2 class="h2">Y no es solo un plan: <span class="grad">Godolphy es tu software de reservas y gestión con IA</span></h2><p class="plead">El plan financiero es una parte. Con la misma cuenta gestionas todo el día a día del salón, y cada cita que entra alimenta tu plan sola.</p><div class="pgrid"><div class="pitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><div><h3>Reservas online 24 h</h3><p>Tus clientes reservan solos desde tu enlace, sin llamadas ni mensajes.</p></div></div><div class="pitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></span><div><h3>Recordatorios automáticos</h3><p>Avisos antes de cada cita para que no se olviden.</p></div></div><div class="pitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M7 15h4"/></svg></span><div><h3>Cobros y señal</h3><p>Cobra la señal al reservar y despídete de los plantones.</p></div></div><div class="pitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19a6 6 0 0 1 12 0"/><path d="M16 5.5a3 3 0 0 1 0 5.5M18 19a5.5 5.5 0 0 0-3-4.8"/></svg></span><div><h3>Agenda y equipo</h3><p>Horarios, ausencias y comisiones de cada profesional.</p></div></div><div class="pitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1.5S10 9 12 9c2 0 6 1 6-1.5S14 5 12 9"/></svg></span><div><h3>Tarjetas regalo y bonos</h3><p>Vende más con regalos y packs de sesiones.</p></div></div><div class="pitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><div><h3>Análisis con IA cada mes</h3><p>Qué servicios te hacen ganar dinero y qué clientes no vuelven.</p></div></div></div><p class="pmore"><a href="/funcionalidades/">Ver todas las funcionalidades →</a></p><div class="mcta"><a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=plan" data-cta="product" data-gd-direct>Crear mi plan gratis →</a></div></div></section>
 
 <section class="sec sec--soft" id="neus">
   <div class="w neus2">

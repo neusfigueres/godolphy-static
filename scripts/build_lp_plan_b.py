@@ -49,23 +49,14 @@ CONTRAST = [
     ('Creces «si sale».', 'Sabes cuánto tienes que facturar cada mes para llegar.'),
 ]
 
-BENEFITS = [
-    {
-        'h': 'Tu +20 % convertido en <span class="grad">una cifra para cada mes</span>',
-        'p': '«Facturar más» no se puede perseguir. «Facturar X este mes» sí. Pones tus números de partida, eliges el +20 % y Godolphy te dice cuánto te toca facturar cada mes para llegar.',
-        'img': ('objetivos-mes.webp', 720, 680, 'Objetivos de un mes del plan: citas, facturación y gastos', 'objetivos del mes'),
-    },
-    {
-        'h': '¿Vas por detrás? <span class="grad">Lo sabes este mes, no en diciembre</span>',
-        'p': 'Cada mes ves lo real frente a lo planificado. Y si un mes vas por debajo, la IA te avisa a tiempo para reaccionar.',
-        'img': ('real-vs-plan.webp', 1420, 540, 'Gráfico del plan 2027: beneficio previsto y real de cada mes', 'gráfico real vs plan'),
-    },
-    {
-        'h': 'Sin Excel <span class="grad">y sin saber de finanzas</span>',
-        'p': 'Un Excel lo descargas y te olvidas. Aquí el plan se actualiza solo con tu día a día: si ya usas Godolphy, partimos de tus citas y gastos reales. Tú pones los números, Godolphy hace los cálculos.',
-        'img': ('paso-meses.webp', 1200, 900, 'Facturación de los últimos 12 meses leída de un documento', 'tabla de 12 meses'),
-    },
-]
+BENEFIT = {
+    'h': 'Tu +20 % convertido en <span class="grad">una cifra para cada mes</span>, y la IA te avisa si te desvías',
+    'p': '«Facturar más» no se puede perseguir. «Facturar X este mes» sí. Godolphy reparte tu objetivo en una cifra para cada mes y, cada mes, te enseña lo real frente a lo planificado. Si vas por debajo, la IA te avisa a tiempo para reaccionar, no en diciembre.',
+    'imgs': [
+        ('objetivos-mes.webp', 720, 680, 'Objetivos de un mes del plan: citas, facturación y gastos', 'objetivos del mes'),
+        ('real-vs-plan.webp', 1420, 540, 'Gráfico del plan 2027: beneficio previsto y real de cada mes', 'gráfico real vs plan'),
+    ],
+}
 
 STEPS = [
     ('Pones tus números.', 'Tu facturación del año pasado (subes un documento o la escribes) y tus gastos. Si ya usas Godolphy, partimos de tus citas y gastos reales.'),
@@ -83,6 +74,11 @@ FAQ = [
 
 B_CSS = r'''
 .nw{white-space:nowrap;}
+.for{margin:-6px 0 18px;font-size:14px;font-weight:700;color:var(--v);}
+.lead2{font-size:18px;line-height:1.6;color:var(--muted);max-width:760px;margin:-6px 0 26px;}
+.what2{max-width:820px;}
+.what2 p{font-size:18px;line-height:1.6;color:var(--ink);margin:0;}
+.bstack{display:grid;gap:14px;}
 .tag{display:inline-flex;align-items:center;gap:8px;background:#02021e;color:#fff;font:800 13px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:9px 14px;border-radius:999px;margin:0 0 18px;}
 .tag i{font-style:normal;color:var(--y);}
 .hero2 h1 .big{display:block;}
@@ -113,6 +109,7 @@ B_CSS = r'''
   .vs,.ben{grid-template-columns:1fr;gap:22px;}
   .ben.rev > :first-child{order:0;}
   .ben p.t{font-size:16px;}
+  .lead2,.what2 p{font-size:16px;}
   .proof p{font-size:12.5px;padding:9px 11px;}
   .tag{margin:0 0 12px;}
 }
@@ -124,28 +121,17 @@ def page():
     fud = ''.join(f'<li>{e(x)}</li>' for x in FUD)
     vs_no = ''.join(f'<li>{e(a)}</li>' for a, _ in CONTRAST)
     vs_si = ''.join(f'<li>{e(b)}</li>' for _, b in CONTRAST)
-    bens = []
-    for i, b in enumerate(BENEFITS):
-        if 'img' in b:
-            vis = shot(*b['img'])
-        elif 'imgs' in b:
-            vis = '<div class="pics">' + ''.join(shot(*x) for x in b['imgs']) + '</div>'
-        else:
-            n, t, src = b['stat']
-            vis = f'<div class="stat"><b class="grad">{e(n)}</b><p>{e(t)}</p><small>{e(src)}</small></div>'
-        soft = ' sec--soft' if i % 2 == 0 else ''
-        rev = ' rev' if i % 2 else ''
-        bens.append(f'''<section class="sec{soft}">
-  <div class="w ben{rev}">
+    bimgs = ''.join(shot(*x) for x in BENEFIT['imgs'])
+    ben = f'''<section class="sec sec--soft">
+  <div class="w ben">
     <div>
-      <h2 class="h2">{b['h']}</h2>
-      <p class="t">{e(b['p'])}</p>
-      {cta(f'ben{i + 1}')}
+      <h2 class="h2">{BENEFIT['h']}</h2>
+      <p class="t">{e(BENEFIT['p'])}</p>
+      {cta('ben')}
     </div>
-    <div>{vis}</div>
+    <div class="bstack">{bimgs}</div>
   </div>
-</section>''')
-    bens = '\n'.join(bens)
+</section>'''
     step_shots = [
         shot('paso-numeros.webp', 1270, 650, 'Paso 1 del plan: tus números de partida', 'números de partida'),
         shot('paso-crecer.webp', 1360, 760, 'Paso 2 del plan: cuánto quieres crecer en 2027', '% de crecimiento'),
@@ -188,7 +174,8 @@ def page():
     <div>
       <p class="tag"><i>●</i> Mueve el culo · Plan 2027</p>
       <h1>Incrementa tu {mark('beneficio')} un {mark('20&nbsp;%')} <span class="nw">este 2027</span> <span class="big">creando tu <span class="nw">{circ('<span class="grad">PLAN financiero</span>')}.</span></span></h1>
-      <p class="sub">Godolphy convierte tu +20 % en una cifra para cada mes y te avisa si te desvías. <b>Gratis, sin Excel</b> y sin saber de finanzas.<span id="cd" hidden> Quedan <b id="cd-n"></b> para enero.</span></p>
+      <p class="sub">Una inteligencia artificial que funciona como tu consultora: tú pones tus números y ella te crea el plan, paso a paso. <b>Gratis, sin Excel</b> y sin saber de finanzas.<span id="cd" hidden> Quedan <b id="cd-n"></b> para enero.</span></p>
+      <p class="for">Para peluquerías, centros de estética y salones de uñas</p>
       {cta('hero')}
       <ul class="fud">{fud}</ul>
       <div class="proof">
@@ -204,11 +191,22 @@ def page():
   </div>
 </section>
 
-{testimonials_html()}
+<section class="sec" id="como">
+  <div class="w">
+    <h2 class="h2">Tu plan 2027 en 3 pasos: <span class="grad">tú pones los números, la IA calcula</span></h2>
+    <p class="lead2">Sin Excel y sin saber de finanzas. Un Excel lo descargas y te olvidas; aquí el plan se actualiza solo con tu día a día. Si ya usas Godolphy, partimos de tus citas y gastos reales.</p>
+    {VIDEO}
+    <div class="steps2">{steps}</div>
+    {cta('steps')}
+  </div>
+</section>
 
-{salons_html()}
-
-{what_html(cta('what'))}
+<section class="sec sec--soft">
+  <div class="w what2">
+    <h2 class="h2">¿Qué es un <span class="grad">plan financiero</span>?</h2>
+    <p>Es tu objetivo del año convertido en números de cada mes: cuánto tienes que facturar, cuánto puedes gastar y cuánto te queda. Así sabes cada mes si vas bien o si tienes que cambiar algo.</p>
+  </div>
+</section>
 
 <section class="sec">
   <div class="w">
@@ -220,24 +218,9 @@ def page():
   </div>
 </section>
 
-<section class="sec sec--soft">
-  <div class="w">
-    <h2 class="h2">Por qué un plan financiero: <span class="grad">quien se marca un objetivo llega más lejos</span></h2>
-    {why_cards()}
-    <div class="mcta">{cta('why')}</div>
-  </div>
-</section>
+{testimonials_html()}
 
-{bens}
-
-<section class="sec">
-  <div class="w">
-    <h2 class="h2">Tu plan 2027 en 3 pasos: <span class="grad">tú pones los números, Godolphy calcula</span></h2>
-    {VIDEO}
-    <div class="steps2">{steps}</div>
-    {cta('steps')}
-  </div>
-</section>
+{ben}
 
 <section class="sec">
   <div class="w">
@@ -245,8 +228,6 @@ def page():
     <div class="faq">{faq}</div>
   </div>
 </section>
-
-{product_html('<div class="mcta">' + cta('product') + '</div>')}
 
 <section class="sec sec--soft" id="neus">
   <div class="w neus2">
