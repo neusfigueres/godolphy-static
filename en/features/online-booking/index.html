@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- PostHog Analytics -->
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_t3RTrad2yBcZJ9qunm42UXtgxSjqNXe9cEyyw7GcYFYE', {
+    persistence: (function(){try{return localStorage.getItem('gd_consent')==='granted'?'localStorage+cookie':'memory'}catch(e){return 'memory'}})(),
+    api_host: 'https://eu.i.posthog.com',
+    cross_subdomain_cookie: true,
+    capture_pageview: true,
+    capture_pageleave: true,
+    defaults: '2026-01-30'
+  });
+</script>
+<script src="/assets/tracking.js"></script>
+<script src="/assets/signup-modal.js" async></script>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online booking for beauty and hair salons | Godolphy</title>
+  <meta name="description" content="24/7 online booking system for your salon. Your clients book from any device. Automatic confirmations and reminders by WhatsApp and email." />
+  <link rel="alternate" hreflang="es" href="https://www.godolphy.com/funcionalidades/reservas-online/" />
+  <link rel="alternate" hreflang="en" href="https://www.godolphy.com/en/features/online-booking/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.godolphy.com/funcionalidades/reservas-online/" />
+  <link rel="canonical" href="https://www.godolphy.com/en/features/online-booking/" />
+  <meta property="og:title" content="Online booking for beauty and hair salons | Godolphy" />
+  <meta property="og:description" content="24/7 online booking system for your salon. Your clients book from any device. Automatic confirmations and reminders by WhatsApp and email." />
+  <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"></noscript>
+  <style>
+    body{font-family:'Plus Jakarta Sans',sans-serif;margin:0;overflow-x:hidden;}
+    .font-gabarito{font-family:'Gabarito',sans-serif;}
+    .hero-bg{background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);}
+    .feat-section{padding:80px 40px;}
+    .feat-section.alt{background:#f8f7ff;}
+    .feat-content{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+    .feat-content.rev>.feat-text{order:2;}.feat-content.rev>.feat-img{order:1;}
+    .feat-text h2{font-family:'Gabarito',sans-serif;font-size:36px;font-weight:700;color:#02021e;line-height:1.15;margin:0 0 16px;}
+    .feat-text p{color:rgba(2,2,30,.65);font-size:16px;line-height:1.7;margin:0 0 14px;}
+    .feat-text p:last-child{margin:0;}
+    .callout{background:#f0ecff;border-left:3px solid #631cff;border-radius:0 12px 12px 0;padding:16px 20px;margin:16px 0;color:#3a0aaa;font-size:14px;line-height:1.65;font-style:italic;}
+    .bullet{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px;}
+    .bullet svg{flex-shrink:0;margin-top:4px;}
+    .bullet span{color:rgba(2,2,30,.65);font-size:15px;line-height:1.65;}
+    .feat-img{background:linear-gradient(135deg,#f0ecff 0%,#e8e0ff 100%);border-radius:24px;min-height:380px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(99,28,255,.1);}
+    @media(max-width:960px){.feat-content{grid-template-columns:1fr;gap:40px;}.feat-content.rev>.feat-text{order:0;}.feat-content.rev>.feat-img{order:0;}}
+    @media(max-width:768px){nav ul{display:none!important;}nav>div>div{display:none!important;}nav>div{padding:0 20px!important;}#nav-hamburger{display:flex!important;}.feat-section{padding:60px 20px;}.feat-text h2{font-size:28px;}section.hero-bg{padding:120px 20px 60px!important;}section.hero-bg h1{font-size:32px!important;line-height:1.15!important;}section.hero-bg p{font-size:15px!important;}div[style*="padding:80px 60px"]{padding:40px 24px!important;}h2[style*="font-size:46px"]{font-size:28px!important;}.faq-btn span{font-size:15px!important;}}
+  .faq-item{border-bottom:1px solid rgba(2,2,30,.1);}.faq-btn{width:100%;background:none;border:none;text-align:left;cursor:pointer;padding:24px 0;display:flex;justify-content:space-between;align-items:center;}.faq-body{display:none;padding:0 0 24px;}.faq-body.open{display:block;}.faq-icon{transition:transform .3s;flex-shrink:0;margin-left:16px;}.faq-icon.open{transform:rotate(45deg);}
+  
+  /* ── FOOTER GRID MOBILE FIX ── */
+  @media(max-width:768px){
+    div[style*="grid-template-columns:2fr 1fr 1fr 1fr"]{grid-template-columns:1fr!important;gap:32px!important;}
+  }
+
+  /* ── FOOTER OVERFLOW FIX ── */
+  footer{box-sizing:border-box;width:100%;overflow-x:hidden;}
+  @media(max-width:768px){
+    footer{padding:48px 20px 24px!important;}
+    footer > div{padding:0!important;max-width:100%!important;}
+    div[style*="justify-content:space-between;align-items:center"]{flex-direction:column!important;align-items:flex-start!important;gap:16px!important;}
+    footer div[style*="display:flex;gap:24px"]{flex-wrap:wrap!important;}
+  }
+
+  /* ── FOOTER MOBILE SIMPLIFY ── */
+  @media(max-width:768px){
+    /* Hide nav columns: keep only col 1 (logo + contact) */
+    div[style*="grid-template-columns:2fr 1fr 1fr 1fr"] > div:nth-child(n+2),
+    div[style*="grid-template-columns:1fr 1fr 1fr 1fr"] > div:nth-child(n+2){display:none!important;}
+    /* Force single column */
+    div[style*="grid-template-columns:2fr 1fr 1fr 1fr"],
+    div[style*="grid-template-columns:1fr 1fr 1fr 1fr"]{grid-template-columns:1fr!important;gap:0!important;margin-bottom:32px!important;}
+    /* Show mobile CTA */
+    .footer-mobile-cta{display:inline-block!important;}
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Godolphy",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "url": "https://www.godolphy.com",
+  "offers": {
+    "@type": "Offer",
+    "price": "33",
+    "priceCurrency": "EUR"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can clients book from their phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Godolphy’s booking page is optimised for mobile. Clients book in seconds from any device, without downloading any app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I put my logo and colours on the booking page?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The booking page shows your business’s logo and colours on every plan. Your clients get an experience consistent with your brand from the first click."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do bookings sync with my calendar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All bookings appear automatically in your Godolphy calendar in real time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I set a minimum notice for bookings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can set how many hours or days’ notice is needed to book."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Godolphy comply with Verifactu (Spain)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. For businesses in Spain, Godolphy has Verifactu built in: each payment is sent automatically to the Spanish tax agency through a specialist provider and generates a receipt with the VERI*FACTU QR code. You don’t need any other software or digital certificate. It is activated with your paid subscription; it isn’t active during the free trial."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/gx-pages.css">
+</head>
+<body style="overflow-x:hidden">
+<nav style="position:absolute;top:0;left:0;right:0;z-index:50;padding:14px 0;"><div style="max-width:1320px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;"><a href="/en/"><img src="/wp-images/logo.png" alt="Godolphy" style="height:40px;width:auto;"/></a><ul style="display:flex;gap:32px;list-style:none;margin:0;padding:0;"><li><a href="/en/industries/" style="color:#fff;font-size:14px;font-weight:500;text-decoration:none;">Industries</a></li><li><a href="/en/features/" style="color:#fff;font-size:14px;font-weight:500;text-decoration:none;">Features</a></li><li><a href="https://www.godolphy.com/blog/" style="color:#fff;font-size:14px;font-weight:500;text-decoration:none;">Blog</a></li><li><a href="/en/pricing/" style="color:#fff;font-size:14px;font-weight:500;text-decoration:none;">Pricing</a></li></ul><div style="display:flex;gap:12px;"><a href="https://app.godolphy.com/auth/sign-up" style="border:2px solid #fff;color:#fff;font-size:14px;font-weight:600;padding:8px 28px;border-radius:20px;text-decoration:none;">Try it free for 30 days</a></div>
+    <!-- Hamburger (mobile only) -->
+    <button id="nav-hamburger" onclick="toggleMobileNav()" aria-label="Open menu" style="display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;cursor:pointer;padding:4px;">
+      <span style="display:block;width:24px;height:2px;background:#fff;border-radius:2px;"></span>
+      <span style="display:block;width:24px;height:2px;background:#fff;border-radius:2px;"></span>
+      <span style="display:block;width:24px;height:2px;background:#fff;border-radius:2px;"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile nav overlay -->
+<div id="mobile-nav" style="display:none;position:fixed;inset:0;z-index:200;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);flex-direction:column;padding:24px 24px 40px;">
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:48px;">
+    <a href="/en/"><img src="/wp-images/logo.png" alt="Godolphy" style="height:36px;width:auto;"/></a>
+    <button onclick="toggleMobileNav()" aria-label="Close menu" style="background:none;border:none;cursor:pointer;padding:4px;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <nav style="display:flex;flex-direction:column;gap:0;flex:1;">
+    <a href="/en/industries/" style="color:#fff;font-size:22px;font-weight:600;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.15);font-family:'Gabarito',sans-serif;">Industries</a>
+    <a href="/en/features/" style="color:#fff;font-size:22px;font-weight:600;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.15);font-family:'Gabarito',sans-serif;">Features</a>
+    <a href="https://www.godolphy.com/blog/" style="color:#fff;font-size:22px;font-weight:600;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.15);font-family:'Gabarito',sans-serif;">Blog</a>
+    <a href="/en/pricing/" style="color:#fff;font-size:22px;font-weight:600;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.15);font-family:'Gabarito',sans-serif;">Pricing</a>
+  </nav>
+  <div style="display:flex;flex-direction:column;gap:12px;margin-top:32px;">
+    
+    <a href="https://app.godolphy.com/auth/sign-up" style="border:2px solid #fff;color:#fff;font-size:16px;font-weight:700;padding:14px 24px;border-radius:20px;text-decoration:none;text-align:center;">Try it free for 30 days</a>
+  </div>
+</div>
+
+<script>
+function toggleMobileNav(){
+  var o=document.getElementById('mobile-nav');
+  var open=o.style.display==='flex';
+  o.style.display=open?'none':'flex';
+  document.body.style.overflow=open?'':'hidden';
+}
+</script>
+
+
+
+<main>
+<section class="hero-bg" style="position:relative;padding:130px 40px 100px;text-align:center;overflow:hidden;">
+  <div style="display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;background:rgba(255,255,255,.15);border-radius:20px;margin-bottom:28px;">
+    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+  </div>
+  <h1 class="font-gabarito" style="color:#fff;font-size:56px;font-weight:700;margin:0 0 20px;line-height:1.05;">Online booking for hair and beauty salons — 24/7, no phone calls</h1>
+  <p style="color:rgba(255,255,255,.85);font-size:20px;line-height:1.6;max-width:680px;margin:0 auto;">Let clients book at any time and make changes within your business policy. Manage payments and deposits so you never lose an appointment.</p>
+  <div style="margin-top:36px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+    <a href="https://app.godolphy.com/auth/sign-up" style="background:#EEFE3A;color:#02021e;font-size:16px;font-weight:700;padding:14px 36px;border-radius:20px;text-decoration:none;">Try it free for 30 days</a>
+    
+  </div>
+  <div style="position:absolute;bottom:-1px;left:0;right:0;line-height:0;"><svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="display:block;width:100%;height:60px;"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#fff"/></svg></div>
+</section>
+
+<section class="feat-section">
+  <div class="feat-content">
+    <div class="feat-text">
+      <h2>Booking built into your website or via a link.</h2>
+      <p>Let your clients book appointments straight from your website or through a link shared on WhatsApp, social media or a QR code. With 24/7 online booking you’ll cut down on calls and reception work.</p>
+      <div class="callout">35% of bookings are made outside opening hours, so by offering online booking you win appointments without having to reply outside your working hours.</div>
+    </div>
+    <img src="/images/producto/booking-portada.webp" alt="Online booking built into your website" style="width:100%;display:block;" loading="lazy" />
+  </div>
+</section>
+
+<section class="feat-section alt">
+  <div class="feat-content rev">
+    <div class="feat-text">
+      <h2>Bookings via Facebook, WhatsApp, QR and more.</h2>
+      <p>Make it easy for clients to book however suits them. With our online booking system, they can book not only from your website but also through Facebook, WhatsApp, direct links and QR codes.</p>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>WhatsApp and Facebook: share your link in messages, stories or posts.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>QR code: print it in your salon or on business cards for booking in seconds.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Shared link: spread your link on social media, in emails or on any platform.</span></div>
+    </div>
+    <img src="img/s2-canales-reserva.png" alt="Bookings via WhatsApp, QR and social media" style="width:100%;display:block;" loading="lazy" />
+  </div>
+</section>
+
+<section class="feat-section">
+  <div class="feat-content">
+    <div class="feat-text">
+      <h2>Let clients choose team member, time, location and add-ons.</h2>
+      <p>Give your clients full flexibility when booking.</p>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span><strong>Team member:</strong> let them choose their preferred specialist.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span><strong>Day and time:</strong> the time that suits them best within your availability.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span><strong>Location:</strong> choose between your salon or a home visit.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span><strong>Add-ons:</strong> set up extra services that affect the price and time.</span></div>
+    </div>
+    <img src="/images/producto/booking-profesional.webp" alt="Choosing team member, time and add-ons" style="width:100%;display:block;" loading="lazy" />
+  </div>
+</section>
+
+<section class="feat-section alt">
+  <div class="feat-content rev">
+    <div class="feat-text">
+      <h2>Dynamic pricing to increase your revenue.</h2>
+      <p>Adapt your rates to demand and service conditions with flexible pricing.</p>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span><strong>Day of the week:</strong> apply special rates for busier or quieter days.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span><strong>Time:</strong> different prices at quiet or peak times.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span><strong>Location:</strong> adjust prices if the service is a home visit.</span></div>
+    </div>
+    <img src="img/s4-precios-dinamicos.png" alt="Dynamic pricing to increase revenue" style="width:100%;display:block;" loading="lazy" />
+  </div>
+</section>
+
+<section class="feat-section">
+  <div class="feat-content">
+    <div class="feat-text">
+      <h2>Require clients to choose mandatory add-ons.</h2>
+      <p>Have your clients choose extra services based on what they need, ensuring a complete experience with no surprises.</p>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Extra services: massage, polish removal, repairs, oven cleaning, etc.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Equipment or products tailored to the type of service.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Extra charges for services in hospitals, homes without a lift, etc.</span></div>
+    </div>
+    <img src="/images/producto/booking-extra-obligatorio.webp" alt="Mandatory add-ons at booking" style="width:100%;display:block;" loading="lazy" />
+  </div>
+</section>
+
+<section class="feat-section alt">
+  <div class="feat-content rev">
+    <div class="feat-text">
+      <h2>Ask for a deposit and acceptance of your cancellation policy.</h2>
+      <p>Make sure your clients commit to their appointments clearly and transparently, minimising the risk of last-minute cancellations.</p>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>A deposit as a percentage or fixed amount to confirm the booking.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>A customisable cancellation policy that must be accepted before confirming.</span></div>
+    </div>
+    <img src="/images/producto/booking-resumen.webp" alt="Deposit and cancellation policy" style="max-height:500px;width:auto;display:block;margin:0 auto;" loading="lazy" />
+  </div>
+</section>
+
+<section class="feat-section">
+  <div class="feat-content">
+    <div class="feat-text">
+      <h2>Automatic calculation so appointments never overlap.</h2>
+      <p>Our system calculates availability automatically, making sure appointments don’t overlap and your calendar runs efficiently.</p>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Schedule optimisation: automatically blocks the right time slots.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Time between appointments: set buffers for cleaning, preparation or travel.</span></div>
+    </div>
+    <img src="/images/producto/booking-fecha-hora.webp" alt="Automatic calculation with no overlaps" style="max-height:500px;width:auto;display:block;margin:0 auto;" loading="lazy" />
+  </div>
+</section>
+
+<section class="feat-section alt">
+  <div class="feat-content rev">
+    <div class="feat-text">
+      <h2>Send automatic notifications to clients.</h2>
+      <p>Keep your clients up to date with their appointments with automatic WhatsApp and email notifications.</p>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Instant automatic booking confirmation.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Reminders 24–48h before to reduce last-minute cancellations.</span></div>
+      <div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Add your logo and brand colours to the booking widget.</span></div>
+    </div>
+    <img src="img/s8-notificaciones.png" alt="Automatic WhatsApp and email notifications" style="width:100%;display:block;" loading="lazy" />
+  </div>
+</section>
+
+
+<section class="feat-section alt">
+  <div class="feat-content">
+    <div class="feat-text">
+      <h2>Book several services at once, with a single payment</h2>
+      <p>Godolphy lets your clients add several bookings in one session and pay for everything at once. For example: a manicure with Ana on Monday and a massage with Laura on Wednesday — one transaction, two separate bookings in your calendar.</p><p style="margin-top:16px;">Within each booking, the client can combine several back-to-back services with the same team member. The system calculates the total duration and blocks exactly that time in the calendar. No overlaps, no manual work.</p><div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>One payment for multiple bookings</span></div><div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Combined services in one appointment (e.g. manicure + pedicure = 1h 45min blocked)</span></div><div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>The system automatically checks that the team member can do all the services</span></div>
+    </div>
+    <div style="background:linear-gradient(135deg,#f0ebff,#e0d5ff);border-radius:24px;padding:32px;"><div style="background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(99,28,255,.1);"><div style="font-size:13px;font-weight:600;color:#631cff;margin-bottom:16px;letter-spacing:.05em;">BOOKING SUMMARY</div><div style="display:flex;flex-direction:column;gap:10px;"><div style="background:#f8f7ff;border-radius:10px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;"><div><div style="font-size:14px;font-weight:600;color:#02021e;">Manicure with Ana</div><div style="font-size:12px;color:rgba(2,2,30,.5);">Monday 12 May · 10:00</div></div><div style="font-size:14px;font-weight:700;color:#631cff;">€45</div></div><div style="background:#f8f7ff;border-radius:10px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;"><div><div style="font-size:14px;font-weight:600;color:#02021e;">Massage with Laura</div><div style="font-size:12px;color:rgba(2,2,30,.5);">Wednesday 14 May · 11:30</div></div><div style="font-size:14px;font-weight:700;color:#631cff;">€60</div></div><div style="border-top:1px solid rgba(2,2,30,.08);margin-top:4px;padding-top:12px;display:flex;justify-content:space-between;align-items:center;"><div style="font-size:15px;font-weight:700;color:#02021e;">Total</div><div style="font-size:20px;font-weight:800;color:#631cff;">€105</div></div><div style="background:linear-gradient(90deg,#9B4FE8,#631cff);color:#fff;text-align:center;padding:12px;border-radius:10px;font-size:14px;font-weight:600;margin-top:4px;">Pay for everything at once</div></div></div></div>
+  </div>
+</section>
+
+<section class="feat-section">
+  <div class="feat-content">
+    <div class="feat-text">
+      <h2>Your booking page, with your look</h2>
+      <p>Godolphy’s booking page can be customised with your logo and brand colour. Your clients see an experience consistent with your business, not a generic third-party page.</p><div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Your logo and brand colours throughout the booking experience</span></div><div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Custom domain (booking.yourbusiness.com) available on the Max plan</span></div><div class="bullet"><svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>A public page, accessible from any device 24 hours a day</span></div><p style="margin-top:16px;">You can share the link on Instagram, WhatsApp, Google Business Profile or wherever you like. Without sending your clients to an external platform branded by another company.</p>
+    </div>
+    <div style="background:linear-gradient(135deg,#f0ebff,#e0d5ff);border-radius:24px;padding:32px;"><div style="background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(99,28,255,.1);"><div style="background:linear-gradient(90deg,#9B4FE8,#631cff);padding:16px 20px;display:flex;align-items:center;gap:10px;"><div style="width:32px;height:32px;border-radius:8px;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><div><div style="font-size:12px;font-weight:600;color:#fff;">Your Business</div><div style="font-size:10px;color:rgba(255,255,255,.7);">booking.yourbusiness.com</div></div></div><div style="padding:20px;"><div style="font-size:13px;font-weight:600;color:#02021e;margin-bottom:12px;">Choose a service</div><div style="display:flex;flex-direction:column;gap:8px;"><div style="border:1.5px solid #631cff;border-radius:10px;padding:10px 14px;font-size:13px;color:#631cff;font-weight:600;">Basic manicure · 45 min · €30</div><div style="border:1.5px solid rgba(2,2,30,.1);border-radius:10px;padding:10px 14px;font-size:13px;color:#02021e;">Pedicure · 60 min · €45</div><div style="border:1.5px solid rgba(2,2,30,.1);border-radius:10px;padding:10px 14px;font-size:13px;color:#02021e;">Nail art · 90 min · €65</div></div><div style="background:linear-gradient(90deg,#9B4FE8,#631cff);color:#fff;text-align:center;padding:12px;border-radius:10px;font-size:13px;font-weight:600;margin-top:16px;">Continue →</div></div></div></div>
+  </div>
+</section>
+<section style="background:#f8f7ff;padding:80px 40px;"><div style="max-width:900px;margin:0 auto;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);border-radius:32px;padding:80px 60px;text-align:center;"><h2 class="font-gabarito" style="color:#fff;font-size:46px;line-height:1.1;font-weight:700;margin:0 0 20px;">Start free today</h2><p style="color:rgba(255,255,255,.85);font-size:18px;line-height:1.6;max-width:560px;margin:0 auto 40px;">No credit card. No lock-in. 30 days to try everything Godolphy can do.</p><div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;"><a href="https://app.godolphy.com/auth/sign-up" style="background:#EEFE3A;color:#02021e;font-size:18px;font-weight:700;padding:16px 40px;border-radius:20px;text-decoration:none;">Try it free for 30 days</a></div><p style="color:rgba(255,255,255,.6);font-size:14px;margin:20px 0 0;">30 days free · No credit card</p></div></section>
+
+
+<!-- SEO text block -->
+<section style="background:#fff;padding:80px 40px;">
+  <div style="max-width:780px;margin:0 auto;">
+    <h2 style="font-family:'Gabarito',sans-serif;font-size:32px;font-weight:700;color:#02021e;margin:0 0 28px;line-height:1.2;">Commission-free online booking for hair and beauty salons</h2>
+    <p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">The <strong>salon booking system</strong> built for beauty professionals. With Godolphy, your clients can access your <strong>online beauty salon calendar</strong> 24 hours a day, from any device, without calling or waiting.</p><p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">The <strong>online salon bookings</strong> fit straight into your Instagram bio, your Google Business Profile and your website. Every new booking appears in the calendar automatically, with no manual updating. Your clients can choose team member, service and time in seconds.</p><p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">Unlike platforms such as Fresha or Treatwell, Godolphy charges no commission on new clients. You pay a monthly subscription and all your <strong>24-hour bookings</strong> are yours, without giving up a percentage of each appointment.</p><p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">Your <strong>salon booking page</strong> can be customised with your colours, logo and cancellation policy. You can set the minimum notice for booking, the services available per team member and whether the client can choose their favourite team member.</p><p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0;">With <strong>booking without phone calls</strong>, you’re free of interruptions while you work and your client can book whenever they like. Try it free for 30 days and see how much time you can save each week.</p>
+  </div>
+</section>
+
+<!-- FAQ section -->
+
+<!-- RESERVAS_BRAND_SECTION -->
+<section style="background:#f8f7ff;padding:96px 40px;">
+  <div style="max-width:900px;margin:0 auto;display:flex;align-items:center;gap:64px;">
+    <div style="flex:1;">
+      <h2 class="font-gabarito" style="font-size:38px;font-weight:700;color:#02021e;margin:0 0 20px;line-height:1.15;">Your brand on every booking</h2>
+      <p style="color:rgba(2,2,30,.7);font-size:17px;line-height:1.75;margin:0 0 20px;">Godolphy’s booking page isn’t a generic page. From the first click, your client sees your logo and colours — on every plan, at no extra cost.</p>
+      <p style="color:rgba(2,2,30,.7);font-size:17px;line-height:1.75;margin:0 0 28px;">In your business settings you choose the logo shown on the booking page and in notifications, and your brand’s primary colour for buttons and visual elements. The result is a consistent experience that conveys professionalism and trust from the first click.</p>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <svg width="20" height="20" fill="url(#checkGrad)" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          <span style="color:rgba(2,2,30,.8);font-size:16px;">Your logo on the booking page and in emails</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <svg width="20" height="20" fill="url(#checkGrad)" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          <span style="color:rgba(2,2,30,.8);font-size:16px;">Brand colour on buttons and visual elements</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <svg width="20" height="20" fill="url(#checkGrad)" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          <span style="color:rgba(2,2,30,.8);font-size:16px;">Available on every plan from day one</span>
+        </div>
+      </div>
+    </div>
+    <div style="flex:1;background:linear-gradient(135deg,#f0ebff,#e0d5ff);border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:16px;">
+      <div style="background:#fff;border-radius:14px;padding:20px 24px;display:flex;align-items:center;gap:16px;box-shadow:0 2px 12px rgba(99,28,255,.08);">
+        <div style="width:40px;height:40px;background:linear-gradient(135deg,#9B4FE8,#631cff);border-radius:10px;flex-shrink:0;"></div>
+        <div><p style="color:#02021e;font-size:14px;font-weight:600;margin:0;">Your logo here</p><p style="color:rgba(2,2,30,.4);font-size:12px;margin:0;">PNG or SVG format recommended</p></div>
+      </div>
+      <div style="background:#fff;border-radius:14px;padding:20px 24px;box-shadow:0 2px 12px rgba(99,28,255,.08);">
+        <p style="color:rgba(2,2,30,.5);font-size:12px;font-weight:600;margin:0 0 10px;letter-spacing:.05em;">PRIMARY COLOUR</p>
+        <div style="display:flex;gap:10px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:#631cff;"></div>
+          <div style="width:32px;height:32px;border-radius:8px;background:#9B4FE8;"></div>
+          <div style="width:32px;height:32px;border-radius:8px;background:#02021e;"></div>
+          <div style="width:32px;height:32px;border-radius:8px;background:#EEFE3A;border:1px solid rgba(0,0,0,.08);"></div>
+        </div>
+      </div>
+      <div style="background:#631cff;border-radius:14px;padding:16px 24px;text-align:center;">
+        <span style="color:#fff;font-size:15px;font-weight:600;">Book appointment →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- RESERVAS_EXTRAS_SECTION -->
+<section style="background:#fff;padding:96px 40px;">
+  <div style="max-width:900px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:56px;">
+      <h2 class="font-gabarito" style="font-size:38px;font-weight:700;color:#02021e;margin:0 0 16px;line-height:1.15;">Customisable services with add-ons</h2>
+      <p style="color:rgba(2,2,30,.6);font-size:17px;line-height:1.65;max-width:620px;margin:0 auto;">Each service can have add-ons the client chooses when booking — with extra time and price added automatically. No manual calculations.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-bottom:48px;">
+      <div style="border:1px solid rgba(2,2,30,.08);border-radius:16px;padding:28px;">
+        <div style="font-size:28px;margin-bottom:12px;">💅</div>
+        <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Basic manicure</p>
+        <p style="color:rgba(2,2,30,.5);font-size:13px;margin:0 0 12px;">45 min · €25</p>
+        <div style="background:#f8f7ff;border-radius:8px;padding:10px 12px;">
+          <p style="color:#631cff;font-size:13px;font-weight:600;margin:0 0 4px;">+ Colour gel</p>
+          <p style="color:rgba(2,2,30,.5);font-size:12px;margin:0;">+15 min · +€15</p>
+        </div>
+      </div>
+      <div style="border:1px solid rgba(2,2,30,.08);border-radius:16px;padding:28px;">
+        <div style="font-size:28px;margin-bottom:12px;">💆</div>
+        <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Relaxing massage</p>
+        <p style="color:rgba(2,2,30,.5);font-size:13px;margin:0 0 12px;">60 min · €50</p>
+        <div style="background:#f8f7ff;border-radius:8px;padding:10px 12px;">
+          <p style="color:#631cff;font-size:13px;font-weight:600;margin:0 0 4px;">+ Aromatherapy</p>
+          <p style="color:rgba(2,2,30,.5);font-size:12px;margin:0;">+10 min · +€10</p>
+        </div>
+      </div>
+      <div style="border:1px solid rgba(2,2,30,.08);border-radius:16px;padding:28px;">
+        <div style="font-size:28px;margin-bottom:12px;">✂️</div>
+        <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Haircut</p>
+        <p style="color:rgba(2,2,30,.5);font-size:13px;margin:0 0 12px;">45 min · €30</p>
+        <div style="background:#f8f7ff;border-radius:8px;padding:10px 12px;">
+          <p style="color:#631cff;font-size:13px;font-weight:600;margin:0 0 4px;">+ Moisturising treatment</p>
+          <p style="color:rgba(2,2,30,.5);font-size:12px;margin:0;">+20 min · +€20</p>
+        </div>
+      </div>
+    </div>
+    <div style="background:#f8f7ff;border-radius:20px;padding:36px;display:flex;gap:32px;flex-wrap:wrap;">
+      <div style="flex:1;min-width:180px;">
+        <p style="color:#631cff;font-size:13px;font-weight:600;letter-spacing:.05em;margin:0 0 6px;">AUTOMATIC TIMING</p>
+        <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 4px;">The calendar blocks the exact total duration</p>
+        <p style="color:rgba(2,2,30,.55);font-size:14px;margin:0;">Service + all selected add-ons.</p>
+      </div>
+      <div style="flex:1;min-width:180px;">
+        <p style="color:#631cff;font-size:13px;font-weight:600;letter-spacing:.05em;margin:0 0 6px;">AUTOMATIC PRICE</p>
+        <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 4px;">The total is calculated and charged with no manual work</p>
+        <p style="color:rgba(2,2,30,.55);font-size:14px;margin:0;">The client sees the final price before confirming.</p>
+      </div>
+      <div style="flex:1;min-width:180px;">
+        <p style="color:#631cff;font-size:13px;font-weight:600;letter-spacing:.05em;margin:0 0 6px;">YOU SET THE RULES</p>
+        <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 4px;">Optional or mandatory add-ons</p>
+        <p style="color:rgba(2,2,30,.55);font-size:14px;margin:0;">Single or multiple choice depending on the service.</p>
+      </div>
+    </div>
+    <div style="margin-top:32px;border:1px solid rgba(99,28,255,.12);border-radius:16px;padding:32px 36px;background:#faf9ff;">
+      <p style="color:#02021e;font-size:16px;font-weight:600;margin:0 0 20px;">You decide how each add-on works:</p>
+      <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:24px;">
+        <div style="display:flex;gap:16px;align-items:flex-start;">
+          <span style="flex-shrink:0;background:#631cff;color:#fff;font-size:11px;font-weight:700;letter-spacing:.04em;border-radius:6px;padding:3px 9px;margin-top:2px;">MANDATORY</span>
+          <p style="color:rgba(2,2,30,.7);font-size:15px;line-height:1.6;margin:0;">The client must choose an option before confirming the booking. Useful for service variants that always apply (e.g. polish type, length, finish).</p>
+        </div>
+        <div style="display:flex;gap:16px;align-items:flex-start;">
+          <span style="flex-shrink:0;background:rgba(99,28,255,.1);color:#631cff;font-size:11px;font-weight:700;letter-spacing:.04em;border-radius:6px;padding:3px 9px;margin-top:2px;">OPTIONAL</span>
+          <p style="color:rgba(2,2,30,.7);font-size:15px;line-height:1.6;margin:0;">The client can add it or not, as they prefer.</p>
+        </div>
+        <div style="display:flex;gap:16px;align-items:flex-start;">
+          <span style="flex-shrink:0;background:rgba(99,28,255,.1);color:#631cff;font-size:11px;font-weight:700;letter-spacing:.04em;border-radius:6px;padding:3px 9px;margin-top:2px;">SINGLE</span>
+          <p style="color:rgba(2,2,30,.7);font-size:15px;line-height:1.6;margin:0;">The client chooses just one option from several.</p>
+        </div>
+        <div style="display:flex;gap:16px;align-items:flex-start;">
+          <span style="flex-shrink:0;background:rgba(99,28,255,.1);color:#631cff;font-size:11px;font-weight:700;letter-spacing:.04em;border-radius:6px;padding:3px 9px;margin-top:2px;">MULTIPLE</span>
+          <p style="color:rgba(2,2,30,.7);font-size:15px;line-height:1.6;margin:0;">The client can combine several add-ons in the same booking.</p>
+        </div>
+      </div>
+      <p style="color:rgba(2,2,30,.55);font-size:14px;border-top:1px solid rgba(2,2,30,.07);padding-top:20px;margin:0;">The price and time of each add-on are added to the appointment total automatically.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;padding:96px 40px;"><div style="max-width:780px;margin:0 auto;"><div style="text-align:center;margin-bottom:56px;"><h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;font-weight:700;margin:0;">Frequently asked questions</h2></div>
+<div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Can clients book from their phone?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Yes. Godolphy’s booking page is optimised for mobile. Clients book in seconds from any device, without downloading any app.</p></div></div>
+<div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Can I put my logo and colours on the booking page?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Yes. The booking page shows your business’s logo and colours on every plan. Your clients get an experience consistent with your brand from the first click.</p></div></div>
+<div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Do bookings sync with my calendar?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">All bookings appear automatically in your Godolphy calendar in real time.</p></div></div>
+<div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Can I set a minimum notice for bookings?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Yes. You can set how many hours or days’ notice is needed to book.</p></div></div>
+    <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Does Godolphy comply with Verifactu (Spain)?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Yes. For businesses in Spain, Godolphy has Verifactu built in: each payment is sent automatically to the Spanish tax agency through a specialist provider and generates a receipt with the VERI*FACTU QR code. You don’t need any other software or digital certificate. It is activated with your paid subscription; it isn’t active during the free trial. .</p></div></div>
+</div></section>
+<script>function toggleFaq(btn){var body=btn.nextElementSibling;var icon=btn.querySelector(".faq-icon");body.classList.toggle("open");icon.classList.toggle("open");}</script>
+</main>
+<footer style="background:#02021e;padding:80px 40px 40px;;width:100%;max-width:100%;overflow-x:hidden;box-sizing:border-box"><div style="max-width:1200px;margin:0 auto;"><div style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:60px;margin-bottom:60px;"><div><img src="/wp-images/logo.png" alt="Godolphy" style="height:36px;margin-bottom:20px;display:block;width:auto;"/><p style="color:rgba(255,255,255,.5);font-size:14px;line-height:1.7;max-width:280px;margin:0;">AI booking software for service businesses.</p></div><div><h3 style="color:#fff;font-size:13px;font-weight:600;margin:0 0 20px;letter-spacing:.05em;">INDUSTRIES</h3><ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;"><li><a href="/sectores/software-para-peluquerias/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Hair salon</a></li><li><a href="/sectores/software-para-barberias/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Barbershop</a></li><li><a href="/sectores/software-para-centro-de-estetica-y-salones/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Beauty salon</a></li><li><a href="/sectores/software-para-salones-de-unas/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Nail salon</a></li><li><a href="/sectores/software-para-spa-y-masajes/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Spas and massage</a></li><li><a href="/sectores/software-para-profesionales-a-domicilio/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Mobile services</a></li></ul></div><div><h3 style="color:#fff;font-size:13px;font-weight:600;margin:0 0 20px;letter-spacing:.05em;">FEATURES</h3><ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;"><li><a href="/en/features/online-booking/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Online booking</a></li><li><a href="/en/features/calendar/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Calendar</a></li><li><a href="/en/features/team-and-hours/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Team and hours</a></li><li><a href="/en/features/payments-and-deposits/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Payments and deposits</a></li><li><a href="/en/features/client-management/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Client management</a></li><li><a href="/en/features/chat-and-notifications/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Chat and notifications</a></li><li><a href="/en/features/ai-client-retention/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">AI client retention</a></li><li><a href="/en/features/sales-and-reports/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Sales and reports</a></li><li><a href="/en/features/mobile-services/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Mobile services</a></li><li><a href="/en/features/coupons-and-gift-cards/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Coupons and gift cards</a></li><li><a href="/en/features/multiple-locations/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Multiple locations</a></li><li><a href="/en/features/team-geolocation/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Team geolocation</a></li></ul></div><div><h3 style="color:#fff;font-size:13px;font-weight:600;margin:0 0 20px;letter-spacing:.05em;">RESOURCES</h3><ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;"><li><a href="/blog/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Blog</a></li><li><a href="/ayuda/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Help centre</a></li><li></li><li><a href="/en/pricing/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Pricing</a></li><li><a href="https://app.godolphy.com/auth/sign-up" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Try it free for 30 days</a></li><li><a href="https://app.godolphy.com/auth/sign-up" target="_blank" style="color:#EEFE3A;font-size:14px;text-decoration:none;font-weight:600;">Try it free for 30 days</a></li></ul></div></div><div style="border-top:1px solid rgba(255,255,255,.1);padding-top:32px;display:flex;justify-content:space-between;align-items:center;"><p style="color:rgba(255,255,255,.3);font-size:13px;margin:0;">© 2026 Godolphy. All rights reserved.</p><div style="display:flex;gap:24px;"><a href="/politica-de-privacidad/" style="color:rgba(255,255,255,.3);font-size:13px;text-decoration:none;">Privacy</a><a href="/terminos-y-condiciones/" style="color:rgba(255,255,255,.3);font-size:13px;text-decoration:none;">Terms</a><a href="/politica-de-cookies/" style="color:rgba(255,255,255,.3);font-size:13px;text-decoration:none;">Cookies</a></div></div></div></footer>
+<script src="/assets/gx-pages.js" defer></script>
+</body>
+</html>
