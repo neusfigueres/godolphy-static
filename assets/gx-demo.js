@@ -1,6 +1,9 @@
 /* Godolphy · «Ver demo» (vídeo en ventana) y «Pide una demo con Neus» (formulario → /api/lead, fuente demo-neus).
    Botones: [data-gd-demo="video"] y [data-gd-demo="neus"]. data-sector en el botón = tipo de negocio. */
 (function () {
+  // Versión inglesa (páginas /en/): mismos textos traducidos
+  var TXT={"aria-label=\"Cerrar\"": "aria-label=\"Close\"", "Demo de Godolphy en vídeo": "Godolphy video demo", "Te enseño Godolphy en directo": "I’ll show you Godolphy live", "Soy Neus, la fundadora. Te escribo para buscar un día y te lo enseño con tus servicios: por videollamada o, si estás en Barcelona o alrededores, en tu negocio.": "I’m Neus, the founder. I’ll get in touch to find a day and show it to you with your own services, by video call (or at your business if you’re in or around Barcelona).", ">Nombre<": ">Name<", ">Teléfono<": ">Phone<", "Nombre de tu negocio": "Business name", "He leído y acepto la <a href=\"/politica-de-privacidad/\" target=\"_blank\" rel=\"noopener\">política de privacidad</a>.": "I have read and accept the <a href=\"/politica-de-privacidad/\" target=\"_blank\" rel=\"noopener\">privacy policy</a> (in Spanish).", "Quiero recibir novedades y consejos de Godolphy por email (opcional).": "I’d like to receive news and tips from Godolphy by email (optional).", "Pedir mi demo": "Request my demo", "Pide una demo con Neus": "Book a demo with Neus", "Escribe tu nombre.": "Please enter your name.", "Revisa el email.": "Please check your email.", "Revisa el teléfono.": "Please check your phone number.", "Tienes que aceptar la política de privacidad.": "You need to accept the privacy policy.", "Enviando…": "Sending…", "¡Hecho, ": "Done, ", "Te escribiré para buscar un día. Mientras tanto, puedes probar Godolphy gratis 30 días.": "I’ll be in touch to find a day. In the meantime, you can try Godolphy free for 30 days.", "Prueba gratis 30 días": "Try it free for 30 days", "No se ha podido enviar. Escríbeme a <a href=\"mailto:neus@godolphy.com\">neus@godolphy.com</a> y lo vemos.": "It couldn’t be sent. Email me at <a href=\"mailto:neus@godolphy.com\">neus@godolphy.com</a> and we’ll sort it out."};
+  var EN=(document.documentElement.lang||'').indexOf('en')===0;function tx(s){if(!EN||typeof s!=='string')return s;for(var k in TXT){s=s.split(k).join(TXT[k]);}return s;}
   var d = document, VIDEO = '/videos/godolphy-tour-720.mp4', POSTER = '/videos/godolphy-tour-poster.jpg';
   function track(ev, p) {
     try { if (window.posthog && posthog.capture) posthog.capture(ev, p || {}); } catch (e) {}
@@ -40,8 +43,8 @@
     close();
     lastFocus = d.activeElement;
     modal = d.createElement('div');
-    modal.className = 'gdm'; modal.setAttribute('role', 'dialog'); modal.setAttribute('aria-modal', 'true'); modal.setAttribute('aria-label', label);
-    modal.innerHTML = inner;
+    modal.className = 'gdm'; modal.setAttribute('role', 'dialog'); modal.setAttribute('aria-modal', 'true'); modal.setAttribute('aria-label', tx(label));
+    modal.innerHTML = tx(inner);
     modal.addEventListener('click', function (e) { if (e.target === modal || e.target.closest('.gdm-x')) close(); });
     d.body.appendChild(modal); d.body.style.overflow = 'hidden';
     requestAnimationFrame(function () { modal.classList.add('on'); });
@@ -76,11 +79,11 @@
     f.addEventListener('submit', function (e) {
       e.preventDefault(); err.textContent = '';
       var nombre = f.nombre.value.trim(), email = f.email.value.trim(), tel = f.telefono.value.trim();
-      if (!nombre) { err.textContent = 'Escribe tu nombre.'; return; }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'Revisa el email.'; return; }
-      if (tel.replace(/\D/g, '').length < 9) { err.textContent = 'Revisa el teléfono.'; return; }
-      if (!f.privacy.checked) { err.textContent = 'Tienes que aceptar la política de privacidad.'; return; }
-      b.disabled = true; b.textContent = 'Enviando…';
+      if (!nombre) { err.textContent = tx('Escribe tu nombre.'); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = tx('Revisa el email.'); return; }
+      if (tel.replace(/\D/g, '').length < 9) { err.textContent = tx('Revisa el teléfono.'); return; }
+      if (!f.privacy.checked) { err.textContent = tx('Tienes que aceptar la política de privacidad.'); return; }
+      b.disabled = true; b.textContent = tx('Enviando…');
       var utm = window.gdGetUtm ? window.gdGetUtm() : {};
       var lbl = function (n) { var x = f.querySelector('input[name=' + n + ']'); return x && x.parentNode ? x.parentNode.textContent.replace(/\s+/g, ' ').trim() : ''; };
       // Alta → API de Godolphy (/public/leads, avisa a Neus por email). Antes: /api/lead → ActiveCampaign.
@@ -95,12 +98,12 @@
           if (!x.ok || !x.j || x.j.success === false) throw new Error('save');
           track('lp_demo_requested', { sector: sector });
           try { if (window.fbq) fbq('track', 'Lead', { content_name: 'demo-neus' }); } catch (e2) {}
-          f.innerHTML = '<button type="button" class="gdm-x" aria-label="Cerrar">×</button><div class="gdm-ok"><b>¡Hecho, ' + nombre.replace(/[<>&"]/g, '') + '!</b><p>Te escribiré para buscar un día. Mientras tanto, puedes probar Godolphy gratis 30 días.</p>' +
-            '<a href="https://app.godolphy.com/auth/sign-up" style="display:inline-block;background:#631cff;color:#fff;font-weight:700;border-radius:999px;padding:13px 24px;text-decoration:none;">Prueba gratis 30 días</a></div>';
+          f.innerHTML = tx('<button type="button" class="gdm-x" aria-label="Cerrar">×</button><div class="gdm-ok"><b>¡Hecho, ' + nombre.replace(/[<>&"]/g, '') + '!</b><p>Te escribiré para buscar un día. Mientras tanto, puedes probar Godolphy gratis 30 días.</p>' +
+            '<a href="https://app.godolphy.com/auth/sign-up" style="display:inline-block;background:#631cff;color:#fff;font-weight:700;border-radius:999px;padding:13px 24px;text-decoration:none;">Prueba gratis 30 días</a></div>');
         })
         .catch(function () {
-          b.disabled = false; b.textContent = 'Pedir mi demo';
-          err.innerHTML = 'No se ha podido enviar. Escríbeme a <a href="mailto:neus@godolphy.com">neus@godolphy.com</a> y lo vemos.';
+          b.disabled = false; b.textContent = tx('Pedir mi demo');
+          err.innerHTML = tx('No se ha podido enviar. Escríbeme a <a href="mailto:neus@godolphy.com">neus@godolphy.com</a> y lo vemos.');
           track('lp_demo_request_failed', { sector: sector });
         });
     });

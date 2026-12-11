@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- PostHog Analytics -->
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_t3RTrad2yBcZJ9qunm42UXtgxSjqNXe9cEyyw7GcYFYE', {
+    persistence: (function(){try{return localStorage.getItem('gd_consent')==='granted'?'localStorage+cookie':'memory'}catch(e){return 'memory'}})(),
+    api_host: 'https://eu.i.posthog.com',
+    cross_subdomain_cookie: true,
+    capture_pageview: true,
+    capture_pageleave: true,
+    defaults: '2026-01-30'
+  });
+</script>
+<script src="/assets/tracking.js?v=en1"></script>
+<script src="/assets/signup-modal.js?v=en1" async></script>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbershop software — Online calendar and booking | Godolphy</title>
+  <meta name="description" content="Barbershop software with 24/7 online booking, each client with their barber, deposits at peak times and WhatsApp reminders. Try it free for 30 days." />
+  <link rel="alternate" hreflang="es" href="https://www.godolphy.com/sectores/software-para-barberias/" />
+  <link rel="alternate" hreflang="en" href="https://www.godolphy.com/en/industries/barbershop-software/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.godolphy.com/sectores/software-para-barberias/" />
+  <link rel="canonical" href="https://www.godolphy.com/en/industries/barbershop-software/" />
+  <meta property="og:title" content="Barbershop software — Online calendar and booking | Godolphy" />
+  <meta property="og:description" content="Barbershop software with 24/7 online booking, each client with their barber, deposits at peak times and WhatsApp reminders. Try it free for 30 days." />
+  <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"></noscript>
+  <style>
+    body{font-family:'Plus Jakarta Sans',sans-serif;margin:0;overflow-x:hidden;}
+    .font-gabarito{font-family:'Gabarito',sans-serif;}
+    .hero-bg{background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);}
+    .faq-item{border-bottom:1px solid rgba(2,2,30,.1);}
+    .faq-btn{width:100%;background:none;border:none;text-align:left;cursor:pointer;padding:24px 0;display:flex;justify-content:space-between;align-items:center;}
+    .faq-body{display:none;padding:0 0 24px;}
+    .faq-body.open{display:block;}
+    .faq-icon{transition:transform .3s;flex-shrink:0;margin-left:16px;}
+    .faq-icon.open{transform:rotate(45deg);}
+    .feat-card{transition:all .2s;border:1.5px solid rgba(2,2,30,.08);border-radius:16px;padding:24px 20px;background:#fff;}
+    .feat-card:hover{box-shadow:0 8px 32px rgba(99,28,255,.12);transform:translateY(-2px);}
+    .check{width:22px;height:22px;fill:url(#checkGrad);flex-shrink:0;margin-top:2px;}
+    .mini-faq-body{display:none;padding:10px 0 4px;}
+    .mini-faq-body.open{display:block;}
+    .mini-faq-icon{transition:transform .3s;flex-shrink:0;}
+    .mini-faq-icon.open{transform:rotate(45deg);}
+
+    @media (max-width: 768px) {
+      /* Stack feature rows: text first, image below */
+      div[style*="gap:80px"] {
+        flex-wrap: wrap !important;
+        gap: 32px !important;
+      }
+      div[style*="gap:80px"] > div {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+      }
+      /* Image wrapper divs always go last */
+      div[style*="gap:80px"] > div[style*="align-items:center"] {
+        order: 10 !important;
+      }
+      /* Hero: stack */
+      div[style*="gap:60px"] {
+        flex-wrap: wrap !important;
+        gap: 32px !important;
+        justify-content: center !important;
+      }
+      div[style*="gap:60px"] > div {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+        text-align: center !important;
+      }
+      div[style*="gap:60px"] > div > div[style*="display:flex;gap"] {
+        justify-content: center !important;
+      }
+      /* Font sizes */
+      h1 { font-size: 36px !important; line-height: 1.15 !important; }
+      h2[style*="font-size:42px"], h2[style*="font-size:46px"], h2[style*="font-size:44px"] { font-size: 26px !important; line-height: 1.2 !important; }
+      /* Section padding */
+      section { padding-left: 20px !important; padding-right: 20px !important; }
+      section[style*="padding:100px 40px"], section[style*="padding:96px 40px"] { padding-top: 56px !important; padding-bottom: 56px !important; }
+      section[style*="padding:130px 40px"] { padding-top: 100px !important; padding-bottom: 56px !important; }
+      /* Feature cards grid */
+      div[style*="grid-template-columns:repeat(4"] { grid-template-columns: repeat(2,1fr) !important; }
+      div[style*="grid-template-columns:repeat(3"] { grid-template-columns: 1fr !important; }
+      /* Testimonials */
+      div[style*="grid-template-columns:repeat(3,1fr);gap:32px"] { grid-template-columns: 1fr !important; }
+      /* Navbar */
+      nav ul { display: none !important; }
+      /* Hero image */
+      div[style*="gap:60px"] img { max-width: 100% !important; }
+      /* Value prop image */
+      div[style*="max-width:960px"] img { border-radius: 12px !important; }
+    }
+  
+  @media(max-width:768px){nav>div>ul{display:none!important;}nav>div>div{display:none!important;}nav>div{padding:0 20px!important;}#nav-hamburger{display:flex!important;}}
+
+  /* ── SECTORES MOBILE FIXES ─────────────────────────── */
+  @media(max-width:768px){
+    /* Hero: H1 smaller, text left-aligned */
+    h1{font-size:28px!important;line-height:1.2!important;}
+    section.hero-bg{padding:140px 20px 60px!important;}
+    div[style*="gap:60px"] > div{text-align:left!important;}
+    div[style*="gap:60px"] > div > div[style*="display:flex;gap:14px"]{justify-content:flex-start!important;}
+    /* Hero image: don't stack with overflow */
+    div[style*="flex:1;display:flex;justify-content:flex-end;"]{justify-content:center!important;order:2!important;width:100%!important;}
+    div[style*="flex:1;max-width:580px"]{max-width:100%!important;}
+    /* Feature sections: flex-direction + image always below */
+    div[style*="display:flex;align-items:center;gap:80px"]{flex-direction:column!important;gap:32px!important;}
+    div[style*="display:flex;align-items:center;gap:60px"]{flex-direction:column!important;gap:32px!important;}
+    div[style*="display:flex;align-items:center;gap:80px"] > div{width:100%!important;max-width:100%!important;min-width:0!important;}
+    div[style*="flex:1;display:flex;align-items:center;justify-content:center;"]{order:2!important;width:100%!important;}
+    /* Sections: reduce top/bottom padding too */
+    section[style*="padding:100px 40px"]{padding:56px 20px!important;}
+    section[style*="padding:96px 40px"]{padding:56px 20px!important;}
+    section[style*="padding:80px 40px"]{padding:48px 20px!important;}
+    section[style*="padding:130px 40px"]{padding:100px 20px 56px!important;}
+    /* CTA inner box */
+    div[style*="padding:80px 60px"]{padding:40px 24px!important;}
+    div[style*="border-radius:32px"]{border-radius:20px!important;}
+    h2[style*="font-size:46px"]{font-size:26px!important;line-height:1.2!important;}
+    /* CTA buttons: column */
+    div[style*="display:flex;gap:16px;justify-content:center;flex-wrap:wrap"]{flex-direction:column!important;align-items:stretch!important;}
+    /* Hero CTA buttons */
+    div[style*="display:flex;gap:14px;flex-wrap:wrap"]{flex-direction:column!important;align-items:stretch!important;}
+    /* Cards grids */
+    div[style*="grid-template-columns:repeat(4,1fr)"]{grid-template-columns:repeat(2,1fr)!important;}
+    div[style*="grid-template-columns:repeat(3,1fr)"]{grid-template-columns:1fr!important;}
+    /* 3-step domicilio grid */
+    div[style*="grid-template-columns:repeat(3,1fr);gap:40px"]{grid-template-columns:1fr!important;}
+    /* Testimonials */
+    div[style*="grid-template-columns:repeat(3,1fr);gap:32px"]{grid-template-columns:1fr!important;}
+    /* Footer: single column */
+    div[style*="2fr 1fr 1fr 1fr"]{grid-template-columns:1fr!important;gap:40px!important;}
+    /* Footer bottom bar: stack */
+    footer > div > div[style*="justify-content:space-between"]{flex-direction:column!important;gap:16px!important;text-align:center!important;}
+    footer > div > div[style*="display:flex;gap:24px"]{flex-wrap:wrap!important;justify-content:center!important;}
+    /* Value prop image */
+    div[style*="max-width:960px"] img{border-radius:12px!important;width:100%!important;}
+    /* Typography */
+    h2[style*="font-size:42px"]{font-size:24px!important;line-height:1.2!important;}
+    p[style*="font-size:18px"]{font-size:16px!important;}
+  }
+
+  /* ── FOOTER GRID MOBILE FIX ── */
+  @media(max-width:768px){
+    div[style*="grid-template-columns:2fr 1fr 1fr 1fr"]{grid-template-columns:1fr!important;gap:32px!important;}
+  }
+
+  /* ── FOOTER OVERFLOW FIX ── */
+  footer{box-sizing:border-box;width:100%;overflow-x:hidden;}
+  @media(max-width:768px){
+    footer{padding:48px 20px 24px!important;}
+    footer > div{padding:0!important;max-width:100%!important;}
+    div[style*="justify-content:space-between;align-items:center"]{flex-direction:column!important;align-items:flex-start!important;gap:16px!important;}
+    footer div[style*="display:flex;gap:24px"]{flex-wrap:wrap!important;}
+  }
+
+  /* ── FOOTER MOBILE SIMPLIFY ── */
+  @media(max-width:768px){
+    /* Hide nav columns: keep only col 1 (logo + contact) */
+    div[style*="grid-template-columns:2fr 1fr 1fr 1fr"] > div:nth-child(n+2),
+    div[style*="grid-template-columns:1fr 1fr 1fr 1fr"] > div:nth-child(n+2){display:none!important;}
+    /* Force single column */
+    div[style*="grid-template-columns:2fr 1fr 1fr 1fr"],
+    div[style*="grid-template-columns:1fr 1fr 1fr 1fr"]{grid-template-columns:1fr!important;gap:0!important;margin-bottom:32px!important;}
+    /* Show mobile CTA */
+    .footer-mobile-cta{display:inline-block!important;}
+  }
+</style>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Godolphy", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Run your barbershop with online booking, automatic reminders and team management. Designed for modern barbershops that want to grow.", "url": "https://www.godolphy.com/en/industries/barbershop-software/", "offers": {"@type": "Offer", "price": "33", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "33", "priceCurrency": "EUR", "unitText": "MONTH"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I manage home visits and in-shop services at the same time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Godolphy lets you set up in-shop and home-visit services with different prices. The client chooses where they want the service when booking."}}, {"@type": "Question", "name": "How many barbers can I add?", "acceptedAnswer": {"@type": "Answer", "text": "You can add your whole team with their individual hours and services."}}, {"@type": "Question", "name": "Can clients choose a specific barber?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Clients can choose their favourite barber or let the system assign the first one available."}}, {"@type": "Question", "name": "Does it work with Instagram and Google?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can add your booking link to your Instagram bio and your Google Business Profile."}}, {"@type": "Question", "name": "Can I move my data from Booksy, Fresha or Treatwell?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You import your services and team from an Excel file, a screenshot or your profile link, and the AI reads it for you. And if you switch to Godolphy, I’ll do the move for you for free. — Neus"}}, {"@type": "Question", "name": "What happens to appointments if a team member is off sick?", "acceptedAnswer": {"@type": "Answer", "text": "You mark the absence and Godolphy shows you the affected appointments: you move them to another team member or send a link so each client can choose a new time."}}, {"@type": "Question", "name": "Is there a free trial?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, 30 days free with no credit card needed. You can try it with your whole team and real services."}}, {"@type": "Question", "name": "What’s the best software for a barbershop?", "acceptedAnswer": {"@type": "Answer", "text": "One that gives each barber their own calendar, lets clients book from their phone by themselves, takes deposits at peak times and sends WhatsApp reminders. And doesn’t charge you commission on every new client."}}, {"@type": "Question", "name": "Can I ask for a deposit only on Saturdays?", "acceptedAnswer": {"@type": "Answer", "text": "You can ask for a deposit on the services you choose. Many barbershops use it for longer services or at the busiest times, which is where no-shows hurt most."}}, {"@type": "Question", "name": "Does Godolphy comply with Verifactu (Spain)?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. For businesses in Spain, Godolphy has Verifactu built in: each payment is sent automatically to the Spanish tax agency through a specialist provider and generates a receipt with the VERI*FACTU QR code. You don’t need any other software or digital certificate. It is activated with your paid subscription; it isn’t active during the free trial."}}]}</script>
+<link rel="stylesheet" href="/assets/gx-pages.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/gx-motion.css?v=15"><script src="/assets/gx-motion.js?v=16" defer></script>
+</head>
+<body style="overflow-x:hidden">
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs><linearGradient id="checkGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#9B4FE8"/><stop offset="100%" stop-color="#631cff"/></linearGradient></defs></svg>
+
+
+<nav style="position:absolute;top:0;left:0;right:0;z-index:50;padding:14px 0;">
+  <div style="max-width:1320px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;">
+    <a href="/en/"><img src="/wp-images/logo.png" alt="Godolphy" style="height:40px;width:auto;"/></a>
+    <ul style="display:flex;gap:32px;list-style:none;margin:0;padding:0;">
+      <li><a href="/en/industries/" style="color:#fff;font-size:14px;font-weight:500;text-decoration:none;">Industries</a></li>
+      <li><a href="/en/features/" style="color:#fff;font-size:14px;font-weight:500;text-decoration:none;">Features</a></li>
+      <li><a href="https://www.godolphy.com/blog/" style="color:#fff;font-size:14px;font-weight:500;text-decoration:none;">Blog</a></li>
+      <li><a href="/en/pricing/" style="color:#fff;font-size:14px;font-weight:500;text-decoration:none;">Pricing</a></li>
+    </ul>
+    <div style="display:flex;gap:12px;">
+      
+      <a href="https://app.godolphy.com/auth/sign-up" style="border:2px solid #fff;color:#fff;font-size:14px;font-weight:600;padding:8px 28px;border-radius:20px;text-decoration:none;">Try it free for 30 days</a>
+    </div>
+    <!-- Hamburger (mobile only) -->
+    <button id="nav-hamburger" onclick="toggleMobileNav()" aria-label="Open menu" style="display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;cursor:pointer;padding:4px;">
+      <span style="display:block;width:24px;height:2px;background:#fff;border-radius:2px;"></span>
+      <span style="display:block;width:24px;height:2px;background:#fff;border-radius:2px;"></span>
+      <span style="display:block;width:24px;height:2px;background:#fff;border-radius:2px;"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile nav overlay -->
+<div id="mobile-nav" style="display:none;position:fixed;inset:0;z-index:200;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);flex-direction:column;padding:24px 24px 40px;">
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:48px;">
+    <a href="/en/"><img src="/wp-images/logo.png" alt="Godolphy" style="height:36px;width:auto;"/></a>
+    <button onclick="toggleMobileNav()" aria-label="Close menu" style="background:none;border:none;cursor:pointer;padding:4px;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <nav style="display:flex;flex-direction:column;gap:0;flex:1;">
+    <a href="/en/industries/" style="color:#fff;font-size:22px;font-weight:600;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.15);font-family:'Gabarito',sans-serif;">Industries</a>
+    <a href="/en/features/" style="color:#fff;font-size:22px;font-weight:600;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.15);font-family:'Gabarito',sans-serif;">Features</a>
+    <a href="https://www.godolphy.com/blog/" style="color:#fff;font-size:22px;font-weight:600;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.15);font-family:'Gabarito',sans-serif;">Blog</a>
+    <a href="/en/pricing/" style="color:#fff;font-size:22px;font-weight:600;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.15);font-family:'Gabarito',sans-serif;">Pricing</a>
+  </nav>
+  <div style="display:flex;flex-direction:column;gap:12px;margin-top:32px;">
+    
+    <a href="https://app.godolphy.com/auth/sign-up" style="border:2px solid #fff;color:#fff;font-size:16px;font-weight:700;padding:14px 24px;border-radius:20px;text-decoration:none;text-align:center;">Try it free for 30 days</a>
+  </div>
+</div>
+
+<script>
+function toggleMobileNav(){
+  var o=document.getElementById('mobile-nav');
+  var open=o.style.display==='flex';
+  o.style.display=open?'none':'flex';
+  document.body.style.overflow=open?'':'hidden';
+}
+</script>
+
+
+
+<main>
+<section class="hero-bg hero-photo" style="--hero:url('/images/sectores/hero/barberia-poster.webp');--hero-pos:62% center;position:relative;padding:130px 40px 100px;overflow:hidden;"><video class="hero-vid" autoplay muted loop playsinline preload="auto" poster="/images/sectores/hero/barberia-poster.webp" aria-hidden="true"><source src="/images/sectores/hero/barberia.webm" type="video/webm"><source src="/images/sectores/hero/barberia.mp4" type="video/mp4"></video>
+  <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:60px;">
+    <div style="flex:1;max-width:580px;">
+      <div style="display:inline-block;background:rgba(255,255,255,.15);color:#EEFE3A;font-size:13px;font-weight:600;letter-spacing:.08em;padding:6px 18px;border-radius:20px;margin-bottom:24px;border:1px solid rgba(238,254,58,.3);">BARBERSHOPS</div>
+      <h1 class="font-gabarito" style="color:#fff;font-size:58px;line-height:1.05;font-weight:700;margin:0 0 20px;">Barbershop software: <span class="it it--y">bookings, business and growth</span></h1>
+      <p style="color:rgba(255,255,255,.85);font-size:18px;line-height:1.6;margin:0 0 36px;">Online booking with deposits, barber management, a financial plan and AI analysis of your business. All from one platform.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="https://app.godolphy.com/auth/sign-up" style="background:#fff;color:#631cff;font-size:16px;font-weight:600;padding:14px 32px;border-radius:20px;text-decoration:none;">Try Godolphy free for 30 days</a><a href="#demo" class="gd-demo-btn" data-gd-demo="video" data-sector="Barbería"><span class="gd-play" aria-hidden="true"></span>Watch demo (1:30)</a>
+        
+      </div>
+      <p style="color:rgba(255,255,255,.6);font-size:13px;margin:16px 0 0;">30 days free · No credit card</p><p class="gd-demo-neus">Prefer a live demo? <a href="#demo-neus" data-gd-demo="neus" data-sector="Barbería">Book a demo with Neus →</a></p>
+      
+    </div>
+    <div class="hero-notifs" aria-hidden="true"><div class="hn"><img src="/favicon-32.png" alt="" width="32" height="32"><div><b>New booking</b><span>Carlos · Cut + beard · Fri 19:30</span></div><small>now</small></div><div class="hn"><img src="/favicon-32.png" alt="" width="32" height="32"><div><b>Client about to drift away</b><span>Javi hasn’t been in for 7 weeks · Win him back</span></div><small>now</small></div><div class="hn"><img src="/favicon-32.png" alt="" width="32" height="32"><div><b>Reminder sent</b><span>WhatsApp to Javi · tomorrow 10:00 ✓</span></div><small>2 min</small></div><div class="hn"><img src="/favicon-32.png" alt="" width="32" height="32"><div><b>Review this price</b><span>Beard trim is losing you money · Apply €13.50</span></div><small>now</small></div><div class="hn"><img src="/favicon-32.png" alt="" width="32" height="32"><div><b>Deposit taken</b><span>€5.00 · Adrián’s booking</span></div><small>6 min</small></div><div class="hn"><img src="/favicon-32.png" alt="" width="32" height="32"><div><b>Financial plan</b><span>November is 8% above your target</span></div><small>now</small></div></div>
+  </div>
+  <div style="position:absolute;bottom:-1px;left:0;right:0;overflow:hidden;height:80px;">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" style="width:100%;height:100%;display:block;" fill="white"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z"/></svg>
+  </div>
+</section>
+
+<section style="background:#fff;padding:100px 40px 80px;">
+  <div style="max-width:960px;margin:0 auto;text-align:center;">
+    <h2 class="font-gabarito" style="font-size:46px;line-height:1.1;font-weight:700;margin:0 0 20px;background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Bookings, calendar, team and AI analysis: <span class="it">this is what Godolphy looks like</span> in your barbershop</h2>
+    <p style="color:rgba(2,2,30,.6);font-size:18px;line-height:1.6;max-width:680px;margin:0 auto 56px;">A complete platform designed for barbershops that want to stop wasting time on admin.</p>
+    <div class="gx-slider">
+      <div class="gx-slider-tabs" role="tablist"><button type="button">Bookings<span class="b"><i></i></span></button><button type="button">Calendar<span class="b"><i></i></span></button><button type="button">Team<span class="b"><i></i></span></button><button type="button">AI Analysis<span class="b"><i></i></span></button></div>
+      <div class="gx-shot"><div class="gx-dots"><i></i><i></i><i></i></div><div class="gx-view"><div class="gx-track">
+        <img src="/images/producto/booking-fecha-hora.webp" alt="Online booking: the client chooses date and time">
+        <img src="/images/producto/cal-dia.webp" alt="Daily calendar by team member" loading="lazy">
+        <img src="/images/producto/equipo.webp" alt="Team management" loading="lazy">
+        <img src="/images/producto/analisis.webp" alt="AI business analysis" loading="lazy">
+      </div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gx-ai"><div class="gx-wrap gx-ai__grid"><div><span class="gx-eyebrow">AI Copilot</span><h2 class="gx-h2">Discover where you’re <span class="ci">losing money<svg viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path d="M52 16C128 2 262 4 291 38c22 34-78 60-170 58C46 94 4 76 10 48 16 22 78 10 168 8"/></svg></span> and how to get it back</h2><p class="gx-lead">The copilot that analyses your business and tells you what to do.</p><ul class="gx-ai__list"><li>Which services are losing you money</li><li>Which clients you’re about to lose</li><li>Where you can increase revenue without working more</li><li>Your <a href="/en/features/financial-plan/" style="color:inherit;text-decoration:underline;">financial plan</a> in three scenarios, with targets per team member and a dossier to apply for a loan</li></ul><div class="gd-cta2"><a class="gx-btn gx-btn--light" href="/dashboard-ia/">Explore the AI dashboard</a><a class="gd-btn2" href="/lp/plan-financiero-2027/" data-cta="sector-plan">Create your free 2027 financial plan →</a></div></div><div><img src="/images/producto/analisis.webp" alt="AI business analysis" loading="lazy"></div></div></section>
+<section style="background:#f8f7ff;padding:100px 40px;">
+  <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:80px;">
+    <div style="flex:1;">
+      <h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;line-height:1.1;font-weight:700;margin:0 0 20px;">24-hour online booking: your clients book <span class="it">without calling you</span></h2>
+      <p style="color:rgba(2,2,30,.7);font-size:17px;line-height:1.65;margin:0 0 28px;">Your online booking page, available 24/7. The client chooses barber, service, date and time — no calls or messages.</p>
+      <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;">
+        <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>Booking page with your branding</li>
+        <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>The client chooses barber, service and time</li>
+        <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>Available on Instagram, your website and Google</li>
+      <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>Built for mobile: your clients book in a minute, with photos of your services</li></ul><a class="gd-more" href="/en/features/online-booking/" data-cta="sector-feature">How the booking site works →</a>
+    </div>
+    <div class="bm-col"><div class="bm-phones"><figure class="bm-phone"><div class="bm-screen"><img src="/images/sectores/booking-movil/portada.webp" alt="Choose in the salon or at home" loading="lazy" width="600" height="1133"></div><figcaption>Choose in the salon or at home</figcaption></figure><figure class="bm-phone"><div class="bm-screen"><img src="/images/sectores/booking-movil/servicios.webp" alt="See each service with its photo, price and duration" loading="lazy" width="600" height="1133"></div><figcaption>See each service with its photo, price and duration</figcaption></figure><figure class="bm-phone"><div class="bm-screen"><img src="/images/sectores/booking-movil/resumen.webp" alt="Confirm day, time and team member" loading="lazy" width="600" height="1133"></div><figcaption>Confirm day, time and team member</figcaption></figure></div><p class="bm-note">Real screenshots of a demo salon’s booking site, on mobile.</p></div>
+  </div>
+</section>
+
+<section style="background:#fff;padding:100px 40px;">
+  <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:80px;">
+        <div style="flex:1;display:flex;align-items:center;justify-content:center;">
+      <img src="/images/producto/booking-resumen.webp" alt="Taking a deposit" style="width:100%;" / loading="lazy">
+    </div>
+    <div style="flex:1;">
+      <h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;line-height:1.1;font-weight:700;margin:0 0 20px;">Take a deposit at booking and <span class="it">say goodbye to no-shows</span></h2>
+      <p style="color:rgba(2,2,30,.7);font-size:17px;line-height:1.65;margin:0 0 28px;">Reduce last-minute cancellations by taking a deposit at booking. If the client doesn’t turn up, the money is yours.</p>
+      <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;">
+        <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>A percentage or fixed amount of your choice</li>
+        <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>The deposit is deducted from the final service</li>
+        <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>Customisable cancellation policy</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="gx-bento-sec"><div class="gx-wrap"><div style="text-align:center;"><span class="gx-eyebrow">All in one place</span><h2 class="gx-h2">Reminders, hours and absences, gift cards and multiple locations: <span class="it">all in the same account</span></h2></div><div class="gx-bento"><article class="gx-card gx-c7"><div class="gx-wa" aria-hidden="true"><div class="gx-wa__msg">Hi Marta 👋 Just a reminder of your appointment <b>tomorrow at 16:00</b>. Can you confirm?<small>10:02</small></div><div class="gx-wa__btns"><span>Confirm</span><span>Change appointment</span></div><div class="gx-wa__msg gx-wa__me">Confirmed! See you tomorrow<small>10:05 ✓✓</small></div></div><h3>WhatsApp and email reminders.</h3><p>Remind your clients automatically before their appointment. Fewer forgotten appointments, fewer empty chairs.</p><ul><li>Automatic WhatsApp reminder</li><li>Confirm or cancel in one click</li><li>Messages personalised with your name</li></ul><a class="gx-link" href="/en/features/chat-and-notifications/" style="margin-top:16px;">See how it works</a></article><article class="gx-card gx-c5"><div class="gx-ui" aria-hidden="true"><div class="gx-week"><i></i><b>M</b><b>T</b><b>W</b><b>T</b><b>F</b><b>S</b><b>S</b><em>Ana</em><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class=""></span><span class="off"></span><em>Leo</em><span class=""></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="off"></span><em>Marta</em><span class="off"></span><span class="off"></span><span class="off"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="off"></span></div><div class="gx-ui__row" style="margin-top:10px;background:var(--gx-soft);"><span>Marta · holiday</span><b>Mon–Wed blocked</b></div></div><h3>Team hours, holidays and sick leave.</h3><p>Set each barber’s hours, days off, holidays and sick leave. Affected appointments are sorted in a moment.</p><ul><li>Individual hours per barber</li><li>Days off and holidays blocked</li><li>If someone is off sick, you move their appointments to someone else or send a link so each client can choose</li><li>Calendar view by day, week and month</li></ul><a class="gx-link" href="/en/features/team-and-hours/" style="margin-top:16px;">See how it works</a></article><article class="gx-card gx-c5 gx-card--v"><div class="gx-gift" aria-hidden="true"><span style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8;">Gift card</span><b>€50</b><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;"><span style="opacity:.85;font-size:13px;">To: Laura · sent on 24/12</span><code>REGALO-8F3K</code></div></div><h3>Sell gift cards and discount coupons.</h3><p>New revenue streams with no extra effort. Sell gift cards and coupons straight from your booking page.</p><ul><li>Personalised digital gift cards</li><li>Gift cards with scheduled delivery</li><li>Discount coupons with a code</li></ul></article><article class="gx-card gx-c7"><div class="gx-map" aria-hidden="true"><svg viewBox="0 0 600 230" preserveAspectRatio="xMidYMid slice"><g stroke="#dfe2f5" stroke-width="14" fill="none" stroke-linecap="round"><path d="M-20 60 H620"/><path d="M-20 170 H620"/><path d="M120 -20 V250"/><path d="M330 -20 V250"/><path d="M500 -20 V250"/><path d="M-20 240 L260 -20"/></g><path class="gx-route" d="M120 170 H330 V60 H470" stroke="#631cff" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="120" cy="170" r="11" fill="#631cff"/><circle cx="120" cy="170" r="4" fill="#fff"/><circle cx="470" cy="60" r="11" fill="#02021e"/><circle cx="470" cy="60" r="4" fill="#fff"/></svg><div class="gx-map__badge" style="left:16px;top:16px;"><span class="gx-ui__muted">Salon</span><b>Gràcia branch</b></div><div class="gx-map__badge" style="right:16px;bottom:16px;"><span class="gx-ui__muted">Home visit</span><b>6.2 km · +€3.10</b></div></div><h3>Multiple barbershops and home visits.</h3><p>Manage several locations from one account. And if you also do home visits, Godolphy calculates the travel price automatically.</p><ul><li>One dashboard for all your barbershops</li><li>Home-visit price by distance</li><li>Surcharge by type of location (hotel, hospital…)</li></ul><a class="gx-link" href="/en/features/multiple-locations/" style="margin-top:16px;">See how it works</a></article></div></div></section>
+
+<section class="gx-steps-sec"><div class="gx-wrap" style="text-align:center;"><span class="gx-eyebrow">Step by step</span><h2 class="gx-h2">Mobile barbering: <span class="it">travel is calculated and charged automatically</span></h2><p class="gx-lead" style="margin:0 auto;">Godolphy handles everything so you can offer home visits hassle-free.</p><div class="gx-steps3"><div class="gx-step"><div class="gx-step__n gx-grad">01</div><h3>The client enters their address</h3><p>When booking, the client says where they want the service and the system calculates the travel cost.</p></div><div class="gx-step"><div class="gx-step__n gx-grad">02</div><h3>The barber sees the appointment with the address in their calendar</h3><p>Each barber gets their calendar with addresses in order to make the most of their journeys.</p></div><div class="gx-step"><div class="gx-step__n gx-grad">03</div><h3>Automatic payment at the end</h3><p>Travel is added to the price and charged with the service.</p></div></div></div></section>
+
+
+<!-- Más que una agenda (sector_refresh.py) -->
+<section class="gd-sec">
+  <div class="gd-wrap">
+    <div class="gd-head">
+      <h2>More than a calendar: Godolphy <span class="it">tells you what to do</span> to earn more</h2>
+      <p>As well as bookings and the calendar, Godolphy analyses your barbershop and alerts you to what makes you earn more or lose money.</p>
+    </div>
+    <div class="gd-grid">
+      <article class="gd-card">
+        <div class="gd-ui" aria-hidden="true"><div class="gd-bars"><span data-h="55"></span><span data-h="30" class="low"><b>−15 %</b></span><span data-h="58"></span><span data-h="66"></span><span data-h="88" class="hot"></span><span data-h="100" class="hot"><b>+10 %</b></span><span data-h="0"></span></div><div class="gd-days"><i>M</i><i>T</i><i>W</i><i>T</i><i>F</i><i>S</i><i>S</i></div></div>
+        <h3>Pricing by day and time</h3>
+        <p>A surcharge on Saturday mornings, when everyone wants to come in, or a discount to fill Tuesdays. The client sees the final price when booking.</p>
+        <a href="/en/features/pricing-by-day-and-time/">See how it works →</a>
+      </article>
+      <article class="gd-card">
+        <div class="gd-ui" aria-hidden="true"><p style="margin:0 0 10px;font-weight:700;">Today’s recommendations</p><ul class="gd-list"><li><b>1</b><span>2 unpaid appointments from yesterday</span></li><li><b>2</b><span>Saturday is full: raise the price from 10:00 to 14:00</span></li><li><b>3</b><span>11 clients haven’t been in for 6 weeks</span></li></ul></div>
+        <h3>An assistant that tells you what to do every morning</h3>
+        <p>Every day Godolphy reviews your barbershop and suggests up to three things: unpaid appointments, gaps in the calendar, clients who aren’t coming back, prices or expenses.</p>
+        <a href="/en/features/daily-assistant/">See how it works →</a>
+      </article>
+      <article class="gd-card">
+        <div class="gd-ui" aria-hidden="true">
+          <div class="gd-row"><span>Fade</span><b>52% margin</b></div><div class="gd-meter"><i data-w="52"></i></div>
+          <div class="gd-row"><span>Beard trim</span><b style="color:#d63b3b;">14% margin</b></div><div class="gd-meter"><i class="bad" data-w="14"></i></div>
+        </div>
+        <h3>Which services are losing you money</h3>
+        <p>The price calculator uses your hours, appointments and expenses to tell you what each service really costs and what to charge to earn the margin you want.</p>
+        <a href="/en/features/price-calculator/">See how it works →</a>
+      </article>
+      <article class="gd-card">
+        <div class="gd-ui" aria-hidden="true" style="display:flex;flex-direction:column;justify-content:center;gap:6px;">
+          <span class="gd-big" data-count="31">0</span><span>clients haven’t been in for over 90 days</span>
+        </div>
+        <h3>Clients who are about to stop coming</h3>
+        <p>The AI spots who you’re losing before it’s too late. With the Pro and Max plans, win them back with an email or WhatsApp campaign.</p>
+        <a href="/en/features/ai-client-retention/">See how it works →</a>
+      </article>
+    </div>
+    <p style="text-align:center;font-size:12.5px;color:rgba(2,2,30,.45);margin:18px 0 0;">Example figures.</p>
+  </div>
+</section>
+
+<!-- gd-blocks:calculadora (sector_blocks.py) -->
+<section class="gd-sec cx-sec">
+  <div class="gd-wrap cx-wrap">
+    <div class="cx-text">
+      <span class="cx-kicker">Price calculator</span>
+      <h2>What does each service really cost you? Godolphy tells you <span class="it">what to charge for it</span></h2>
+      <p>It spreads your real costs (team, premises and expenses) across your service hours and tells you which services lose you money. Often it’s the short ones, like a beard trim.</p>
+      <ul class="cx-list">
+        <li><span class="ico ico--s" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19V11M10 19V6M15 19v-5M20 19V9"/><path d="M3 19h18"/></svg></span>With your hours, appointments and expenses, not industry averages</li>
+        <li><span class="ico ico--s" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span>Each service with its label: losing money, below your margin or good</li>
+        <li><span class="ico ico--s" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M20 20v-4h-4"/></svg></span>Press “Apply” and the new price goes to your booking site</li>
+      </ul>
+      <div class="gd-cta2"><a class="gd-btn2" href="https://app.godolphy.com/auth/sign-up" data-cta="sector-calculadora">Try it free for 30 days →</a><a class="gd-more" href="/en/features/price-calculator/" data-cta="sector-feature">How the calculator works →</a></div>
+      <p class="cx-foot">Included in the Pro and Max plans, and in the free trial.</p>
+    </div>
+    <div class="gd-card cx-card">
+      <div class="cx-head"><b>Pricing</b><span>Margin you want: 35%</span></div>
+      <ul class="cx-rows"><li class="cx-row cx-bad">
+          <div class="cx-top"><div><b>Beard trim</b><small>15 min</small></div><span class="cx-tag">Losing money</span></div>
+          <div class="cx-nums"><span>You charge<b>€8.00</b></span><span>It costs you<b>€7.10</b></span><span>Profit<b class="cx-ben">−0,49 €</b></span></div>
+          <div class="cx-rec">Recommended price <b>€13.50</b><span class="cx-apply">Apply</span></div>
+        </li><li class="cx-row cx-mid">
+          <div class="cx-top"><div><b>Cut + beard</b><small>45 min</small></div><span class="cx-tag">Below your margin</span></div>
+          <div class="cx-nums"><span>You charge<b>€22.00</b></span><span>It costs you<b>€14.10</b></span><span>Profit<b class="cx-ben">+4,08 €</b></span></div>
+          <div class="cx-rec">Recommended price <b>€26.50</b><span class="cx-apply">Apply</span></div>
+        </li><li class="cx-row cx-ok">
+          <div class="cx-top"><div><b>Fade</b><small>40 min</small></div><span class="cx-tag">Good</span></div>
+          <div class="cx-nums"><span>You charge<b>€20.00</b></span><span>It costs you<b>€10.20</b></span><span>Profit<b class="cx-ben">+6,33 €</b></span></div>
+          
+        </li></ul>
+      <p class="cx-ex">Example figures.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;padding:100px 40px;">
+  <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:80px;">
+    <div style="flex:1;display:flex;align-items:center;justify-content:center;">
+      <img src="/images/producto/ventas.webp" alt="" style="width:100%;border-radius:16px;" / loading="lazy">
+    </div>
+    <div style="flex:1;">
+      <h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;line-height:1.1;font-weight:700;margin:0 0 20px;">Each team member sees <span class="it">their own calendar</span>; reception runs the day without touching the settings</h2>
+      <p style="color:rgba(2,2,30,.7);font-size:17px;line-height:1.65;margin:0 0 24px;">Assign in-shop or home-visit services to each barber. They see their calendar and clients for the day.</p>
+      <div style="border-top:1px solid rgba(2,2,30,.1);">
+        <div style="border-bottom:1px solid rgba(2,2,30,.1);padding:16px 0;"><button onclick="var b=this.nextElementSibling;b.classList.toggle('open');this.querySelector('.mini-faq-icon').classList.toggle('open')" style="width:100%;background:none;border:none;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:0;"><span style="color:#02021e;font-size:15px;font-weight:600;">Does each barber have their own login?</span><svg class="mini-faq-icon" width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="mini-faq-body"><p style="color:rgba(2,2,30,.6);font-size:14px;line-height:1.6;margin:0;">Yes. Each barber has their own login and only sees their calendar and assigned clients.</p></div></div>
+        <div style="border-bottom:1px solid rgba(2,2,30,.1);padding:16px 0;"><button onclick="var b=this.nextElementSibling;b.classList.toggle('open');this.querySelector('.mini-faq-icon').classList.toggle('open')" style="width:100%;background:none;border:none;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:0;"><span style="color:#02021e;font-size:15px;font-weight:600;">Can the receptionist manage the calendar?</span><svg class="mini-faq-icon" width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="mini-faq-body"><p style="color:rgba(2,2,30,.6);font-size:14px;line-height:1.6;margin:0;">Yes. The receptionist has their own login: they manage the calendar, appointments, clients, payments and till, without touching the settings.</p></div></div>
+        <div style="border-bottom:1px solid rgba(2,2,30,.1);padding:16px 0;"><button onclick="var b=this.nextElementSibling;b.classList.toggle('open');this.querySelector('.mini-faq-icon').classList.toggle('open')" style="width:100%;background:none;border:none;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:0;"><span style="color:#02021e;font-size:15px;font-weight:600;">Can barbers do home visits?</span><svg class="mini-faq-icon" width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="mini-faq-body"><p style="color:rgba(2,2,30,.6);font-size:14px;line-height:1.6;margin:0;">Yes. You can set which barbers do home visits and within what radius in km.</p></div></div>
+        <div style="border-bottom:1px solid rgba(2,2,30,.1);padding:16px 0;"><button onclick="var b=this.nextElementSibling;b.classList.toggle('open');this.querySelector('.mini-faq-icon').classList.toggle('open')" style="width:100%;background:none;border:none;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:0;"><span style="color:#02021e;font-size:15px;font-weight:600;">How does a barber see their calendar for the day?</span><svg class="mini-faq-icon" width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="mini-faq-body"><p style="color:rgba(2,2,30,.6);font-size:14px;line-height:1.6;margin:0;">From their phone, in the Godolphy app. They see their appointments for the day and the address for home visits.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- gd-blocks:comisiones (sector_comisiones.py) -->
+<section class="gd-sec ex-sec cm-sec">
+  <div class="gd-wrap ex-wrap">
+    <div class="ex-text">
+      <span class="cx-kicker">Commissions</span>
+      <h2>Your team’s commissions, <span class="it">calculated automatically</span> every month</h2>
+      <p>Godolphy calculates what each team member earns based on what was paid for their completed appointments, excluding VAT and minus refunds. With a fixed or tiered percentage, however you work.</p>
+      <ul class="ex-list"><li><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>You decide whether add-ons and home-visit travel earn commission</li><li><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>Each team member sees only their own in “My commissions”; the receptionist can’t see them</li><li><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>Cancelled appointments and no-shows don’t earn commission</li></ul>
+      <a class="gd-more" href="/en/features/commissions/" data-cta="sector-feature">How commissions work →</a>
+      <p class="cx-foot">Included in the Pro and Max plans, and in the free trial.</p>
+    </div>
+    <div class="gd-card ex-card" aria-hidden="true">
+      <div class="ex-head"><b>Commissions · November</b><span>Sales → Commissions</span></div>
+      <ul class="cm-rows"><li class="cm-row"><div><b>Carlos</b><small>Fixed percentage · 32%</small></div><span>Base €3,875</span><strong data-count="1240" data-suf=" €">€0</strong></li><li class="cm-row"><div><b>Javi</b><small>Tiered · 25% up to €2,000, 35% above</small></div><span>Base €3,200</span><strong data-count="920" data-suf=" €">€0</strong></li></ul>
+      <p class="cx-ex">Example.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- FX: Extras en la reserva -->
+<section style="background:#f8f7ff;padding:100px 40px;">
+  <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:80px;">
+    <div style="flex:1;">
+      <h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;line-height:1.1;font-weight:700;margin:0 0 20px;">Optional or mandatory add-ons: <span class="it">the calendar adds up the time and price</span> automatically</h2>
+      <p style="color:rgba(2,2,30,.7);font-size:17px;line-height:1.65;margin:0 0 28px;">Each service can have add-ons the client chooses when booking. The system automatically adds each add-on’s time and price to the appointment total.</p>
+      <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;">
+        <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>Mandatory or optional add-ons — you decide which the client must choose before confirming</li>
+        <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>The add-on’s time is blocked in the calendar automatically — no overlaps, no manual work</li>
+        <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>The add-on’s price is added to the total in real time during booking</li>
+        <li style="display:flex;align-items:flex-start;gap:12px;color:rgba(2,2,30,.8);font-size:16px;"><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>Single or multiple choice — the client picks one option or combines several add-ons in the same appointment</li>
+      </ul>
+    </div>
+    <div style="flex:1;display:flex;align-items:center;justify-content:center;">
+      <img src="/images/producto/booking-extra-obligatorio.webp" alt="Booking step where the client chooses a mandatory add-on" style="width:100%;border-radius:16px;" / loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section style="background:#f8f7ff;padding:96px 40px;">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:56px;"><h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;font-weight:700;margin:0;">Everything Godolphy includes for <span class="it">your barbershop</span></h2></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;">
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5C3.9 4 3 4.9 3 6v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11zm-7-2h2v-3h3v-2h-3V9h-2v2H9v2h3z"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Calendar</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">24/7 online booking for your clients.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M20 4H4c-1.11 0-2 .89-2 2v12c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Deposits</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Take payment in advance to secure the appointment.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"/><circle cx="12" cy="10" r="1"/><circle cx="8" cy="10" r="1"/><circle cx="16" cy="10" r="1"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Reminders</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Automatic WhatsApp and email before every appointment.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">AI Copilot</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">At-risk clients, services with no margin and real profit.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Shifts</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Hours and holidays for each barber.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">WhatsApp</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">WhatsApp button on your booking page.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 15h8v2H8zm0-4h8v2H8z"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Sales</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Payments and end-of-day till. Verifactu built in for Spain.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M15 18.5A6.5 6.5 0 0 1 8.76 14H15v-2H8.1a6.7 6.7 0 0 1 0-2H15v-2H8.76A6.5 6.5 0 0 1 15 5.5a6.4 6.4 0 0 1 4.5 1.85l1.5-1.5A8.5 8.5 0 0 0 15 3.5 8.5 8.5 0 0 0 6.7 8H4v2h2.26a8.7 8.7 0 0 0 0 2H4v2h2.7A8.5 8.5 0 0 0 15 20.5a8.5 8.5 0 0 0 6-2.35l-1.5-1.5A6.4 6.4 0 0 1 15 18.5z"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Expenses</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Record and track your business expenses.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><div style="display:flex;align-items:flex-end;gap:1px;"><svg width="8" height="8" fill="#631cff" opacity=".5" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg><svg width="13" height="13" fill="#631cff" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg><svg width="9" height="9" fill="#631cff" opacity=".7" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Multiple barbershops</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Manage several shops from one account.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Geolocation</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Coming soon: tracking barbers on home visits.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Home visits</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Automatic price based on distance to the client.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="#631cff" viewBox="0 0 24 24"><path d="M20 6h-2.18A3 3 0 0 0 18 5a3 3 0 0 0-3-3 2.9 2.9 0 0 0-2.35 1.15L12 3.93l-.65-.78A2.9 2.9 0 0 0 9 2a3 3 0 0 0-3 3c0 .35.07.68.18 1H4a2 2 0 0 0-2 2v3a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V8a2 2 0 0 0-2-2zM9 4a1 1 0 0 1 1 1 1 1 0 0 1-1 1H7.08A1.08 1.08 0 0 1 6 5a1 1 0 0 1 1-1zm6 2h-1.92a1 1 0 0 1 0-2A1 1 0 0 1 15 5a1.08 1.08 0 0 1-.08 1H15zM3 13v7a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7H3zm8 7H5v-5h6v5zm8 0h-6v-5h6v5z"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Cards and coupons</h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Sell gift cards and apply discounts.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;"><a href="/en/features/calendar/" style="color:inherit;text-decoration:none;">Calendar</a></h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Drag appointments, daily or weekly view and arrival status.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;"><a href="/en/features/pricing-by-day-and-time/" style="color:inherit;text-decoration:none;">Pricing by day and time</a></h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Surcharges and discounts by time slot.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M12 7v10" stroke-dasharray="2 2"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;"><a href="/en/features/session-packages/" style="color:inherit;text-decoration:none;">Session packages</a></h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Sell packages of 5 or 10 sessions that are deducted automatically.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;"><a href="/en/features/receptionist-and-permissions/" style="color:inherit;text-decoration:none;">Receptionist and permissions</a></h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Everyone with their own login.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M5 19V11M10 19V6M15 19v-5M20 19V9"/><path d="M3 19h18"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;"><a href="/en/features/financial-plan/" style="color:inherit;text-decoration:none;">Financial plan</a></h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Your 2027 target, month by month.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;"><a href="/en/features/price-calculator/" style="color:inherit;text-decoration:none;">Price calculator</a></h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">What each service costs you.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;"><a href="/en/features/daily-assistant/" style="color:inherit;text-decoration:none;">Daily assistant</a></h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Three recommendations every morning.</p></div>
+      <div class="feat-card"><div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><h4 style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;"><a href="/en/features/import-data/" style="color:inherit;text-decoration:none;">Import data</a></h4><p style="color:rgba(2,2,30,.55);font-size:13px;line-height:1.55;margin:0;">Bring your services and team from Booksy, Fresha or Treatwell.</p></div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- gd-blocks:porque (sector_blocks.py) -->
+<section class="gd-sec py-sec">
+  <div class="gd-wrap">
+    <div class="gd-head">
+      <h2>Why Godolphy and not <span class="it">the system you’ve always used</span>?</h2>
+      <p>What changes when your calendar, payments and numbers are in the same place.</p>
+    </div>
+    <div class="py-grid"><div class="py-card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><h3>Your booking site, with photos</h3><p>Each service with its photo, price and duration. Clients see what they’re booking and decide without messaging you to ask.</p></div><div class="py-card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19a6 6 0 0 1 12 0"/><path d="M16 5.5a3 3 0 0 1 0 5.5M18 19a5.5 5.5 0 0 0-3-4.8"/></svg></span><h3>Just your business, no competitors next to you</h3><p>In booking directories, your profile appears next to other businesses in your area. Your Godolphy site is your barbershop’s alone: your name, your logo and your services.</p></div><div class="py-card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><h3>It tells you how to earn more, not just who’s coming</h3><p>AI analysis, the price calculator and the financial plan tell you which services lose you money, which clients aren’t coming back and how the month is going.</p></div><div class="py-card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M7 15h4"/></svg></span><h3>If they don’t come, you don’t lose out</h3><p>The client leaves their card when booking. If they don’t turn up, you can charge that card from the dashboard.</p></div><div class="py-card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M20 20v-4h-4"/></svg></span><h3>Your clients change or cancel by themselves</h3><p>From their booking, the client changes the time or cancels without calling or messaging you, within the deadline you set in your cancellation policy.</p></div><div class="py-card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1.5S10 9 12 9c2 0 6 1 6-1.5S14 5 12 9"/></svg></span><h3>The deposit costs you no fee</h3><p>For appointments in the next 6 days, the deposit is a hold on the card, not a charge: if the client comes, it’s released and you pay no fee for it.</p></div></div>
+    <div class="py-cta"><a class="gx-btn" href="https://app.godolphy.com/auth/sign-up" data-cta="sector-porque">Try Godolphy free for 30 days</a><small>30 days free · No credit card</small></div>
+  </div>
+</section>
+
+
+<!-- gd-blocks:plan (sector_plan.py) -->
+<section class="gd-sec ex-sec pf-sec">
+  <div class="gd-wrap ex-wrap">
+    <div class="ex-text">
+      <span class="cx-kicker">2027 financial plan</span>
+      <h2>How much do you want to turn over in 2027? Create your <span class="it">financial plan</span> with your real numbers</h2>
+      <p>A financial plan means knowing, month by month, how much you need to turn over to reach your target and how much you can spend. Godolphy prepares it with your data and then tells you every month whether you’re on track.</p>
+      <ul class="ex-list"><li><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>It starts from your appointments and expenses; if you’re just starting, from some starting figures</li><li><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>You choose how much you want to grow and adjust it month by month whenever you like</li><li><svg class="check" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>Every month you see how you’re doing, actual vs plan, and the AI warns you if you fall short</li></ul>
+      <div class="gd-cta2"><a class="gd-btn2" href="/lp/plan-financiero-2027/" data-cta="sector-plan">Create your free 2027 financial plan →</a><a class="gd-more" href="/lp/plan-financiero-2027/" data-cta="sector-plan-more">What it is and how it works →</a></div>
+    </div>
+    <div class="gd-card ex-card pf-card" aria-hidden="true">
+      <div class="ex-head"><b>2027 plan · actual vs plan</b><span>€ thousands</span></div>
+      <div class="pf-chart"><div class="pf-col"><div class="pf-pair"><span class="pf-plan" data-h="64"></span><span class="pf-real" data-h="67"></span></div><i>Jan</i></div><div class="pf-col"><div class="pf-pair"><span class="pf-plan" data-h="68"></span><span class="pf-real" data-h="66"></span></div><i>Feb</i></div><div class="pf-col"><div class="pf-pair"><span class="pf-plan" data-h="75"></span><span class="pf-real" data-h="79"></span></div><i>Mar</i></div><div class="pf-col"><div class="pf-pair"><span class="pf-plan" data-h="79"></span><span class="pf-real" data-h="83"></span></div><i>Apr</i></div><div class="pf-col"><div class="pf-pair"><span class="pf-plan" data-h="86"></span><span class="pf-real" data-h="92"></span></div><i>May</i></div><div class="pf-col"><div class="pf-pair"><span class="pf-plan" data-h="89"></span><span class="pf-real pf-empty"></span></div><i>Jun</i></div></div>
+      <div class="pf-leg"><span><i class="pf-plan"></i>Plan</span><span><i class="pf-real"></i>Actual</span></div>
+      <div class="pf-note"><b>May: +7% above plan</b><small>You’re ahead of your target.</small></div>
+      <p class="cx-ex">Example.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#f8f7ff;padding:96px 40px;">
+  <div style="max-width:780px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:56px;"><h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;font-weight:700;margin:0;">What you’re wondering <span class="it">before switching software</span></h2></div>
+    <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Can I manage home visits and in-shop services at the same time?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Yes. Godolphy lets you set up in-shop and home-visit services with different prices. The client chooses where they want the service when booking.</p></div></div>
+    <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">How many barbers can I add?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">You can add your whole team with their individual hours and services.</p></div></div>
+    <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Can clients choose a specific barber?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Yes. Clients can choose their favourite barber or let the system assign the first one available.</p></div></div>
+    <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Does it work with Instagram and Google?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Yes. You can add your booking link to your Instagram bio and your Google Business Profile.</p></div></div>
+    <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Can I move my data from Booksy, Fresha or Treatwell?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Yes. You import your services and team from an Excel file, a screenshot or your profile link, and the AI reads it for you. And if you switch to Godolphy, I’ll do the move for you for free. — Neus</p></div></div>
+    <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">What happens to appointments if a team member is off sick?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">You mark the absence and Godolphy shows you the affected appointments: you move them to another team member or send a link so each client can choose a new time.</p></div></div>
+    <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Is there a free trial?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Yes, 30 days free with no credit card needed. You can try it with your whole team and real services.</p></div></div>
+    <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">Does Godolphy comply with Verifactu (Spain)?</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">Yes. For businesses in Spain, Godolphy has Verifactu built in: each payment is sent automatically to the Spanish tax agency through a specialist provider and generates a receipt with the VERI*FACTU QR code. You don’t need any other software or digital certificate. It is activated with your paid subscription; it isn’t active during the free trial. .</p></div></div>
+  </div>
+</section>
+
+<section style="background:#fff;padding:80px 40px;">
+  <div style="max-width:900px;margin:0 auto;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);border-radius:32px;padding:80px 60px;text-align:center;">
+    <h2 class="font-gabarito" style="color:#fff;font-size:46px;line-height:1.1;font-weight:700;margin:0 0 20px;">Try Godolphy free for 30 days <span class="it it--y">with your team and your real services</span></h2>
+    <p style="color:rgba(255,255,255,.85);font-size:18px;line-height:1.6;max-width:600px;margin:0 auto 40px;">Load your services and barbers, add their calendars and your in-shop or home-visit prices, and start taking control of your business.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a href="https://app.godolphy.com/auth/sign-up" style="background:#EEFE3A;color:#02021e;font-size:18px;font-weight:700;padding:16px 40px;border-radius:20px;text-decoration:none;">Try Godolphy free for 30 days</a>
+      
+    </div>
+    <p style="color:rgba(255,255,255,.6);font-size:14px;margin:20px 0 0;">30 days free · No credit card</p>
+  </div>
+</section>
+
+
+<!-- SEO text block -->
+<section style="background:#fff;padding:80px 40px;">
+  <div style="max-width:780px;margin:0 auto;">
+    <h2 style="font-family:'Gabarito',sans-serif;font-size:32px;font-weight:700;color:#02021e;margin:0 0 28px;line-height:1.2;">Barbershop software: what you really need in 2027</h2>
+    <p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">A barbershop runs at its own pace: short appointments, clients who come back every few weeks, each with their own barber, and a Saturday that fills up in no time. <strong>Barbershop software</strong> has to keep up with that pace without you being glued to the phone.</p>
+    <h3 style="font-family:'Gabarito',sans-serif;font-size:21px;font-weight:700;color:#02021e;margin:32px 0 12px;">Online booking, each client with their barber</h3>
+    <p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">With Godolphy, <strong>online barbershop bookings</strong> work 24 hours a day from your link, Instagram or Google. The client chooses barber, service and time, and add-ons (like a beard trim) are added to the appointment with their time and price, so the calendar adds up.</p>
+    <h3 style="font-family:'Gabarito',sans-serif;font-size:21px;font-weight:700;color:#02021e;margin:32px 0 12px;">Fewer no-shows at peak times</h3>
+    <p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">Ask for a deposit at booking on the services you choose. The money goes straight to your Stripe account. And 24 hours before, the client gets a WhatsApp with an “I confirm” button, so you know who’s coming. More details in <a href="/en/features/payments-and-deposits/" style="color:#631cff;">payments and deposits</a>.</p>
+    <h3 style="font-family:'Gabarito',sans-serif;font-size:21px;font-weight:700;color:#02021e;margin:32px 0 12px;">Your barbershop’s calendar, organised</h3>
+    <p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">From the dashboard you see your <strong>barbershop’s calendar</strong> in full, and <strong>shift management</strong> stops being chaos: each barber’s hours, holidays and services. If you have several barbers, each one only accesses their own calendar.</p>
+    <h3 style="font-family:'Gabarito',sans-serif;font-size:21px;font-weight:700;color:#02021e;margin:32px 0 12px;">Which services make you money</h3>
+    <p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">Every month, the AI tells you what you really earn, which clients are drifting away and which services don’t pay off. If you’re reviewing your prices, it helps to read <a href="/como-calcular-los-precios-de-barberia/" style="color:#631cff;">how to price your barbershop services (in Spanish)</a> and <a href="/cuanto-gana-barberia-espana/" style="color:#631cff;">how much a barbershop earns in Spain (in Spanish)</a>.</p>
+    <h3 style="font-family:'Gabarito',sans-serif;font-size:21px;font-weight:700;color:#02021e;margin:32px 0 12px;">Clear pricing</h3>
+    <p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">No commission on new clients and no percentage of your services. No lock-in. Godolphy charges a monthly subscription from €33/month, with a number of bookings included depending on the plan. Try it free for 30 days, no card needed.</p>
+    <h3 style="font-family:'Gabarito',sans-serif;font-size:21px;font-weight:700;color:#02021e;margin:32px 0 12px;">What’s the best software for a barbershop?</h3>
+    <p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">One that gives each barber their own calendar, lets clients book from their phone by themselves, takes deposits at peak times and sends WhatsApp reminders. And doesn’t charge you commission on every new client.</p>
+    <h3 style="font-family:'Gabarito',sans-serif;font-size:21px;font-weight:700;color:#02021e;margin:32px 0 12px;">Can I ask for a deposit only on Saturdays?</h3>
+    <p style="color:rgba(2,2,30,.7);font-size:16px;line-height:1.75;margin:0 0 20px;">You can ask for a deposit on the services you choose. Many barbershops use it for longer services or at the busiest times, which is where no-shows hurt most.</p>
+  </div>
+</section>
+</main>
+<footer style="background:#02021e;padding:80px 40px 40px;;width:100%;max-width:100%;overflow-x:hidden;box-sizing:border-box">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:60px;margin-bottom:60px;">
+      <div><img src="/wp-images/logo.png" alt="Godolphy" style="height:36px;margin-bottom:20px;display:block;width:auto;"/><p style="color:rgba(255,255,255,.5);font-size:14px;line-height:1.7;max-width:280px;margin:0;">AI booking software for service businesses.</p></div>
+      <div><h3 style="color:#fff;font-size:13px;font-weight:600;margin:0 0 20px;letter-spacing:.05em;">INDUSTRIES</h3><ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;"><li><a href="/en/industries/hair-salon-software/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Hair salon</a></li><li><a href="/en/industries/barbershop-software/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Barbershop</a></li><li><a href="/en/industries/beauty-salon-software/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Beauty salon</a></li><li><a href="/en/industries/nail-salon-software/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Nail salon</a></li><li><a href="/en/industries/mobile-beauty-software/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Mobile services</a></li><li><a href="/en/industries/spa-and-massage-software/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Spas and massage</a></li></ul></div>
+      <div><h3 style="color:#fff;font-size:13px;font-weight:600;margin:0 0 20px;letter-spacing:.05em;">FEATURES</h3><ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;"><li><a href="/en/features/online-booking/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Online booking</a></li><li><a href="/en/features/calendar/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Calendar</a></li><li><a href="/en/features/team-and-hours/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Team and hours</a></li><li><a href="/en/features/payments-and-deposits/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Payments and deposits</a></li><li><a href="/en/features/client-management/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Client management</a></li><li><a href="/en/features/chat-and-notifications/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Chat and notifications</a></li><li><a href="/en/features/ai-client-retention/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">AI client retention</a></li><li><a href="/en/features/sales-and-reports/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Sales and reports</a></li><li><a href="/en/features/mobile-services/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Mobile services</a></li><li><a href="/en/features/coupons-and-gift-cards/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Coupons and gift cards</a></li><li><a href="/en/features/multiple-locations/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Multiple locations</a></li><li><a href="/en/features/team-geolocation/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Team geolocation</a></li></ul></div>
+      <div><h3 style="color:#fff;font-size:13px;font-weight:600;margin:0 0 20px;letter-spacing:.05em;">RESOURCES</h3><ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;"><li><a href="/blog/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Blog</a></li><li><a href="/ayuda/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Help centre</a></li><li></li><li><a href="/en/pricing/" style="color:rgba(255,255,255,.5);font-size:14px;text-decoration:none;">Pricing</a></li><li><a href="https://app.godolphy.com/auth/sign-up" target="_blank" style="color:#EEFE3A;font-size:14px;text-decoration:none;font-weight:600;">Try it free for 30 days</a></li></ul></div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.1);padding-top:32px;display:flex;justify-content:space-between;align-items:center;"><p style="color:rgba(255,255,255,.3);font-size:13px;margin:0;">© 2026 Godolphy. All rights reserved.</p><div style="display:flex;gap:24px;"><a href="/politica-de-privacidad/" style="color:rgba(255,255,255,.3);font-size:13px;text-decoration:none;">Privacy</a><a href="/terminos-y-condiciones/" style="color:rgba(255,255,255,.3);font-size:13px;text-decoration:none;">Terms</a><a href="/politica-de-cookies/" style="color:rgba(255,255,255,.3);font-size:13px;text-decoration:none;">Cookies</a></div></div>
+  </div>
+</footer>
+<script>function toggleFaq(btn){var b=btn.nextElementSibling,i=btn.querySelector('.faq-icon');b.classList.toggle('open');i.classList.toggle('open');}</script>
+<script src="/assets/gx-demo.js?v=4" defer></script>
+<script src="/assets/gx-pages.js?v=en1" defer></script>
+</body>
+</html>

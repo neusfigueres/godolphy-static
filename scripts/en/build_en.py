@@ -26,11 +26,15 @@ BUILD = ['/', '/precio/', '/funcionalidades/', '/sectores/'] + [f'/funcionalidad
 PAGES = [(es.strip('/') + '/index.html' if es != '/' else 'index.html', ROUTES[es].strip('/') + '/index.html', es, ROUTES[es]) for es in BUILD]
 import json
 T = json.load(open(os.path.join(os.path.dirname(__file__), 'tr.json'), encoding='utf-8'))
+# Traducciones que dependen de la página
+OVR = {'/': {'Mar': 'Tue'}}
 ATTR = re.compile(r'\b(alt|title|aria-label|placeholder|content|data-text)="([^"]*)"')
 TEXT = re.compile(r'>([^<]+)<')
 
 def tr_text(m, T, miss):
     raw = m.group(1); s = raw.strip()
+    if s not in T and s.replace('\xa0', ' ') in T:
+        raw = raw.replace('\xa0', ' '); s = s.replace('\xa0', ' ')
     if s in T: return '>' + raw.replace(s, T[s]) + '<'
     mm = re.fullmatch(r'(\d+(?:[.,]\d+)?)[\s\u00a0\u202f]?€', s)
     if mm: return '>' + raw.replace(s, '€' + mm.group(1).replace(',', '.')) + '<'
@@ -50,10 +54,31 @@ def build(src, dst, es_path, en_path, T):
     for i in range(0, len(parts), 2):
         p = ATTR.sub(lambda m: tr_attr(m, T, miss), parts[i])
         parts[i] = TEXT.sub(lambda m: tr_text(m, T, miss), p)
-    for i in range(1, len(parts), 2):  # textos largos dentro de scripts (JSON-LD, etc.)
+    for i in range(1, len(parts), 2):  # scripts: JSON-LD por valores exactos; JS solo literales exactos
+        sc = parts[i]
+        m = re.match(r'(<script[^>]*application/ld\+json[^>]*>)(.*)(</script>)$', sc, re.S)
+        if m:
+            try:
+                data = json.loads(m.group(2))
+                def walk(o):
+                    if isinstance(o, dict): return {k: walk(v) for k, v in o.items()}
+                    if isinstance(o, list): return [walk(v) for v in o]
+                    if isinstance(o, str):
+                        k = o.strip().replace('\xa0', ' ')
+                        return T.get(k, o)
+                    return o
+                parts[i] = m.group(1) + json.dumps(walk(data), ensure_ascii=False) + m.group(3)
+                continue
+            except Exception:
+                pass
         for es, en in T.items():
-            if len(es) > 30: parts[i] = parts[i].replace(es, en)
+            if "'" in es and len(es) > 30: sc = sc.replace(es, en)  # fragmentos de código
+            elif len(es) > 3: sc = sc.replace("'" + es + "'", "'" + en + "'").replace('"' + es + '"', '"' + en + '"')
+        parts[i] = sc
     h = ''.join(parts)
+    h = h.replace('data-suf=" €"', 'data-pre="€"')
+    h = h.replace('gx-motion.js?v=15', 'gx-motion.js?v=16').replace('gx-demo.js?v=3', 'gx-demo.js?v=4')
+    h = h.replace('/assets/signup-modal.js"', '/assets/signup-modal.js?v=en1"').replace('/assets/tracking.js"', '/assets/tracking.js?v=en1"').replace('/assets/gx-pages.js"', '/assets/gx-pages.js?v=en1"')  # contadores: €3,875 en inglés
     h = h.replace('<html lang="es">', '<html lang="en">', 1)
     h = re.sub(r'<link rel="canonical" href="[^"]*" />', f'<link rel="canonical" href="{BASE}{en_path}" />', h, count=1)
     # VERI*FACTU es solo para España: fuera de la versión inglesa
@@ -79,6 +104,6 @@ if __name__ == '__main__':
     for src, dst, es, en in PAGES:
         if only and es not in only: continue
         if not os.path.exists(src): print('NO EXISTE', src); continue
-        miss = build(src, dst, es, en, T)
+        miss = build(src, dst, es, en, {**T, **OVR.get(es, {})})
         print(dst, 'sin traducir:', len(miss))
         for x in sorted(miss)[:15]: print('   ', x[:110])

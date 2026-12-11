@@ -16,6 +16,7 @@
 
   // 1b) Distintivo VERI*FACTU en el pie de página
   (function(){
+    if((d.documentElement.lang||'').indexOf('en')===0) return;
     var f=d.querySelector('footer'); if(!f||f.querySelector('.gx-vf')) return;
     var a=d.createElement('a'); a.href='/verifactu/'; a.className='gx-vf'; a.title='Facturación con VERI*FACTU';
     a.innerHTML='<img src="/assets/verifactu-white-sm.png" alt="VERI*FACTU" width="123" height="30" loading="lazy">';

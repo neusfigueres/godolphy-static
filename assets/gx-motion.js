@@ -3,9 +3,9 @@
   var d=document;
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function countUp(el){
-    var to=parseFloat(el.getAttribute('data-count'))||0,suf=el.getAttribute('data-suf')||'',t0=null,dur=1100;
-    if(reduce){el.textContent=String(to).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+suf;return;}
-    function step(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/dur),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+suf;if(p<1)requestAnimationFrame(step);}
+    var to=parseFloat(el.getAttribute('data-count'))||0,suf=el.getAttribute('data-suf')||'',pre=el.getAttribute('data-pre')||'',t0=null,dur=1100;
+    if(reduce){el.textContent=pre+String(to).replace(/\B(?=(\d{3})+(?!\d))/g,((document.documentElement.lang||'').indexOf('en')===0?',':'.'))+suf;return;}
+    function step(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/dur),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=pre+String(v).replace(/\B(?=(\d{3})+(?!\d))/g,((document.documentElement.lang||'').indexOf('en')===0?',':'.'))+suf;if(p<1)requestAnimationFrame(step);}
     requestAnimationFrame(step);
   }
   function fire(el){

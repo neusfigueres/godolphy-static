@@ -2,6 +2,9 @@
    Uso: cualquier elemento con el atributo data-gd-signup abre el modal, o window.gdOpenSignup().
    Endpoint: POST https://api.godolphy.com/public/signup-trial (CORS solo www.godolphy.com / godolphy.com). */
 (function () {
+  // Versión inglesa (páginas /en/): mismos textos traducidos
+  var TXT={"aria-label=\"Cerrar\"": "aria-label=\"Close\"", "Prueba Godolphy 30 días gratis": "Try Godolphy free for 30 days", "Sin tarjeta. Con todas las funciones del plan Pro. Solo necesitamos tu email para crear tu cuenta.": "No card needed. With every feature of the Pro plan. We just need your email to create your account.", "Tu email": "Your email", "tu@salon.com": "you@salon.com", "Acepto los <a href=\"/terminos-y-condiciones/\" target=\"_blank\" rel=\"noopener\">términos y condiciones</a> y la <a href=\"/politica-de-privacidad/\" target=\"_blank\" rel=\"noopener\">política de privacidad</a>.": "I accept the <a href=\"/terminos-y-condiciones/\" target=\"_blank\" rel=\"noopener\">terms and conditions</a> and the <a href=\"/politica-de-privacidad/\" target=\"_blank\" rel=\"noopener\">privacy policy</a> (in Spanish).", "Quiero recibir consejos y novedades de Godolphy por email (opcional).": "I’d like to receive tips and news from Godolphy by email (optional).", "Crear mi cuenta gratis": "Create my free account", "¿Ya tienes cuenta?": "Already have an account?", "Entra aquí": "Log in here", "Revisa tu correo": "Check your inbox", "Te hemos enviado un enlace para crear tu contraseña. Caduca en 24 horas. Si no lo ves, mira en la carpeta de spam o promociones.": "We’ve sent you a link to create your password. It expires in 24 hours. If you can’t see it, check your spam or promotions folder.", "Revisa el email: parece que no es correcto.": "Please check your email address: it doesn’t look right.", "Para crear la cuenta tienes que aceptar los términos y la política de privacidad.": "To create your account you need to accept the terms and the privacy policy.", "Creando tu cuenta…": "Creating your account…", "Ya tienes cuenta con este email.": "You already have an account with this email.", "Demasiados intentos. Inténtalo más tarde.": "Too many attempts. Please try again later.", "No hemos podido crear la cuenta. Inténtalo de nuevo en unos minutos.": "We couldn’t create your account. Please try again in a few minutes.", "No hemos podido conectar. Revisa tu conexión e inténtalo de nuevo.": "We couldn’t connect. Check your connection and try again."};
+  var EN=(document.documentElement.lang||'').indexOf('en')===0;function tx(s){if(!EN||typeof s!=='string')return s;for(var k in TXT){s=s.split(k).join(TXT[k]);}return s;}
   if (window.gdOpenSignup) return;
   var ENDPOINT = 'https://api.godolphy.com/public/signup-trial';
   var LOGIN = 'https://app.godolphy.com/auth/sign-in';
@@ -83,7 +86,7 @@
 
   function build() {
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
-    root = document.createElement('div'); root.id = 'gd-su'; root.hidden = true; root.innerHTML = html;
+    root = document.createElement('div'); root.id = 'gd-su'; root.hidden = true; root.innerHTML = tx(html);
     document.body.appendChild(root);
     form = root.querySelector('form'); emailIn = root.querySelector('#gd-su-email');
     termsIn = root.querySelector('#gd-su-terms'); mktIn = root.querySelector('#gd-su-mkt');
@@ -111,7 +114,7 @@
     if (!root) build();
     lastFocus = document.activeElement;
     root.querySelector('.f').hidden = false; root.querySelector('.ok').hidden = true;
-    err.innerHTML = ''; btn.disabled = false; btn.textContent = 'Crear mi cuenta gratis';
+    err.innerHTML = ''; btn.disabled = false; btn.textContent = tx('Crear mi cuenta gratis');
     root.hidden = false; document.documentElement.style.overflow = 'hidden';
     setTimeout(function () { emailIn.focus(); }, 30);
     try { if (window.gtag) gtag('event', 'signup_modal_open'); } catch (x) {}
@@ -124,7 +127,7 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
-  function showErr(t) { err.innerHTML = t; }
+  function showErr(t) { err.innerHTML = tx(t); }
 
   function success() {
     root.querySelector('.f').hidden = true; root.querySelector('.ok').hidden = false;
@@ -157,7 +160,7 @@
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { ph('signup_error', { code: 'client_invalid_email' }); showErr('Revisa el email: parece que no es correcto.'); emailIn.focus(); return; }
     if (!termsIn.checked) { ph('signup_error', { code: 'client_terms_required' }); showErr('Para crear la cuenta tienes que aceptar los términos y la política de privacidad.'); termsIn.focus(); return; }
     ph('signup_submit', { marketing_consent: !!mktIn.checked });
-    showErr(''); btn.disabled = true; btn.textContent = 'Creando tu cuenta…';
+    showErr(''); btn.disabled = true; btn.textContent = tx('Creando tu cuenta…');
     var z = tz(), c = country(z), u = utm();
     var body = {
       email: email, timezone: z, accept_terms: true, marketing_consent: !!mktIn.checked,
@@ -176,12 +179,12 @@
         else if (code === 'terms_required') showErr('Para crear la cuenta tienes que aceptar los términos y la política de privacidad.');
         else if (res.s === 429 || code === 'rate_limited') showErr('Demasiados intentos. Inténtalo más tarde.');
         else showErr('No hemos podido crear la cuenta. Inténtalo de nuevo en unos minutos.');
-        btn.disabled = false; btn.textContent = 'Crear mi cuenta gratis';
+        btn.disabled = false; btn.textContent = tx('Crear mi cuenta gratis');
       })
       .catch(function () {
         ph('signup_error', { code: 'network' });
         showErr('No hemos podido conectar. Revisa tu conexión e inténtalo de nuevo.');
-        btn.disabled = false; btn.textContent = 'Crear mi cuenta gratis';
+        btn.disabled = false; btn.textContent = tx('Crear mi cuenta gratis');
       });
   }
 

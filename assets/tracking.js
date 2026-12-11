@@ -3,6 +3,9 @@
 // Clic en «Prueba gratis» antes de que cargue /assets/signup-modal.js (móvil lento, Tailwind CDN bloqueando):
 // se retiene el clic y el modal se abre en cuanto el script está listo (máx. 4 s; si no, va al enlace).
 (function () {
+  // Versión inglesa (páginas /en/): mismos textos traducidos
+  var TXT={"¿Nos ayudas a mejorar?": "Help us improve?", "Usamos cookies para medir qué contenido te resulta útil y mostrarte novedades para tu salón. Puedes aceptarlas o rechazarlas cuando quieras. ": "We use cookies to measure which content is useful to you and to show you news for your salon. You can accept or reject them at any time. ", "Más info": "More info", ">Rechazar<": ">Reject<", ">Aceptar<": ">Accept<"};
+  var EN=(document.documentElement.lang||'').indexOf('en')===0;function tx(s){if(!EN||typeof s!=='string')return s;for(var k in TXT){s=s.split(k).join(TXT[k]);}return s;}
   var SEL = 'a[href^="https://app.godolphy.com/auth/sign-up"],[data-gd-signup]';
   document.addEventListener('click', function (e) {
     if (window.gdOpenSignup) return;
@@ -172,10 +175,10 @@
     d.setAttribute('role', 'dialog');
     d.setAttribute('aria-modal', 'false');
     d.setAttribute('aria-labelledby', 'gd-cookies-t');
-    d.innerHTML = '<p><strong class="gc-t" id="gd-cookies-t">¿Nos ayudas a mejorar?</strong> ' +
+    d.innerHTML = tx('<p><strong class="gc-t" id="gd-cookies-t">¿Nos ayudas a mejorar?</strong> ' +
       'Usamos cookies para medir qué contenido te resulta útil y mostrarte novedades para tu salón. Puedes aceptarlas o rechazarlas cuando quieras. ' +
       '<a href="/politica-de-cookies/">Más info</a></p>' +
-      '<div class="gc-b"><button type="button" data-c="denied">Rechazar</button><button type="button" data-c="granted">Aceptar</button></div>';
+      '<div class="gc-b"><button type="button" data-c="denied">Rechazar</button><button type="button" data-c="granted">Aceptar</button></div>');
     d.addEventListener('click', function (e) {
       var c = e.target && e.target.getAttribute && e.target.getAttribute('data-c');
       if (!c) return;
