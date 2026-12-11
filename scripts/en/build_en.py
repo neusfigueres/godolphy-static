@@ -6,7 +6,7 @@ import re, sys, os, importlib
 sys.path.insert(0, os.path.dirname(__file__))
 BASE = 'https://www.godolphy.com'
 # Mientras Neus revisa: noindex y sin enlazar desde la versión ES. Poner False al publicar de verdad.
-DRAFT = True
+DRAFT = False
 FEAT = {'bonos-de-sesiones':'session-packages','caja-y-cobros':'till-and-payments','calculadora-de-precios':'price-calculator','calendario':'calendar',
  'chat-y-notificaciones':'chat-and-notifications','comisiones':'commissions','cupones-y-tarjetas-regalo':'coupons-and-gift-cards','equipo-y-horarios':'team-and-hours',
  'facturacion-y-reporte':'sales-and-reports','fidelizacion-ai':'ai-client-retention','gastos':'expenses','geolocalizacion-equipo':'team-geolocation',
@@ -107,3 +107,5 @@ if __name__ == '__main__':
         miss = build(src, dst, es, en, {**T, **OVR.get(es, {})})
         print(dst, 'sin traducir:', len(miss))
         for x in sorted(miss)[:15]: print('   ', x[:110])
+    if not only:
+        import runpy; runpy.run_path(os.path.join(os.path.dirname(__file__), 'i18n_links.py'))
