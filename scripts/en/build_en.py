@@ -10,7 +10,7 @@ DRAFT = True
 # Rutas ES → EN ya traducidas (los enlaces internos se cambian solo si existe la versión EN)
 ROUTES = {'/': '/en/'}
 PAGES = [('index.html', 'en/index.html', '/', '/en/', 'home')]
-ATTR = re.compile(r'\b(alt|title|aria-label|placeholder|content)="([^"]*)"')
+ATTR = re.compile(r'\b(alt|title|aria-label|placeholder|content|data-text)="([^"]*)"')
 TEXT = re.compile(r'>([^<]+)<')
 
 def tr_text(m, T, miss):
@@ -32,6 +32,9 @@ def build(src, dst, es_path, en_path, T):
     for i in range(0, len(parts), 2):
         p = ATTR.sub(lambda m: tr_attr(m, T, miss), parts[i])
         parts[i] = TEXT.sub(lambda m: tr_text(m, T, miss), p)
+    for i in range(1, len(parts), 2):  # textos largos dentro de scripts (JSON-LD, etc.)
+        for es, en in T.items():
+            if len(es) > 30: parts[i] = parts[i].replace(es, en)
     h = ''.join(parts)
     h = h.replace('<html lang="es">', '<html lang="en">', 1)
     h = re.sub(r'<link rel="canonical" href="[^"]*" />', f'<link rel="canonical" href="{BASE}{en_path}" />', h, count=1)

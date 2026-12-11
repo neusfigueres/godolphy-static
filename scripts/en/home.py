@@ -80,3 +80,4 @@ T = {
 }
 # Párrafo de Neus con <strong> dentro: se traduce por fragmentos
 T['Llevo unos 15 años trabajando en marketing en multinacionales, en campañas para empresas grandes. Allí aprendí cómo funciona un negocio que crece:'] = 'I spent around 15 years working in marketing at multinationals, on campaigns for large companies. There I learnt how a growing business works:'
+T['Software de gestión con IA para centros de estética y empresas de servicios a domicilio. Reservas online, copiloto financiero y fidelización automática desde 33€/mes.'] = 'AI management software for beauty salons and mobile service businesses. Online booking, a financial copilot and automatic client retention from €33/month.'
