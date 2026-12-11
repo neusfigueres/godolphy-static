@@ -13,7 +13,10 @@ LINK = re.compile(r'(<a href="(?:/precio/|/en/pricing/)" style="([^"]*)">(?:Prec
 
 def switcher(h, href, lang):
     h = SW.sub('', h)
-    return LINK.sub(lambda m: m.group(1) + f'<a class="gd-lang" href="{href}" hreflang="{lang}" lang="{lang}" style="{m.group(2)}">{lang.upper()}</a>', h)
+    def rep(m):
+        st = m.group(2) + ('margin-left:22px;' if 'font-size:14px' in m.group(2) else '')
+        return m.group(1) + f'<a class="gd-lang" href="{href}" hreflang="{lang}" lang="{lang}" style="{st}">{lang.upper()}</a>'
+    return LINK.sub(rep, h)
 
 pairs = [(src, dst, es, en) for src, dst, es, en in b.PAGES if os.path.exists(dst)]
 for src, dst, es, en in pairs:
