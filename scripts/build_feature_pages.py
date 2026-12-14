@@ -149,7 +149,7 @@ PAGES = [
     ],
     links=[('/ayuda/precios/', 'Precios, paso a paso'), ('/funcionalidades/gastos/', 'Gastos con IA'), ('/funcionalidades/precio-por-dia-y-hora/', 'Precio según día y hora')]),
 
-  dict(slug='plan-financiero', icon='chart', card='Plan financiero',
+  dict(slug='plan-financiero', icon='chart', card='Plan financiero', video='<section style="background:#fff;padding:72px 40px 8px;"><div style="max-width:900px;margin:0 auto;text-align:center;"><h2 class="font-gabarito" style="font-size:34px;font-weight:700;color:#02021e;margin:0 0 10px;">Así se crea el plan, paso a paso</h2><p style="color:rgba(2,2,30,.6);font-size:17px;margin:0 0 28px;">Vídeo de 2 minutos con el panel real de Godolphy.</p><video controls playsinline preload="none" poster="/lp/plan-financiero-2027/tutorial-poster.webp" width="1280" height="720" style="display:block;width:100%;height:auto;border-radius:20px;background:#000;box-shadow:0 20px 60px rgba(40,10,120,.18);" onplay="try{if(window.posthog&&!this.dataset.p){this.dataset.p=1;posthog.capture(\'help_video_play\',{video:\'tutorial-plan\',page:location.pathname});}}catch(e){}"><source src="/lp/plan-financiero-2027/tutorial-plan-financiero.mp4" type="video/mp4"></video></div></section>\n',
     title='Plan financiero para tu salón: objetivos, escenarios y dossier para el banco | Godolphy',
     desc='Crea el plan financiero de tu salón con tus datos reales o con tus palancas, mira el año en tres escenarios, reparte objetivos por profesional y descarga un dossier para pedir un préstamo.',
     h1='Tu plan financiero, mes a mes',
@@ -389,7 +389,7 @@ def main_html(p):
   <div style="position:absolute;bottom:-1px;left:0;right:0;line-height:0;"><svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="display:block;width:100%;height:60px;"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#fff"/></svg></div>
 </section>
 
-{chr(10).join(secs)}
+{p.get('video','')}{chr(10).join(secs)}
 
 <section style="background:#f8f7ff;padding:80px 40px;"><div style="max-width:900px;margin:0 auto;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);border-radius:32px;padding:80px 60px;text-align:center;"><h2 class="font-gabarito" style="color:#fff;font-size:46px;line-height:1.1;font-weight:700;margin:0 0 20px;">Empieza gratis hoy mismo</h2><p style="color:rgba(255,255,255,.85);font-size:18px;line-height:1.6;max-width:560px;margin:0 auto 40px;">Sin tarjeta de crédito. Sin permanencia. 30 días para probar todo el potencial de Godolphy.</p><div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;"><a href="{SIGNUP}" style="background:#EEFE3A;color:#02021e;font-size:18px;font-weight:700;padding:16px 40px;border-radius:20px;text-decoration:none;">Prueba gratis 30 días</a></div><p style="color:rgba(255,255,255,.6);font-size:14px;margin:20px 0 0;">30 días gratis · Sin tarjeta de crédito</p></div></section>
 

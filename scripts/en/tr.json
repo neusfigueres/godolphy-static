@@ -2432,5 +2432,7 @@
 "de los cuales ": "of which ",
 " son el extra del domicilio": " is the home-visit extra",
 "/mes": "/month",
-"Math.round(n).toLocaleString('es-ES')+' €'": "'€'+Math.round(n).toLocaleString('en-GB')"
+"Math.round(n).toLocaleString('es-ES')+' €'": "'€'+Math.round(n).toLocaleString('en-GB')",
+"Así se crea el plan, paso a paso": "How to create the plan, step by step",
+"Vídeo de 2 minutos con el panel real de Godolphy.": "A 2-minute video of the real Godolphy dashboard (narrated in Spanish)."
 }
