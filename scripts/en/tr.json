@@ -2434,5 +2434,19 @@
 "/mes": "/month",
 "Math.round(n).toLocaleString('es-ES')+' €'": "'€'+Math.round(n).toLocaleString('en-GB')",
 "Así se crea el plan, paso a paso": "How to create the plan, step by step",
-"Vídeo de 2 minutos con el panel real de Godolphy.": "A 2-minute video of the real Godolphy dashboard (narrated in Spanish)."
+"Vídeo de 2 minutos con el panel real de Godolphy.": "A 2-minute video of the real Godolphy dashboard (narrated in Spanish).",
+"Objetivos de citas, facturación y gastos para cada mes, con tres escenarios. Cada día ves cómo vas de verdad y la IA te avisa si te desvías.": "Targets for appointments, sales and expenses for every month, with three scenarios. Every day you see how you’re really doing and the AI warns you if you drift off course.",
+"Ver el plan financiero →": "See the financial plan →",
+"Lo que te cuesta cada servicio": "What each service costs you",
+"Con tus horarios, tus citas y tus gastos, Godolphy calcula el coste real de cada servicio y te dice qué precio cobrar para ganar el margen que quieres.": "Using your hours, appointments and expenses, Godolphy calculates the real cost of each service and tells you what to charge to earn the margin you want.",
+"Ver la calculadora →": "See the calculator →",
+"Tus gastos, sin pasarlos a mano": "Your expenses, without typing them in",
+"Haz una foto a la factura o sube el extracto del banco y la IA registra cada gasto. Así sabes cuánto ganas, no solo cuánto facturas.": "Snap a photo of the invoice or upload your bank statement and the AI records every expense. So you know what you earn, not just your turnover.",
+"Ver gastos con IA →": "See AI expenses →",
+"Hasta tres recomendaciones al día: citas sin cobrar, huecos en la agenda o clientes que no vuelven. En el panel y por email a las 8:00.": "Up to three recommendations a day: unpaid appointments, gaps in the calendar or clients who aren’t coming back. In the dashboard and by email at 8:00.",
+"Ver el gestor diario →": "See the daily assistant →",
+"Ver pagos y depósitos →": "See payments and deposits →",
+"Ver reservas online →": "See online booking →",
+"Ver reservas de grupo →": "See group bookings →",
+"Ver servicios a domicilio →": "See mobile services →"
 }
