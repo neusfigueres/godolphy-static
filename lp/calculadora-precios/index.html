@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- PostHog Analytics -->
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_t3RTrad2yBcZJ9qunm42UXtgxSjqNXe9cEyyw7GcYFYE', {
+    persistence: (function(){try{return localStorage.getItem('gd_consent')==='granted'?'localStorage+cookie':'memory'}catch(e){return 'memory'}})(),
+    api_host: 'https://eu.i.posthog.com',
+    cross_subdomain_cookie: true,
+    capture_pageview: true,
+    capture_pageleave: true,
+    defaults: '2026-01-30'
+  });
+</script>
+<script src="/assets/tracking.js"></script>
+<script src="/assets/signup-modal.js" async></script>
+<meta charset="UTF-8">
+<title>Calcula cuánto cobrar por cada servicio de tu salón | Godolphy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Calcula el precio de tus servicios con tus números reales: producto, tu hora, tus gastos fijos y tu margen. Sin Excel y sin poner precios a ojo. Gratis 30 días.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.godolphy.com/lp/calculadora-precios/">
+<meta property="og:title" content="¿Cuánto tienes que cobrar de verdad por cada servicio?">
+<meta property="og:description" content="Calcula el precio de tus servicios con tus números reales. Gratis 30 días.">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700;800&family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Es gratis?","acceptedAnswer":{"@type":"Answer","text":"30 días gratis. Después, la calculadora está incluida en los planes Pro y Max."}},{"@type":"Question","name":"¿Necesito tener datos?","acceptedAnswer":{"@type":"Answer","text":"No. Si ya trabajas con Godolphy, los calcula sola. Si no, pones tus números a mano."}}]}</script>
+<style>
+:root{--v:#621cff;--v2:#9B4FE8;--ink:#1A1523;--soft:#F2EDFF;--line:#D8C9FF;--muted:#4A4458;--y:#EEFE3A;}
+*{box-sizing:border-box;}
+html,body{margin:0;background:#fff;color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;}
+.w{max-width:1080px;margin:0 auto;padding:0 20px;}
+.it{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:1.12em;letter-spacing:0;padding-right:.06em;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--y);color:var(--ink);font-weight:800;font-size:17px;padding:17px 28px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px rgba(20,5,60,.25);}
+.btn--v{background:linear-gradient(90deg,var(--v2),var(--v));color:#fff;box-shadow:0 10px 30px rgba(98,28,255,.3);}
+.note{font-size:13.5px;opacity:.85;margin:12px 0 0;}
+.top{position:absolute;top:0;left:0;right:0;z-index:5;padding:18px 0;}
+.hero{background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#621cff 65%,#3A0AAA 100%);color:#fff;padding:96px 0 64px;position:relative;overflow:hidden;}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;}
+.hero h1{font-family:'Gabarito',sans-serif;font-size:clamp(32px,5vw,54px);line-height:1.04;letter-spacing:-.02em;margin:0 0 16px;}
+.hero .sub{font-size:clamp(16.5px,2vw,19px);line-height:1.55;color:rgba(255,255,255,.92);margin:0 0 26px;max-width:540px;}
+.shot{background:#fff;border-radius:22px;padding:8px;box-shadow:0 30px 70px rgba(10,0,40,.45);}
+.shot img{border-radius:16px;}
+.sec{padding:68px 0;}
+.sec--soft{background:var(--soft);}
+.h2{font-family:'Gabarito',sans-serif;font-size:clamp(27px,3.6vw,40px);line-height:1.1;letter-spacing:-.01em;margin:0 0 22px;}
+.h2 .it{color:var(--v);}
+.ex{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 28px;box-shadow:0 14px 40px rgba(98,28,255,.08);}
+.row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #ECEAF2;font-size:17px;}
+.row b{font-variant-numeric:tabular-nums;white-space:nowrap;}
+.row--tot{border-bottom:0;font-weight:800;font-size:19px;}
+.row--price{border-bottom:0;padding-top:4px;color:var(--v);font-weight:800;font-size:18px;align-items:flex-start;}
+.row--price b{font-size:24px;}
+.row small{display:block;color:var(--muted);font-weight:500;font-size:13.5px;}
+.lead{font-size:18px;line-height:1.6;color:var(--muted);margin:0 0 14px;}
+.tip{background:#fff;border-left:4px solid var(--v);border-radius:12px;padding:14px 18px;font-size:16.5px;line-height:1.5;}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;}
+.step .n{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:54px;line-height:1;color:var(--v);}
+.step h3{font-family:'Gabarito',sans-serif;font-size:21px;margin:10px 0 8px;}
+.step p{margin:0;font-size:16px;line-height:1.55;color:var(--muted);}
+.faq{max-width:760px;display:grid;gap:12px;}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;}
+.faq summary{font-weight:700;font-size:17px;cursor:pointer;}
+.faq p{margin:10px 0 0;line-height:1.55;color:var(--muted);}
+.final{background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#621cff 65%,#3A0AAA 100%);color:#fff;text-align:center;padding:72px 0;}
+.final h2{font-family:'Gabarito',sans-serif;font-size:clamp(28px,4vw,44px);line-height:1.08;margin:0 0 24px;}
+.final .xl{display:block;margin-top:18px;font-size:14.5px;color:rgba(255,255,255,.85);}
+.foot{padding:26px 0;font-size:13px;color:var(--muted);}
+.foot a{margin-left:12px;}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:none;}
+.sticky .btn{width:100%;}
+@media(max-width:860px){
+ .hero{padding:84px 0 48px;}
+ .hero .grid,.ex{grid-template-columns:1fr;}
+ .steps{grid-template-columns:1fr;}
+ .sticky.on{display:block;}
+}
+</style>
+</head>
+<body data-lp="calculadora-precios">
+<header class="top"><div class="w"><img src="/wp-images/logo-blanco.png" alt="Godolphy" style="height:30px;width:auto;"></div></header>
+<main>
+<section class="hero" id="hero">
+  <div class="w grid">
+    <div>
+      <h1>¿Cuánto tienes que cobrar <span class="it">de verdad</span> por cada servicio?</h1>
+      <p class="sub">Calcula tus precios con tus números reales: producto, tu hora, tus gastos fijos y tu margen. Sin Excel y sin poner precios a ojo.</p>
+      <a class="btn" href="https://app.godolphy.com/auth/sign-up?entrada=precios" data-cta="hero" data-gd-direct>Calcula tus precios gratis →</a>
+      <p class="note">Gratis 30 días</p>
+    </div>
+    <div class="shot"><img src="/lp/calculadora-precios/precios-panel.jpg" alt="Pantalla Precios de Godolphy: coste real, precio recomendado y servicios que pierden dinero" width="800" height="655"></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w ex">
+    <div>
+      <h2 class="h2">Un ejemplo: un facial de <span class="it">hora y media</span></h2>
+      <p class="lead">Lo que te cuesta de verdad no es solo el producto. También cuentan tu hora y lo que pagas cada mes por tener el salón abierto, repartido entre las horas que de verdad tienes reservadas.</p>
+      <p class="tip">Y si llenas la agenda al 90 %, podrías cobrarlo a <b>110 €</b> ganando lo mismo.</p>
+    </div>
+    <div class="card">
+      <div class="row"><span>Producto</span><b>8 €</b></div>
+      <div class="row"><span>Tu trabajo</span><b>30 €</b></div>
+      <div class="row"><span>Gastos fijos</span><b>31 €</b></div>
+      <div class="row row--tot"><span>Coste total</span><b>69 €</b></div>
+      <div class="row row--price"><span>Con un margen del 35 % + IVA<small>Precio que deberías cobrar</small></span><b>unos 129 €</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--soft">
+  <div class="w">
+    <h2 class="h2">Cómo <span class="it">funciona</span></h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Pon tus servicios</h3><p>O impórtalos pegando el enlace de Treatwell, Booksy, Fresha o tu web.</p></div>
+      <div class="step"><div class="n">2</div><h3>Godolphy calcula tus costes</h3><p>Usa tus horas reservadas de los últimos 3 meses y tus gastos fijos. Si acabas de empezar, los pones tú.</p></div>
+      <div class="step"><div class="n">3</div><h3>Aplica el precio con un clic</h3><p>Verás qué servicios te hacen perder dinero.</p></div>
+    </div>
+    <p style="margin:30px 0 0;"><a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=precios" data-cta="steps" data-gd-direct>Calcula tus precios gratis →</a></p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w">
+    <h2 class="h2">Preguntas</h2>
+    <div class="faq">
+      <details open><summary>¿Es gratis?</summary><p>30 días gratis. Después, la calculadora está incluida en los planes Pro y Max.</p></details>
+      <details><summary>¿Necesito tener datos?</summary><p>No. Si ya trabajas con Godolphy, los calcula sola. Si no, pones tus números a mano.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="w">
+    <h2>Deja de poner tus precios <span class="it">a ojo</span></h2>
+    <a class="btn" href="https://app.godolphy.com/auth/sign-up?entrada=precios" data-cta="final" data-gd-direct>Calcula tus precios gratis →</a>
+    <a class="xl" href="/descargas/calculadora-precios-centros-estetica-2027.xlsx" data-cta="excel">¿Prefieres hacerlo en Excel? Descarga la plantilla</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="w">© 2026 Godolphy · <a href="/politica-de-privacidad/">Privacidad</a><a href="/politica-de-cookies/">Cookies</a><a href="/aviso-legal/">Aviso legal</a></div></footer>
+
+<div class="sticky" id="sticky"><a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=precios" data-cta="sticky" data-gd-direct>Calcula tus precios gratis →</a></div>
+
+<script>
+(function(){
+  var st=document.getElementById('sticky'),hero=document.getElementById('hero'),lp=document.body.getAttribute('data-lp');
+  function upd(){var past=hero.getBoundingClientRect().bottom<0,cookie=document.getElementById('gd-cookies');st.classList.toggle('on',past&&!cookie);}
+  window.addEventListener('scroll',upd,{passive:true});setInterval(upd,1500);upd();
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cta]');if(!a)return;
+    try{if(window.fbq)fbq('track','InitiateCheckout',{content_name:lp});}catch(_){}
+  });
+})();
+</script>
+</body>
+</html>
