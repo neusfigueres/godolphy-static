@@ -49,6 +49,7 @@ def tr_attr(m, T, miss):
 
 def build(src, dst, es_path, en_path, T):
     h = open(src, encoding='utf-8').read()
+    h = re.sub(r'\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*" />', '', h)  # los pone después, ya bien
     miss = set()
     parts = re.split(r'(<script\b.*?</script>|<style\b.*?</style>)', h, flags=re.S)
     for i in range(0, len(parts), 2):

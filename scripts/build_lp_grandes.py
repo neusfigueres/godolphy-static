@@ -42,7 +42,7 @@ EXTRA_CSS = r'''
 .ge-zz p{margin:0;font-size:16.5px;line-height:1.6;color:rgba(2,2,30,.75);}
 .ge-more{max-width:640px;margin:0 auto;text-align:center;color:var(--muted);line-height:1.6;}
 .sec--cream{background:#faf6ef;}
-.ge-final{background:linear-gradient(160deg,#5a16f0,#631cff 60%,#3a0aaa);color:#fff;text-align:center;padding:64px 0 70px;}
+.ge-final{background:linear-gradient(160deg,#5a16f0,#621cff 60%,#3a0aaa);color:#fff;text-align:center;padding:64px 0 70px;}
 .ge-final h2{font-family:'Gabarito',sans-serif;font-size:clamp(30px,4.4vw,46px);line-height:1.08;margin:0 0 10px;}
 .ge-final p{margin:0 0 26px;color:rgba(255,255,255,.88);font-size:17px;}
 .ge-final .sm{margin:14px 0 0;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;}

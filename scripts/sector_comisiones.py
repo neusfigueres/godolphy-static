@@ -56,7 +56,7 @@ CSS = '''
 .cm-row{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;border:1px solid #ece6ff;border-radius:16px;padding:14px 16px;}
 .cm-row b{display:block;font-size:15.5px;color:#02021e;}.cm-row small{font-size:12.5px;color:rgba(2,2,30,.5);}
 .cm-row span{font-size:13px;color:rgba(2,2,30,.55);white-space:nowrap;}
-.cm-row strong{font-family:'Gabarito',sans-serif;font-size:24px;color:#631cff;white-space:nowrap;}
+.cm-row strong{font-family:'Gabarito',sans-serif;font-size:24px;color:#621cff;white-space:nowrap;}
 @media(max-width:860px){.cm-row{grid-template-columns:1fr auto;}.cm-row span{grid-column:1;grid-row:2;}.cm-row strong{grid-row:1 / span 2;grid-column:2;}}
 '''
 css = ROOT / 'assets/gx-motion.css'

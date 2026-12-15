@@ -34,7 +34,7 @@
     .post-content ul,ol{margin:0 0 20px;padding-left:22px;}
     .post-content li{font-size:16px;line-height:1.8;color:rgba(2,2,30,.75);margin-bottom:8px;}
     .post-content strong{color:#02021e;font-weight:600;}
-    .post-content a{color:#631cff;text-decoration:none;}
+    .post-content a{color:#621cff;text-decoration:none;}
     .post-content a:hover{text-decoration:underline;}
     .post-content img{width:100%;border-radius:16px;margin:32px 0;}
     .post-content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;}
@@ -110,7 +110,7 @@
     </ul>
     <div style="display:flex;gap:12px;">
       
-      <a href="https://app.godolphy.com/auth/sign-up" style="background:#631cff;color:#fff;font-size:14px;font-weight:600;padding:8px 28px;border-radius:20px;text-decoration:none;">Prueba gratis 30 días</a>
+      <a href="https://app.godolphy.com/auth/sign-up" style="background:#621cff;color:#fff;font-size:14px;font-weight:600;padding:8px 28px;border-radius:20px;text-decoration:none;">Prueba gratis 30 días</a>
     </div>
     <!-- Hamburger (mobile only) -->
     <button id="nav-hamburger" onclick="toggleMobileNav()" aria-label="Abrir menú" style="display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;cursor:pointer;padding:4px;">
@@ -122,7 +122,7 @@
 </nav>
 
 <!-- Mobile nav overlay -->
-<div id="mobile-nav" style="display:none;position:fixed;inset:0;z-index:200;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);flex-direction:column;padding:24px 24px 40px;">
+<div id="mobile-nav" style="display:none;position:fixed;inset:0;z-index:200;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#621cff 65%,#3a0aaa 100%);flex-direction:column;padding:24px 24px 40px;">
   <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:48px;">
     <a href="/"><img src="/wp-images/logo.png" alt="Godolphy" style="height:36px;width:auto;"/></a>
     <button onclick="toggleMobileNav()" aria-label="Cerrar menú" style="background:none;border:none;cursor:pointer;padding:4px;">
@@ -216,23 +216,23 @@ function toggleMobileNav(){
     </ul>
 
     <!-- Calculadora de precios: descarga con alta en ActiveCampaign (form 21 -> automatización 14) -->
-    <div id="calc-descarga" style="margin:40px 0;background:#f8f7ff;border-radius:20px;padding:32px 28px;border:1.5px solid rgba(99,28,255,.12);">
+    <div id="calc-descarga" style="margin:40px 0;background:#f8f7ff;border-radius:20px;padding:32px 28px;border:1.5px solid rgba(98,28,255,.12);">
       <div id="calc-form-wrapper">
-        <p style="font-size:12px;font-weight:700;color:#631cff;text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px;">Gratis · Excel · 2027</p>
+        <p style="font-size:12px;font-weight:700;color:#621cff;text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px;">Gratis · Excel · 2027</p>
         <h3 class="font-gabarito" style="font-family:'Gabarito',sans-serif;font-size:24px;font-weight:700;color:#02021e;margin:0 0 10px;">Calculadora de precios para tu centro</h3>
         <p style="font-size:15px;line-height:1.7;color:rgba(2,2,30,.65);margin:0 0 20px;">Pon tus costes fijos, tus productos y la duración de cada servicio: te dice cuánto te cuesta de verdad y qué precio cobrar para ganar el margen que quieres. Si ya tienes precios, te avisa de los que te hacen perder dinero.</p>
         <form id="calc-form" style="display:flex;flex-direction:column;gap:12px;" onsubmit="return handleCalcSubmit(event)">
           <input id="cf-nombre" type="text" required placeholder="Tu nombre" style="width:100%;padding:12px 16px;border:1.5px solid rgba(2,2,30,.15);border-radius:12px;font-size:15px;font-family:inherit;box-sizing:border-box;" />
           <input id="cf-email" type="email" required placeholder="Tu email" style="width:100%;padding:12px 16px;border:1.5px solid rgba(2,2,30,.15);border-radius:12px;font-size:15px;font-family:inherit;box-sizing:border-box;" />
           <div style="position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden;" aria-hidden="true"><input id="cf-website" type="text" tabindex="-1" autocomplete="off" /></div>
-          <label style="display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.6;color:rgba(2,2,30,.6);cursor:pointer;"><input id="cf-consent" type="checkbox" required style="margin-top:4px;accent-color:#631cff;flex-shrink:0;" /><span>Acepto la <a href="/politica-de-privacidad/" target="_blank" style="color:#631cff;text-decoration:underline;">política de privacidad</a> y recibir comunicaciones de Godolphy.</span></label>
-          <button id="cf-submit" type="submit" style="background:#631cff;color:#fff;font-size:16px;font-weight:700;padding:14px 32px;border-radius:20px;border:none;cursor:pointer;font-family:inherit;">Descargar la calculadora</button>
+          <label style="display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.6;color:rgba(2,2,30,.6);cursor:pointer;"><input id="cf-consent" type="checkbox" required style="margin-top:4px;accent-color:#621cff;flex-shrink:0;" /><span>Acepto la <a href="/politica-de-privacidad/" target="_blank" style="color:#621cff;text-decoration:underline;">política de privacidad</a> y recibir comunicaciones de Godolphy.</span></label>
+          <button id="cf-submit" type="submit" style="background:#621cff;color:#fff;font-size:16px;font-weight:700;padding:14px 32px;border-radius:20px;border:none;cursor:pointer;font-family:inherit;">Descargar la calculadora</button>
         </form>
       </div>
       <div id="calc-thanks" style="display:none;text-align:center;">
         <h3 class="font-gabarito" style="font-family:'Gabarito',sans-serif;font-size:22px;font-weight:700;color:#02021e;margin:0 0 10px;">¡Listo! Ya puedes descargarla</h3>
         <p style="font-size:15px;color:rgba(2,2,30,.6);margin:0 0 20px;">También te la hemos enviado por email.</p>
-        <a href="/descargas/calculadora-precios-centros-estetica-2027.xlsx" download="Calculadora-precios-centros-estetica-2027.xlsx" style="display:inline-block;background:#631cff;color:#fff;font-size:16px;font-weight:700;padding:14px 32px;border-radius:20px;text-decoration:none;">Descargar calculadora</a>
+        <a href="/descargas/calculadora-precios-centros-estetica-2027.xlsx" download="Calculadora-precios-centros-estetica-2027.xlsx" style="display:inline-block;background:#621cff;color:#fff;font-size:16px;font-weight:700;padding:14px 32px;border-radius:20px;text-decoration:none;">Descargar calculadora</a>
       </div>
     </div>
     <script>
@@ -284,12 +284,12 @@ function toggleMobileNav(){
     <div style="background:linear-gradient(135deg,#f0ebff 0%,#e8f0ff 100%);border-radius:20px;padding:40px;margin-top:48px;text-align:center;">
       <h3 class="font-gabarito" style="font-size:22px;font-weight:700;color:#02021e;margin:0 0 12px;">Gestiona tu negocio con Godolphy</h3>
       <p style="font-size:15px;color:rgba(2,2,30,.6);margin:0 0 24px;">Software de gestión de citas, reservas y clientes para negocios de servicios.</p>
-      <a href="https://app.godolphy.com/auth/sign-up" style="display:inline-block;background:#631cff;color:#fff;font-size:15px;font-weight:600;padding:14px 36px;border-radius:50px;text-decoration:none;">Prueba gratis 30 días</a>
+      <a href="https://app.godolphy.com/auth/sign-up" style="display:inline-block;background:#621cff;color:#fff;font-size:15px;font-weight:600;padding:14px 36px;border-radius:50px;text-decoration:none;">Prueba gratis 30 días</a>
     </div>
 
     <div style="margin-top:60px;padding-top:40px;border-top:1px solid rgba(2,2,30,.08);display:flex;justify-content:space-between;">
-      <a href="/como-calcular-los-precios-de-barberia/" style="font-size:14px;color:#631cff;text-decoration:none;font-weight:500;">← ¿Cómo calcular los precios de mi barbería?</a>
-      <a href="/inspeccion-a-un-centro-de-masajes/" style="font-size:14px;color:#631cff;text-decoration:none;font-weight:500;">Qué te pueden pedir en una inspección a un centro de masajes →</a>
+      <a href="/como-calcular-los-precios-de-barberia/" style="font-size:14px;color:#621cff;text-decoration:none;font-weight:500;">← ¿Cómo calcular los precios de mi barbería?</a>
+      <a href="/inspeccion-a-un-centro-de-masajes/" style="font-size:14px;color:#621cff;text-decoration:none;font-weight:500;">Qué te pueden pedir en una inspección a un centro de masajes →</a>
     </div>
 
   </div>

@@ -74,7 +74,8 @@ def build(sector):
         slug = f'{master_slug}-{sector}'
         out = f'lp/{slug}/index.html'
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        open(out, 'w', encoding='utf-8').write(adapt(mod.page(), master_slug, slug, cfg))
+        html_out = adapt(mod.page(), master_slug, slug, cfg)  # primero adaptar: si falla, no se vacía el archivo
+        open(out, 'w', encoding='utf-8').write(html_out)
         print('ok', out)
 
 

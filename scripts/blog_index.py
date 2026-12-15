@@ -7,7 +7,7 @@ import re, glob, os, html, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX = os.path.join(ROOT, 'blog', 'index.html')
 MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']
-GRAD = 'linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%)'
+GRAD = 'linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#621cff 65%,#3a0aaa 100%)'
 SKIP = {'index.html'}
 
 def parse_date(txt):
@@ -34,7 +34,7 @@ def card_for(path):
     return f'''    <a href="/{slug}/" class="post-card">
       {thumb}
       <div style="padding:24px;">
-        <span style="font-size:12px;font-weight:600;color:#631cff;text-transform:uppercase;letter-spacing:.06em;">{cat}</span>
+        <span style="font-size:12px;font-weight:600;color:#621cff;text-transform:uppercase;letter-spacing:.06em;">{cat}</span>
         <h2 class="font-gabarito" style="font-size:19px;font-weight:700;color:#02021e;margin:8px 0 10px;line-height:1.25;">{title}</h2>
         <p style="font-size:14px;color:rgba(2,2,30,.45);margin:0;">{date}</p>
       </div>

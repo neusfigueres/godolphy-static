@@ -132,7 +132,7 @@ FAQ = [('¿Cuánto cuesta?', 'Desde 33 €/mes (24,75 €/mes con pago anual). L
        ('¿Cumple con Verifactu?', 'Sí. Cada cobro se envía solo a Hacienda con su tique y código QR. Se activa con la suscripción de pago; durante la prueba gratuita no está activo.')]
 
 CSS = r'''
-:root{--v:#631cff;--v2:#9B4FE8;--ink:#02021e;--soft:#f8f7ff;--line:rgba(99,28,255,.12);--muted:rgba(2,2,30,.66);--y:#EEFE3A;}
+:root{--v:#621cff;--v2:#9B4FE8;--ink:#02021e;--soft:#f8f7ff;--line:rgba(98,28,255,.12);--muted:rgba(2,2,30,.66);--y:#EEFE3A;}
 *{box-sizing:border-box;}
 html,body{margin:0;background:#fff;color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
 img{max-width:100%;height:auto;display:block;}
@@ -149,13 +149,13 @@ a{color:inherit;}
 .trust__me{display:flex;gap:12px;align-items:center;}
 .trust__me img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 44px;border:2px solid rgba(255,255,255,.6);}
 .trust__me p{font-size:14px;line-height:1.4;color:rgba(255,255,255,.92);}
-.btn--v{background:linear-gradient(90deg,var(--v2),var(--v));color:#fff;box-shadow:0 10px 30px rgba(99,28,255,.3);}
+.btn--v{background:linear-gradient(90deg,var(--v2),var(--v));color:#fff;box-shadow:0 10px 30px rgba(98,28,255,.3);}
 .note{font-size:13.5px;opacity:.8;margin-top:12px;}
 /* top */
 .top{position:absolute;top:0;left:0;right:0;z-index:5;padding:18px 0;}
 .top img{height:30px;width:auto;}
 /* hero */
-.hero{background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);color:#fff;padding:84px 0 0;overflow:hidden;position:relative;}
+.hero{background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#621cff 65%,#3a0aaa 100%);color:#fff;padding:84px 0 0;overflow:hidden;position:relative;}
 .hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;}
 .eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:rgba(255,255,255,.14);padding:7px 12px;border-radius:999px;}
 .hero h1{font-family:'Gabarito',sans-serif;font-size:clamp(31px,5vw,52px);line-height:1.06;letter-spacing:-.02em;margin:16px 0 14px;}
@@ -205,7 +205,7 @@ a{color:inherit;}
 .faq summary::after{content:"+";color:var(--v);font-size:22px;line-height:1;}
 .faq details[open] summary::after{content:"–";}
 .faq p{margin:10px 0 0;color:var(--muted);line-height:1.6;}
-.final{background:linear-gradient(160deg,#9B4FE8 0%,#631cff 65%,#3a0aaa 100%);color:#fff;text-align:center;border-radius:28px;padding:44px 24px;}
+.final{background:linear-gradient(160deg,#9B4FE8 0%,#621cff 65%,#3a0aaa 100%);color:#fff;text-align:center;border-radius:28px;padding:44px 24px;}
 .final h2{font-family:'Gabarito',sans-serif;font-size:clamp(28px,4vw,42px);line-height:1.1;margin:0 0 12px;}
 .final p{margin:0 auto 24px;max-width:520px;color:rgba(255,255,255,.88);line-height:1.55;}
 .alt{display:block;margin-top:18px;color:#fff;font-weight:600;font-size:15px;}

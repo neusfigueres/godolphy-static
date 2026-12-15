@@ -126,7 +126,7 @@ else:
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:32px;">
 
       <div style="background:#fff;border-radius:20px;padding:36px;">
-        <div style="width:44px;height:44px;background:linear-gradient(135deg,#9B4FE8,#631cff);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+        <div style="width:44px;height:44px;background:linear-gradient(135deg,#9B4FE8,#621cff);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
           <svg width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
         </div>
         <h3 class="font-gabarito" style="font-size:20px;font-weight:700;color:#02021e;margin:0 0 12px;">¿Cobras al reservar o después?</h3>
@@ -134,7 +134,7 @@ else:
       </div>
 
       <div style="background:#fff;border-radius:20px;padding:36px;">
-        <div style="width:44px;height:44px;background:linear-gradient(135deg,#9B4FE8,#631cff);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+        <div style="width:44px;height:44px;background:linear-gradient(135deg,#9B4FE8,#621cff);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
           <svg width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
         </div>
         <h3 class="font-gabarito" style="font-size:20px;font-weight:700;color:#02021e;margin:0 0 12px;">Cobro automático del resto</h3>
@@ -142,7 +142,7 @@ else:
       </div>
 
       <div style="background:#fff;border-radius:20px;padding:36px;">
-        <div style="width:44px;height:44px;background:linear-gradient(135deg,#9B4FE8,#631cff);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+        <div style="width:44px;height:44px;background:linear-gradient(135deg,#9B4FE8,#621cff);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
           <svg width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M9 14l-4-4 4-4"/><path d="M5 10h11a4 4 0 0 1 0 8h-1"/></svg>
         </div>
         <h3 class="font-gabarito" style="font-size:20px;font-weight:700;color:#02021e;margin:0 0 12px;">Política de cancelación</h3>
@@ -155,7 +155,7 @@ else:
       </div>
 
       <div style="background:#fff;border-radius:20px;padding:36px;">
-        <div style="width:44px;height:44px;background:linear-gradient(135deg,#9B4FE8,#631cff);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+        <div style="width:44px;height:44px;background:linear-gradient(135deg,#9B4FE8,#621cff);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
           <svg width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
         </div>
         <h3 class="font-gabarito" style="font-size:20px;font-weight:700;color:#02021e;margin:0 0 12px;">Precio de desplazamiento por zonas</h3>
@@ -242,20 +242,20 @@ BRAND_SECTION = f'''
       </div>
     </div>
     <div style="flex:1;background:linear-gradient(135deg,#f0ebff,#e0d5ff);border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:16px;">
-      <div style="background:#fff;border-radius:14px;padding:20px 24px;display:flex;align-items:center;gap:16px;box-shadow:0 2px 12px rgba(99,28,255,.08);">
-        <div style="width:40px;height:40px;background:linear-gradient(135deg,#9B4FE8,#631cff);border-radius:10px;flex-shrink:0;"></div>
+      <div style="background:#fff;border-radius:14px;padding:20px 24px;display:flex;align-items:center;gap:16px;box-shadow:0 2px 12px rgba(98,28,255,.08);">
+        <div style="width:40px;height:40px;background:linear-gradient(135deg,#9B4FE8,#621cff);border-radius:10px;flex-shrink:0;"></div>
         <div><p style="color:#02021e;font-size:14px;font-weight:600;margin:0;">Tu logo aquí</p><p style="color:rgba(2,2,30,.4);font-size:12px;margin:0;">Formato PNG o SVG recomendado</p></div>
       </div>
-      <div style="background:#fff;border-radius:14px;padding:20px 24px;box-shadow:0 2px 12px rgba(99,28,255,.08);">
+      <div style="background:#fff;border-radius:14px;padding:20px 24px;box-shadow:0 2px 12px rgba(98,28,255,.08);">
         <p style="color:rgba(2,2,30,.5);font-size:12px;font-weight:600;margin:0 0 10px;letter-spacing:.05em;">COLOR PRIMARIO</p>
         <div style="display:flex;gap:10px;">
-          <div style="width:32px;height:32px;border-radius:8px;background:#631cff;"></div>
+          <div style="width:32px;height:32px;border-radius:8px;background:#621cff;"></div>
           <div style="width:32px;height:32px;border-radius:8px;background:#9B4FE8;"></div>
           <div style="width:32px;height:32px;border-radius:8px;background:#02021e;"></div>
           <div style="width:32px;height:32px;border-radius:8px;background:#EEFE3A;border:1px solid rgba(0,0,0,.08);"></div>
         </div>
       </div>
-      <div style="background:#631cff;border-radius:14px;padding:16px 24px;text-align:center;">
+      <div style="background:#621cff;border-radius:14px;padding:16px 24px;text-align:center;">
         <span style="color:#fff;font-size:15px;font-weight:600;">Reservar cita →</span>
       </div>
     </div>
@@ -277,7 +277,7 @@ EXTRAS_SECTION = f'''
         <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Manicura básica</p>
         <p style="color:rgba(2,2,30,.5);font-size:13px;margin:0 0 12px;">45 min · 25€</p>
         <div style="background:#f8f7ff;border-radius:8px;padding:10px 12px;">
-          <p style="color:#631cff;font-size:13px;font-weight:600;margin:0 0 4px;">+ Gel de color</p>
+          <p style="color:#621cff;font-size:13px;font-weight:600;margin:0 0 4px;">+ Gel de color</p>
           <p style="color:rgba(2,2,30,.5);font-size:12px;margin:0;">+15 min · +15€</p>
         </div>
       </div>
@@ -286,7 +286,7 @@ EXTRAS_SECTION = f'''
         <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Masaje relajante</p>
         <p style="color:rgba(2,2,30,.5);font-size:13px;margin:0 0 12px;">60 min · 50€</p>
         <div style="background:#f8f7ff;border-radius:8px;padding:10px 12px;">
-          <p style="color:#631cff;font-size:13px;font-weight:600;margin:0 0 4px;">+ Aromaterapia</p>
+          <p style="color:#621cff;font-size:13px;font-weight:600;margin:0 0 4px;">+ Aromaterapia</p>
           <p style="color:rgba(2,2,30,.5);font-size:12px;margin:0;">+10 min · +10€</p>
         </div>
       </div>
@@ -295,24 +295,24 @@ EXTRAS_SECTION = f'''
         <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 8px;">Corte de pelo</p>
         <p style="color:rgba(2,2,30,.5);font-size:13px;margin:0 0 12px;">45 min · 30€</p>
         <div style="background:#f8f7ff;border-radius:8px;padding:10px 12px;">
-          <p style="color:#631cff;font-size:13px;font-weight:600;margin:0 0 4px;">+ Tratamiento hidratante</p>
+          <p style="color:#621cff;font-size:13px;font-weight:600;margin:0 0 4px;">+ Tratamiento hidratante</p>
           <p style="color:rgba(2,2,30,.5);font-size:12px;margin:0;">+20 min · +20€</p>
         </div>
       </div>
     </div>
     <div style="background:#f8f7ff;border-radius:20px;padding:36px;display:flex;gap:32px;flex-wrap:wrap;">
       <div style="flex:1;min-width:180px;">
-        <p style="color:#631cff;font-size:13px;font-weight:600;letter-spacing:.05em;margin:0 0 6px;">TIEMPO AUTOMÁTICO</p>
+        <p style="color:#621cff;font-size:13px;font-weight:600;letter-spacing:.05em;margin:0 0 6px;">TIEMPO AUTOMÁTICO</p>
         <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 4px;">La agenda se bloquea con la duración exacta total</p>
         <p style="color:rgba(2,2,30,.55);font-size:14px;margin:0;">Servicio + todos los extras seleccionados.</p>
       </div>
       <div style="flex:1;min-width:180px;">
-        <p style="color:#631cff;font-size:13px;font-weight:600;letter-spacing:.05em;margin:0 0 6px;">PRECIO AUTOMÁTICO</p>
+        <p style="color:#621cff;font-size:13px;font-weight:600;letter-spacing:.05em;margin:0 0 6px;">PRECIO AUTOMÁTICO</p>
         <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 4px;">El total se calcula y cobra sin intervención manual</p>
         <p style="color:rgba(2,2,30,.55);font-size:14px;margin:0;">El cliente ve el precio final antes de confirmar.</p>
       </div>
       <div style="flex:1;min-width:180px;">
-        <p style="color:#631cff;font-size:13px;font-weight:600;letter-spacing:.05em;margin:0 0 6px;">TÚ CONFIGURAS LAS REGLAS</p>
+        <p style="color:#621cff;font-size:13px;font-weight:600;letter-spacing:.05em;margin:0 0 6px;">TÚ CONFIGURAS LAS REGLAS</p>
         <p style="color:#02021e;font-size:15px;font-weight:600;margin:0 0 4px;">Extras opcionales o obligatorios</p>
         <p style="color:rgba(2,2,30,.55);font-size:14px;margin:0;">Selección única o múltiple según el servicio.</p>
       </div>

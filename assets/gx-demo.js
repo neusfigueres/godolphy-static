@@ -19,10 +19,10 @@
     '.gdm-form p{margin:0 0 18px;font-size:15px;line-height:1.55;color:rgba(2,2,30,.65);}' +
     '.gdm-form label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px;}' +
     '.gdm-form input[type=text],.gdm-form input[type=email],.gdm-form input[type=tel]{width:100%;box-sizing:border-box;border:1px solid #ddd6f5;border-radius:12px;padding:12px 14px;font-size:15px;font-family:inherit;}' +
-    '.gdm-form input:focus{outline:2px solid #631cff;border-color:transparent;}' +
+    '.gdm-form input:focus{outline:2px solid #621cff;border-color:transparent;}' +
     '.gdm-ck{display:flex;gap:9px;align-items:flex-start;font-size:12.5px!important;font-weight:400!important;color:rgba(2,2,30,.7);line-height:1.45;}' +
-    '.gdm-ck input{margin-top:2px;flex:0 0 auto;}.gdm-ck a{color:#631cff;}' +
-    '.gdm-form button[type=submit]{width:100%;margin-top:18px;background:#631cff;color:#fff;border:0;border-radius:999px;padding:14px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit;}' +
+    '.gdm-ck input{margin-top:2px;flex:0 0 auto;}.gdm-ck a{color:#621cff;}' +
+    '.gdm-form button[type=submit]{width:100%;margin-top:18px;background:#621cff;color:#fff;border:0;border-radius:999px;padding:14px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit;}' +
     '.gdm-form button[disabled]{opacity:.6;cursor:wait;}.gdm-err{color:#c62828;font-size:13px;margin-top:10px;min-height:1em;}' +
     '.gdm-ok{text-align:center;padding:10px 0;}.gdm-ok b{display:block;font-family:Gabarito,sans-serif;font-size:24px;margin-bottom:8px;}';
   var st = d.createElement('style'); st.textContent = css; d.head.appendChild(st);
@@ -99,7 +99,7 @@
           track('lp_demo_requested', { sector: sector });
           try { if (window.fbq) fbq('track', 'Lead', { content_name: 'demo-neus' }); } catch (e2) {}
           f.innerHTML = tx('<button type="button" class="gdm-x" aria-label="Cerrar">×</button><div class="gdm-ok"><b>¡Hecho, ' + nombre.replace(/[<>&"]/g, '') + '!</b><p>Te escribiré para buscar un día. Mientras tanto, puedes probar Godolphy gratis 30 días.</p>' +
-            '<a href="https://app.godolphy.com/auth/sign-up" style="display:inline-block;background:#631cff;color:#fff;font-weight:700;border-radius:999px;padding:13px 24px;text-decoration:none;">Prueba gratis 30 días</a></div>');
+            '<a href="https://app.godolphy.com/auth/sign-up" style="display:inline-block;background:#621cff;color:#fff;font-weight:700;border-radius:999px;padding:13px 24px;text-decoration:none;">Prueba gratis 30 días</a></div>');
         })
         .catch(function () {
           b.disabled = false; b.textContent = tx('Pedir mi demo');

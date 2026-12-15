@@ -16,8 +16,8 @@ NAV = '''<nav style="background:#fff;border-bottom:1px solid rgba(2,2,30,.08);pa
       <li><a href="/precio/" style="color:#02021e;font-size:14px;font-weight:500;text-decoration:none;">Precio</a></li>
     </ul>
     <div style="display:flex;gap:12px;">
-      <a href="#" style="border:2px solid #631cff;color:#631cff;font-size:14px;font-weight:600;padding:8px 28px;border-radius:20px;text-decoration:none;">Demo</a>
-      <a href="/lista-de-espera/" style="background:#631cff;color:#fff;font-size:14px;font-weight:600;padding:8px 28px;border-radius:20px;text-decoration:none;">Lista de espera</a>
+      <a href="#" style="border:2px solid #621cff;color:#621cff;font-size:14px;font-weight:600;padding:8px 28px;border-radius:20px;text-decoration:none;">Demo</a>
+      <a href="/lista-de-espera/" style="background:#621cff;color:#fff;font-size:14px;font-weight:600;padding:8px 28px;border-radius:20px;text-decoration:none;">Lista de espera</a>
     </div>
     <button id="nav-hamburger" onclick="toggleMobileNav()" aria-label="Abrir menú" style="display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;cursor:pointer;padding:4px;">
       <span style="display:block;width:24px;height:2px;background:#02021e;border-radius:2px;"></span>
@@ -26,7 +26,7 @@ NAV = '''<nav style="background:#fff;border-bottom:1px solid rgba(2,2,30,.08);pa
     </button>
   </div>
 </nav>
-<div id="mobile-nav" style="display:none;position:fixed;inset:0;z-index:200;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);flex-direction:column;padding:24px 24px 40px;">
+<div id="mobile-nav" style="display:none;position:fixed;inset:0;z-index:200;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#621cff 65%,#3a0aaa 100%);flex-direction:column;padding:24px 24px 40px;">
   <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:48px;">
     <a href="/"><img src="/wp-images/logo.png" alt="Godolphy" style="height:36px;width:auto;"/></a>
     <button onclick="toggleMobileNav()" aria-label="Cerrar menú" style="background:none;border:none;cursor:pointer;padding:4px;">
@@ -40,7 +40,7 @@ NAV = '''<nav style="background:#fff;border-bottom:1px solid rgba(2,2,30,.08);pa
     <a href="/precio/" style="color:#fff;font-size:22px;font-weight:600;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.15);font-family:'Gabarito',sans-serif;">Precio</a>
   </nav>
   <div style="display:flex;flex-direction:column;gap:12px;margin-top:32px;">
-    <a href="#" style="background:#EEFE3A;color:#631cff;font-size:16px;font-weight:700;padding:14px 24px;border-radius:20px;text-decoration:none;text-align:center;">Demo</a>
+    <a href="#" style="background:#EEFE3A;color:#621cff;font-size:16px;font-weight:700;padding:14px 24px;border-radius:20px;text-decoration:none;text-align:center;">Demo</a>
     <a href="/lista-de-espera/" style="border:2px solid #fff;color:#fff;font-size:16px;font-weight:700;padding:14px 24px;border-radius:20px;text-decoration:none;text-align:center;">Lista de espera</a>
   </div>
 </div>
@@ -64,7 +64,7 @@ STYLES = '''  <style>
     .post-content ul,ol{margin:0 0 20px;padding-left:22px;}
     .post-content li{font-size:17px;line-height:1.8;color:#374151;margin-bottom:8px;}
     .post-content strong{color:#111827;font-weight:600;}
-    .post-content a{color:#631cff;text-decoration:none;}
+    .post-content a{color:#621cff;text-decoration:none;}
     .post-content a:hover{text-decoration:underline;}
     .post-content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;}
     .post-content th{background:#f8f7ff;font-weight:600;color:#111827;padding:10px 14px;text-align:left;border:1px solid rgba(2,2,30,.1);}

@@ -35,11 +35,11 @@ TESTIMONIOS = [
      "CarmenT", "fdf4ff"),
 ]
 
-STARS = '<div style="margin-bottom:18px;font-size:18px;color:#EEFE3A;background:linear-gradient(90deg,#9B4FE8,#631cff);display:inline-block;padding:4px 10px;border-radius:8px;">★★★★★</div>'
+STARS = '<div style="margin-bottom:18px;font-size:18px;color:#EEFE3A;background:linear-gradient(90deg,#9B4FE8,#621cff);display:inline-block;padding:4px 10px;border-radius:8px;">★★★★★</div>'
 
 def card(text, name, role, seed, bg):
     avatar_url = f"https://api.dicebear.com/9.x/lorelei/svg?seed={seed}&backgroundColor={bg}"
-    return f"""      <div style="background:#f8f7ff;border-radius:20px;padding:36px 32px;border:1.5px solid rgba(99,28,255,.08);">
+    return f"""      <div style="background:#f8f7ff;border-radius:20px;padding:36px 32px;border:1.5px solid rgba(98,28,255,.08);">
         {STARS}
         <p style="color:rgba(2,2,30,.75);font-size:16px;line-height:1.7;margin:0 0 28px;">&ldquo;{text}&rdquo;</p>
         <div style="display:flex;align-items:center;gap:14px;">
@@ -57,7 +57,7 @@ NEW_SECTION = f"""<!-- TESTIMONIOS -->
 <section style="background:#fff;padding:95px 40px 100px;">
   <div style="max-width:1320px;margin:0 auto;">
     <div style="text-align:center;margin-bottom:60px;">
-      <h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:clamp(36px,5vw,60px);line-height:1.15;font-weight:600;margin:0;">La confianza de nuestros<br>clientes</h2>
+      <h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#621cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:clamp(36px,5vw,60px);line-height:1.15;font-weight:600;margin:0;">La confianza de nuestros<br>clientes</h2>
     </div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px;">
 {cards_html}

@@ -77,17 +77,17 @@ CSS = '''
 .ex-text>p{font-size:17px;line-height:1.65;color:rgba(2,2,30,.68);margin:0 0 22px;}
 .ex-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
 .ex-list li{display:flex;gap:12px;align-items:flex-start;font-size:16px;color:rgba(2,2,30,.82);}
-.ex-list .check{width:20px;height:20px;flex:0 0 auto;fill:#631cff;margin-top:2px;}
+.ex-list .check{width:20px;height:20px;flex:0 0 auto;fill:#621cff;margin-top:2px;}
 .ex-card{background:#f8f7ff;padding:24px;box-shadow:0 24px 50px rgba(40,10,110,.10);}
 .ex-head{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:rgba(2,2,30,.55);margin-bottom:6px;}
 .ex-head b{font-family:'Gabarito',sans-serif;font-size:20px;color:#02021e;}
 .ex-track{display:flex;gap:4px;height:74px;}
 .ex-seg,.ex-fit{display:flex;flex-direction:column;justify-content:center;border-radius:12px;padding:0 10px;font-style:normal;overflow:hidden;white-space:nowrap;min-width:0;}
 .ex-seg b,.ex-fit b{font-size:13px;}.ex-seg small,.ex-fit small{font-size:11.5px;opacity:.8;}
-.ex-work{background:linear-gradient(160deg,#9B4FE8,#631cff);color:#fff;}
-.ex-wait{background:repeating-linear-gradient(135deg,#ece6ff 0 8px,#f8f7ff 8px 16px);border:1.5px dashed #b9a6ff;color:#631cff;}
+.ex-work{background:linear-gradient(160deg,#9B4FE8,#621cff);color:#fff;}
+.ex-wait{background:repeating-linear-gradient(135deg,#ece6ff 0 8px,#f8f7ff 8px 16px);border:1.5px dashed #b9a6ff;color:#621cff;}
 .ex-track2{margin-top:10px;height:64px;}
-.ex-fit{background:#EEFE3A;color:#02021e;box-shadow:0 10px 24px rgba(99,28,255,.18);opacity:0;transform:translateY(-26px);transition:opacity .5s ease .5s,transform .7s cubic-bezier(.2,.8,.2,1) .5s;}
+.ex-fit{background:#EEFE3A;color:#02021e;box-shadow:0 10px 24px rgba(98,28,255,.18);opacity:0;transform:translateY(-26px);transition:opacity .5s ease .5s,transform .7s cubic-bezier(.2,.8,.2,1) .5s;}
 .gd-on .ex-fit{opacity:1;transform:none;}
 .ex-note{margin:16px 0 0;font-size:14.5px;color:rgba(2,2,30,.7);}
 @media(max-width:860px){.ex-wrap{grid-template-columns:1fr;gap:32px;}.ex-text h2{font-size:30px;}.ex-card{padding:16px;}.ex-seg,.ex-fit{padding:0 6px;}.ex-seg b,.ex-fit b{font-size:11.5px;}}

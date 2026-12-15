@@ -4,12 +4,12 @@ import os, re
 BASE = '/Users/neusfigueres/godolphy-static'
 
 # SVG check bullet
-BULLET_SVG = '<svg width="18" height="18" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
+BULLET_SVG = '<svg width="18" height="18" viewBox="0 0 20 20" fill="#621cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
 
 def bullet(text):
     return f'<div class="bullet">{BULLET_SVG}<span>{text}</span></div>'
 
-def icon_visual(icon_path, bg='linear-gradient(135deg,#f0ebff,#e0d5ff)', accent='#631cff'):
+def icon_visual(icon_path, bg='linear-gradient(135deg,#f0ebff,#e0d5ff)', accent='#621cff'):
     """Styled icon in a rounded square — used as right column when no image exists."""
     return (
         f'<div style="background:{bg};border-radius:24px;min-height:340px;display:flex;align-items:center;justify-content:center;">'
@@ -35,11 +35,11 @@ def feat_section(h2, body_html, visual_html, alt=False, rev=False):
 def highlight_box(text):
     """A styled callout or highlight block."""
     return (
-        f'<div style="background:#f0ebff;border-left:3px solid #631cff;border-radius:0 12px 12px 0;padding:16px 20px;margin:20px 0;color:#3a0aaa;font-size:14px;line-height:1.65;">'
+        f'<div style="background:#f0ebff;border-left:3px solid #621cff;border-radius:0 12px 12px 0;padding:16px 20px;margin:20px 0;color:#3a0aaa;font-size:14px;line-height:1.65;">'
         f'{text}</div>'
     )
 
-def policy_row(condition, action, color='#631cff'):
+def policy_row(condition, action, color='#621cff'):
     return (
         f'<div style="display:flex;align-items:flex-start;gap:12px;padding:14px 0;border-bottom:1px solid rgba(2,2,30,.07);">'
         f'<div style="flex-shrink:0;margin-top:2px;width:8px;height:8px;border-radius:50%;background:{color};margin-top:7px;"></div>'
@@ -55,19 +55,19 @@ def policy_row(condition, action, color='#631cff'):
 # Dif 1 — Cesta múltiple (full version for reservas-online)
 CESTA_VISUAL = (
     '<div style="background:linear-gradient(135deg,#f0ebff,#e0d5ff);border-radius:24px;padding:32px;">'
-    '<div style="background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(99,28,255,.1);">'
-    '<div style="font-size:13px;font-weight:600;color:#631cff;margin-bottom:16px;letter-spacing:.05em;">RESUMEN DE RESERVAS</div>'
+    '<div style="background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(98,28,255,.1);">'
+    '<div style="font-size:13px;font-weight:600;color:#621cff;margin-bottom:16px;letter-spacing:.05em;">RESUMEN DE RESERVAS</div>'
     '<div style="display:flex;flex-direction:column;gap:10px;">'
     '<div style="background:#f8f7ff;border-radius:10px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;">'
     '<div><div style="font-size:14px;font-weight:600;color:#02021e;">Manicura con Ana</div><div style="font-size:12px;color:rgba(2,2,30,.5);">Lunes 12 mayo · 10:00</div></div>'
-    '<div style="font-size:14px;font-weight:700;color:#631cff;">45€</div></div>'
+    '<div style="font-size:14px;font-weight:700;color:#621cff;">45€</div></div>'
     '<div style="background:#f8f7ff;border-radius:10px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;">'
     '<div><div style="font-size:14px;font-weight:600;color:#02021e;">Masaje con Laura</div><div style="font-size:12px;color:rgba(2,2,30,.5);">Miércoles 14 mayo · 11:30</div></div>'
-    '<div style="font-size:14px;font-weight:700;color:#631cff;">60€</div></div>'
+    '<div style="font-size:14px;font-weight:700;color:#621cff;">60€</div></div>'
     '<div style="border-top:1px solid rgba(2,2,30,.08);margin-top:4px;padding-top:12px;display:flex;justify-content:space-between;align-items:center;">'
     '<div style="font-size:15px;font-weight:700;color:#02021e;">Total</div>'
-    '<div style="font-size:20px;font-weight:800;color:#631cff;">105€</div></div>'
-    '<div style="background:linear-gradient(90deg,#9B4FE8,#631cff);color:#fff;text-align:center;padding:12px;border-radius:10px;font-size:14px;font-weight:600;margin-top:4px;">Pagar todo de una vez</div>'
+    '<div style="font-size:20px;font-weight:800;color:#621cff;">105€</div></div>'
+    '<div style="background:linear-gradient(90deg,#9B4FE8,#621cff);color:#fff;text-align:center;padding:12px;border-radius:10px;font-size:14px;font-weight:600;margin-top:4px;">Pagar todo de una vez</div>'
     '</div></div></div>'
 )
 
@@ -101,15 +101,15 @@ DIF1_HOME = (
     'El sistema calcula la duración total y bloquea el tiempo exacto en la agenda. Sin solapamientos, sin gestión manual.</p>\n'
     '      <div style="display:flex;flex-direction:column;gap:12px;margin-top:24px;">\n'
     '        <div style="display:flex;align-items:flex-start;gap:12px;">'
-    '<svg width="20" height="20" viewBox="0 0 20 20" fill="#631cff" style="flex-shrink:0;margin-top:2px;">'
+    '<svg width="20" height="20" viewBox="0 0 20 20" fill="#621cff" style="flex-shrink:0;margin-top:2px;">'
     '<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
     '<span style="color:rgba(2,2,30,.8);font-size:15px;">Un solo pago para múltiples reservas</span></div>\n'
     '        <div style="display:flex;align-items:flex-start;gap:12px;">'
-    '<svg width="20" height="20" viewBox="0 0 20 20" fill="#631cff" style="flex-shrink:0;margin-top:2px;">'
+    '<svg width="20" height="20" viewBox="0 0 20 20" fill="#621cff" style="flex-shrink:0;margin-top:2px;">'
     '<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
     '<span style="color:rgba(2,2,30,.8);font-size:15px;">Servicios combinados en una cita (manicura + pedicura = 1h 45min bloqueados)</span></div>\n'
     '        <div style="display:flex;align-items:flex-start;gap:12px;">'
-    '<svg width="20" height="20" viewBox="0 0 20 20" fill="#631cff" style="flex-shrink:0;margin-top:2px;">'
+    '<svg width="20" height="20" viewBox="0 0 20 20" fill="#621cff" style="flex-shrink:0;margin-top:2px;">'
     '<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
     '<span style="color:rgba(2,2,30,.8);font-size:15px;">El sistema valida que el profesional puede realizar todos los servicios seleccionados</span></div>\n'
     '      </div>\n'
@@ -122,26 +122,26 @@ DIF1_HOME = (
 # Dif 2 — Rutas avanzadas
 RUTAS_VISUAL = (
     '<div style="background:linear-gradient(135deg,#f0ebff,#e0d5ff);border-radius:24px;padding:32px;">'
-    '<div style="background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(99,28,255,.1);">'
-    '<div style="font-size:13px;font-weight:600;color:#631cff;margin-bottom:16px;letter-spacing:.05em;">DISPONIBILIDAD REAL</div>'
+    '<div style="background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(98,28,255,.1);">'
+    '<div style="font-size:13px;font-weight:600;color:#621cff;margin-bottom:16px;letter-spacing:.05em;">DISPONIBILIDAD REAL</div>'
     '<div style="display:flex;flex-direction:column;gap:0;">'
     '<div style="display:flex;align-items:center;gap:12px;padding:10px 0;">'
     '<div style="width:40px;height:40px;border-radius:10px;background:#f0ebff;display:flex;align-items:center;justify-content:center;flex-shrink:0;">'
-    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#631cff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>'
+    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#621cff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>'
     '</div>'
     '<div><div style="font-size:13px;font-weight:600;color:#02021e;">10:00 — Cliente A (60 min)</div>'
     '<div style="font-size:12px;color:rgba(2,2,30,.5);">Calle Mayor 12</div></div></div>'
-    '<div style="margin-left:20px;width:2px;height:20px;background:linear-gradient(to bottom,#9B4FE8,#631cff);border-radius:2px;"></div>'
+    '<div style="margin-left:20px;width:2px;height:20px;background:linear-gradient(to bottom,#9B4FE8,#621cff);border-radius:2px;"></div>'
     '<div style="display:flex;align-items:center;gap:12px;padding:10px 0;">'
     '<div style="width:40px;height:40px;border-radius:10px;background:#fff3f3;display:flex;align-items:center;justify-content:center;flex-shrink:0;">'
     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e53e3e" stroke-width="2"><path d="M3 12h18M12 3l9 9-9 9"/></svg>'
     '</div>'
     '<div><div style="font-size:13px;font-weight:600;color:#02021e;">30 min desplazamiento</div>'
     '<div style="font-size:12px;color:rgba(2,2,30,.5);">Calculado con Google Maps</div></div></div>'
-    '<div style="margin-left:20px;width:2px;height:20px;background:linear-gradient(to bottom,#631cff,#3a0aaa);border-radius:2px;"></div>'
+    '<div style="margin-left:20px;width:2px;height:20px;background:linear-gradient(to bottom,#621cff,#3a0aaa);border-radius:2px;"></div>'
     '<div style="display:flex;align-items:center;gap:12px;padding:10px 0;">'
     '<div style="width:40px;height:40px;border-radius:10px;background:#f0ebff;display:flex;align-items:center;justify-content:center;flex-shrink:0;">'
-    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#631cff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>'
+    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#621cff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>'
     '</div>'
     '<div><div style="font-size:13px;font-weight:600;color:#02021e;">11:30 — Cliente B (60 min)</div>'
     '<div style="font-size:12px;color:rgba(2,2,30,.5);">Primer hueco disponible real</div></div></div>'
@@ -174,21 +174,21 @@ DIF2_RUTAS = feat_section(
 # Dif 3 — Cobro automático tras el servicio
 COBRO_VISUAL = (
     '<div style="background:linear-gradient(135deg,#f0ebff,#e0d5ff);border-radius:24px;padding:32px;">'
-    '<div style="background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(99,28,255,.1);">'
-    '<div style="font-size:13px;font-weight:600;color:#631cff;margin-bottom:16px;letter-spacing:.05em;">CICLO DE COBRO AUTOMÁTICO</div>'
+    '<div style="background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(98,28,255,.1);">'
+    '<div style="font-size:13px;font-weight:600;color:#621cff;margin-bottom:16px;letter-spacing:.05em;">CICLO DE COBRO AUTOMÁTICO</div>'
     '<div style="display:flex;flex-direction:column;gap:0;">'
     '<div style="display:flex;gap:12px;padding:10px 0;">'
     '<div style="display:flex;flex-direction:column;align-items:center;">'
-    '<div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(90deg,#9B4FE8,#631cff);display:flex;align-items:center;justify-content:center;">'
+    '<div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(90deg,#9B4FE8,#621cff);display:flex;align-items:center;justify-content:center;">'
     '<svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M5 13l4 4L19 7"/></svg></div>'
-    '<div style="width:2px;flex:1;background:rgba(99,28,255,.15);margin:4px 0;"></div></div>'
+    '<div style="width:2px;flex:1;background:rgba(98,28,255,.15);margin:4px 0;"></div></div>'
     '<div><div style="font-size:13px;font-weight:600;color:#02021e;">Al reservar</div>'
     '<div style="font-size:12px;color:rgba(2,2,30,.5);">El cliente paga el depósito (30%)</div></div></div>'
     '<div style="display:flex;gap:12px;padding:10px 0;">'
     '<div style="display:flex;flex-direction:column;align-items:center;">'
-    '<div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(90deg,#9B4FE8,#631cff);display:flex;align-items:center;justify-content:center;">'
+    '<div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(90deg,#9B4FE8,#621cff);display:flex;align-items:center;justify-content:center;">'
     '<svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M5 13l4 4L19 7"/></svg></div>'
-    '<div style="width:2px;flex:1;background:rgba(99,28,255,.15);margin:4px 0;"></div></div>'
+    '<div style="width:2px;flex:1;background:rgba(98,28,255,.15);margin:4px 0;"></div></div>'
     '<div><div style="font-size:13px;font-weight:600;color:#02021e;">Servicio completado</div>'
     '<div style="font-size:12px;color:rgba(2,2,30,.5);">El profesional lo marca como completado</div></div></div>'
     '<div style="display:flex;gap:12px;padding:10px 0;">'
@@ -221,8 +221,8 @@ DIF3_COBRO = feat_section(
 # Dif 3 — Política de cancelación
 POLITICA_VISUAL = (
     '<div style="background:linear-gradient(135deg,#f0ebff,#e0d5ff);border-radius:24px;padding:32px;">'
-    '<div style="background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(99,28,255,.1);">'
-    '<div style="font-size:13px;font-weight:600;color:#631cff;margin-bottom:16px;letter-spacing:.05em;">POLÍTICA DE CANCELACIÓN</div>'
+    '<div style="background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(98,28,255,.1);">'
+    '<div style="font-size:13px;font-weight:600;color:#621cff;margin-bottom:16px;letter-spacing:.05em;">POLÍTICA DE CANCELACIÓN</div>'
     '<div style="display:flex;flex-direction:column;gap:0;">'
     '<div style="background:#f0faf0;border-radius:8px;padding:12px 14px;margin-bottom:8px;">'
     '<div style="font-size:12px;font-weight:600;color:#2d7a3a;">Con + de 24h de antelación</div>'
@@ -260,21 +260,21 @@ DIF3_POLITICA = feat_section(
 ROLES_VISUAL = (
     '<div style="background:linear-gradient(135deg,#f0ebff,#e0d5ff);border-radius:24px;padding:32px;">'
     '<div style="display:flex;flex-direction:column;gap:12px;">'
-    '<div style="background:#fff;border-radius:16px;padding:20px;box-shadow:0 4px 24px rgba(99,28,255,.08);">'
+    '<div style="background:#fff;border-radius:16px;padding:20px;box-shadow:0 4px 24px rgba(98,28,255,.08);">'
     '<div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">'
-    '<div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(90deg,#9B4FE8,#631cff);display:flex;align-items:center;justify-content:center;">'
+    '<div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(90deg,#9B4FE8,#621cff);display:flex;align-items:center;justify-content:center;">'
     '<svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 2a5 5 0 110 10A5 5 0 0112 2zm0 12c-5.33 0-8 2.67-8 4v2h16v-2c0-1.33-2.67-4-8-4z"/></svg></div>'
     '<div><div style="font-size:13px;font-weight:700;color:#02021e;">Empleado</div>'
     '<div style="font-size:11px;color:rgba(2,2,30,.5);">Acceso estándar</div></div></div>'
     '<div style="display:flex;flex-direction:column;gap:6px;">'
     '<div style="display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(2,2,30,.7);">'
-    '<svg width="12" height="12" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
+    '<svg width="12" height="12" viewBox="0 0 20 20" fill="#621cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
     'Ve su agenda y sus clientes</div>'
     '<div style="display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(2,2,30,.4);">'
     '<svg width="12" height="12" viewBox="0 0 20 20" fill="#ccc"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>'
     'No ve datos financieros ni emails</div>'
     '</div></div>'
-    '<div style="background:#fff;border-radius:16px;padding:20px;box-shadow:0 4px 24px rgba(99,28,255,.08);">'
+    '<div style="background:#fff;border-radius:16px;padding:20px;box-shadow:0 4px 24px rgba(98,28,255,.08);">'
     '<div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">'
     '<div style="width:36px;height:36px;border-radius:10px;background:#EEFE3A;display:flex;align-items:center;justify-content:center;">'
     '<svg width="18" height="18" viewBox="0 0 24 24" fill="#02021e"><path d="M20 6h-2.18c.07-.44.18-.88.18-1.36C18 2.06 15.86 0 13.5 0c-1.23 0-2.3.54-3 1.39C9.8.54 8.73 0 7.5 0 5.14 0 3 2.06 3 4.64c0 .48.11.92.18 1.36H1c-1.1 0-2 .9-2 2v13c0 1.1.9 2 2 2h19c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2z"/></svg></div>'
@@ -282,10 +282,10 @@ ROLES_VISUAL = (
     '<div style="font-size:11px;color:rgba(2,2,30,.5);">Acceso propio + aceptar/rechazar</div></div></div>'
     '<div style="display:flex;flex-direction:column;gap:6px;">'
     '<div style="display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(2,2,30,.7);">'
-    '<svg width="12" height="12" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
+    '<svg width="12" height="12" viewBox="0 0 20 20" fill="#621cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
     'Puede aceptar o rechazar servicios</div>'
     '<div style="display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(2,2,30,.7);">'
-    '<svg width="12" height="12" viewBox="0 0 20 20" fill="#631cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
+    '<svg width="12" height="12" viewBox="0 0 20 20" fill="#621cff"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
     'Ve solo su agenda y sus asignados</div>'
     '</div></div>'
     '</div>'
@@ -353,8 +353,8 @@ DIF5_HOME = (
 # Dif 6 — Personalización página reservas
 BRAND_VISUAL = (
     '<div style="background:linear-gradient(135deg,#f0ebff,#e0d5ff);border-radius:24px;padding:32px;">'
-    '<div style="background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(99,28,255,.1);">'
-    '<div style="background:linear-gradient(90deg,#9B4FE8,#631cff);padding:16px 20px;display:flex;align-items:center;gap:10px;">'
+    '<div style="background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(98,28,255,.1);">'
+    '<div style="background:linear-gradient(90deg,#9B4FE8,#621cff);padding:16px 20px;display:flex;align-items:center;gap:10px;">'
     '<div style="width:32px;height:32px;border-radius:8px;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;">'
     '<svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>'
     '<div><div style="font-size:12px;font-weight:600;color:#fff;">Tu Negocio</div>'
@@ -362,11 +362,11 @@ BRAND_VISUAL = (
     '<div style="padding:20px;">'
     '<div style="font-size:13px;font-weight:600;color:#02021e;margin-bottom:12px;">Selecciona un servicio</div>'
     '<div style="display:flex;flex-direction:column;gap:8px;">'
-    '<div style="border:1.5px solid #631cff;border-radius:10px;padding:10px 14px;font-size:13px;color:#631cff;font-weight:600;">Manicura básica · 45 min · 30€</div>'
+    '<div style="border:1.5px solid #621cff;border-radius:10px;padding:10px 14px;font-size:13px;color:#621cff;font-weight:600;">Manicura básica · 45 min · 30€</div>'
     '<div style="border:1.5px solid rgba(2,2,30,.1);border-radius:10px;padding:10px 14px;font-size:13px;color:#02021e;">Pedicura · 60 min · 45€</div>'
     '<div style="border:1.5px solid rgba(2,2,30,.1);border-radius:10px;padding:10px 14px;font-size:13px;color:#02021e;">Nail art · 90 min · 65€</div>'
     '</div>'
-    '<div style="background:linear-gradient(90deg,#9B4FE8,#631cff);color:#fff;text-align:center;padding:12px;border-radius:10px;font-size:13px;font-weight:600;margin-top:16px;">Continuar →</div>'
+    '<div style="background:linear-gradient(90deg,#9B4FE8,#621cff);color:#fff;text-align:center;padding:12px;border-radius:10px;font-size:13px;font-weight:600;margin-top:16px;">Continuar →</div>'
     '</div></div></div>'
 )
 

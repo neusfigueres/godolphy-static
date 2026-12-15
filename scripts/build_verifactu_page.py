@@ -37,7 +37,7 @@ def faq_html():
     out = []
     for q, a in FAQ:
         out.append('<div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">'
-                   + html.escape(q) + '</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>'
+                   + html.escape(q) + '</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#621cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>'
                    '<div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">' + html.escape(a) + '</p></div></div>')
     return '\n'.join(out)
 
@@ -51,7 +51,7 @@ LD = [
      "dateModified": "2026-10-21", "inLanguage": "es-ES"},
 ]
 
-CHECK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#631cff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 20px;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>'
+CHECK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#621cff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 20px;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>'
 
 MAIN = f'''<main>
 <section class="hero-bg" style="position:relative;padding:130px 40px 110px;text-align:center;overflow:hidden;">
@@ -88,8 +88,8 @@ MAIN = f'''<main>
     <div class="gx-step"><span class="gx-eyebrow" style="font-size:11px;">Vigente · Real Decreto-ley 15/2025</span><div class="gx-step__n gx-grad" style="font-size:40px;margin:18px 0 8px;">1 ene 2027</div><h3>Sociedades</h3><p>Contribuyentes del Impuesto sobre Sociedades (por ejemplo, si tu salón es una SL).</p></div>
     <div class="gx-step"><span class="gx-eyebrow" style="font-size:11px;">Vigente · Real Decreto-ley 15/2025</span><div class="gx-step__n gx-grad" style="font-size:40px;margin:18px 0 8px;">1 jul 2027</div><h3>Autónomos y resto</h3><p>Profesionales autónomos y el resto de obligados que emiten facturas o tiques con un programa.</p></div>
   </div>
-  <div style="margin-top:24px;background:#fff;border:1px dashed rgba(99,28,255,.35);border-radius:20px;padding:22px 26px;display:flex;gap:14px;align-items:flex-start;">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#631cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 22px;margin-top:2px;"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+  <div style="margin-top:24px;background:#fff;border:1px dashed rgba(98,28,255,.35);border-radius:20px;padding:22px 26px;display:flex;gap:14px;align-items:flex-start;">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#621cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 22px;margin-top:2px;"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
     <p style="margin:0;font-size:15.5px;line-height:1.6;color:rgba(2,2,30,.75);"><b style="color:#02021e;">Aplazamiento anunciado a octubre de 2028.</b> El 5 de octubre de 2026 Hacienda anunció un nuevo aplazamiento para alinearlo con la factura electrónica obligatoria. Todavía no se ha publicado en el BOE, así que, hasta entonces, las fechas legales son las de 2027. Actualizaremos esta página en cuanto se publique.</p>
   </div>
 </div></section>
@@ -125,7 +125,7 @@ MAIN = f'''<main>
         <li style="display:flex;gap:12px;">{CHECK}Todo queda guardado para el cierre de caja</li>
       </ul>
     </div>
-    <div><img src="/ayuda/img/verifactu-cobros.jpg" alt="Bloque Cobros de una cita con el número de tique y su estado en Hacienda" width="1535" height="784" loading="lazy" style="width:100%;height:auto;border-radius:18px;box-shadow:0 20px 60px rgba(2,2,30,.12);border:1px solid rgba(99,28,255,.10);"></div>
+    <div><img src="/ayuda/img/verifactu-cobros.jpg" alt="Bloque Cobros de una cita con el número de tique y su estado en Hacienda" width="1535" height="784" loading="lazy" style="width:100%;height:auto;border-radius:18px;box-shadow:0 20px 60px rgba(2,2,30,.12);border:1px solid rgba(98,28,255,.10);"></div>
   </div>
 </div></section>
 
@@ -141,11 +141,11 @@ MAIN = f'''<main>
   <p style="text-align:center;font-size:13.5px;color:rgba(2,2,30,.5);margin:28px 0 0;">Esta página es informativa y no sustituye el asesoramiento de un gestor o asesor fiscal.</p>
 </div></section>
 
-<section style="background:#fff;padding:96px 40px;"><div style="max-width:780px;margin:0 auto;"><div style="text-align:center;margin-bottom:56px;"><h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;font-weight:700;margin:0;">Preguntas frecuentes sobre Verifactu</h2></div>
+<section style="background:#fff;padding:96px 40px;"><div style="max-width:780px;margin:0 auto;"><div style="text-align:center;margin-bottom:56px;"><h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#621cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;font-weight:700;margin:0;">Preguntas frecuentes sobre Verifactu</h2></div>
 {faq_html()}
 </div></section>
 
-<section style="background:#f8f7ff;padding:80px 40px;"><div style="max-width:900px;margin:0 auto;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);border-radius:32px;padding:80px 60px;text-align:center;"><h2 class="font-gabarito" style="color:#fff;font-size:46px;line-height:1.1;font-weight:700;margin:0 0 20px;">Olvídate de Verifactu. Cobra y listo.</h2><p style="color:rgba(255,255,255,.85);font-size:18px;line-height:1.6;max-width:560px;margin:0 auto 40px;">Reservas, agenda, cobros y tiques con Verifactu en un solo sitio. 30 días para probarlo todo.</p><div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;"><a href="https://app.godolphy.com/auth/sign-up" style="background:#EEFE3A;color:#02021e;font-size:18px;font-weight:700;padding:16px 40px;border-radius:20px;text-decoration:none;">Prueba gratis 30 días</a></div></div></section>
+<section style="background:#f8f7ff;padding:80px 40px;"><div style="max-width:900px;margin:0 auto;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#621cff 65%,#3a0aaa 100%);border-radius:32px;padding:80px 60px;text-align:center;"><h2 class="font-gabarito" style="color:#fff;font-size:46px;line-height:1.1;font-weight:700;margin:0 0 20px;">Olvídate de Verifactu. Cobra y listo.</h2><p style="color:rgba(255,255,255,.85);font-size:18px;line-height:1.6;max-width:560px;margin:0 auto 40px;">Reservas, agenda, cobros y tiques con Verifactu en un solo sitio. 30 días para probarlo todo.</p><div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;"><a href="https://app.godolphy.com/auth/sign-up" style="background:#EEFE3A;color:#02021e;font-size:18px;font-weight:700;padding:16px 40px;border-radius:20px;text-decoration:none;">Prueba gratis 30 días</a></div></div></section>
 
 <section style="background:#fff;padding:70px 40px 90px;"><div class="gx-wrap" style="max-width:900px;">
   <h2 class="font-gabarito" style="font-size:26px;color:#02021e;margin:0 0 20px;">Sigue leyendo</h2>

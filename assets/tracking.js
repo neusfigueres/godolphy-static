@@ -155,15 +155,15 @@
       cs.textContent =
         '#gd-cookies{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:99999;width:calc(100% - 32px);max-width:560px;box-sizing:border-box;' +
         'background:#fff;color:#02021e;border-radius:20px;padding:16px 20px;box-shadow:0 18px 50px rgba(30,10,90,.28),0 2px 8px rgba(30,10,90,.12);' +
-        'border:1px solid rgba(99,28,255,.14);font-family:Inter,system-ui,-apple-system,sans-serif;font-size:14px;line-height:1.5;text-align:left}' +
+        'border:1px solid rgba(98,28,255,.14);font-family:Inter,system-ui,-apple-system,sans-serif;font-size:14px;line-height:1.5;text-align:left}' +
         '#gd-cookies .gc-t{display:block;font-family:Gabarito,Inter,system-ui,sans-serif;font-size:17px;font-weight:700;margin:0 0 4px;color:#02021e}' +
         '#gd-cookies p{margin:0;color:rgba(2,2,30,.78)}' +
-        '#gd-cookies a{color:#631cff;font-weight:600;text-decoration:underline;text-underline-offset:2px}' +
+        '#gd-cookies a{color:#621cff;font-weight:600;text-decoration:underline;text-underline-offset:2px}' +
         '#gd-cookies .gc-b{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}' +
         '#gd-cookies button{font:inherit;font-size:15px;font-weight:700;border-radius:12px;padding:10px 14px;cursor:pointer;min-height:44px;width:100%}' +
         '#gd-cookies.gc-side{left:auto;right:20px;transform:none;max-width:420px}' +
-        '#gd-cookies button[data-c=granted]{background:#631cff;color:#fff;border:2px solid #631cff}' +
-        '#gd-cookies button[data-c=denied]{background:#fff;color:#3a0fa8;border:2px solid #631cff}' +
+        '#gd-cookies button[data-c=granted]{background:#621cff;color:#fff;border:2px solid #621cff}' +
+        '#gd-cookies button[data-c=denied]{background:#fff;color:#3a0fa8;border:2px solid #621cff}' +
         '#gd-cookies button:focus-visible{outline:3px solid #EEFE3A;outline-offset:2px}' +
         '@media(max-width:600px){#gd-cookies{bottom:8px;width:calc(100% - 16px);padding:10px 12px;border-radius:16px;font-size:12px;line-height:1.36}' +
         '#gd-cookies .gc-t{display:inline;font-size:13px;margin:0 4px 0 0}' +

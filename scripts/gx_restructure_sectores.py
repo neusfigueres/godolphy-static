@@ -41,8 +41,8 @@ def grad_last(title, n=2):
 
 MAP_SVG = ('<svg viewBox="0 0 600 230" preserveAspectRatio="xMidYMid slice"><g stroke="#dfe2f5" stroke-width="14" fill="none" stroke-linecap="round">'
            '<path d="M-20 60 H620"/><path d="M-20 170 H620"/><path d="M120 -20 V250"/><path d="M330 -20 V250"/><path d="M500 -20 V250"/><path d="M-20 240 L260 -20"/></g>'
-           '<path class="gx-route" d="M120 170 H330 V60 H470" stroke="#631cff" stroke-width="4" fill="none" stroke-linecap="round"/>'
-           '<circle cx="120" cy="170" r="11" fill="#631cff"/><circle cx="120" cy="170" r="4" fill="#fff"/>'
+           '<path class="gx-route" d="M120 170 H330 V60 H470" stroke="#621cff" stroke-width="4" fill="none" stroke-linecap="round"/>'
+           '<circle cx="120" cy="170" r="11" fill="#621cff"/><circle cx="120" cy="170" r="4" fill="#fff"/>'
            '<circle cx="470" cy="60" r="11" fill="#02021e"/><circle cx="470" cy="60" r="4" fill="#fff"/></svg>')
 
 def mock(kind, title):

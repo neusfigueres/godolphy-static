@@ -125,7 +125,7 @@ C_CSS = r'''
 .bridge .vs{display:block;}
 .bridge .arrow{align-self:center;display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:800;color:var(--v);font-size:14px;text-align:center;max-width:150px;}
 .bridge .arrow span{font-size:34px;line-height:1;}
-.elix{background:linear-gradient(160deg,#9B4FE8 0%,#631cff 70%);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;}
+.elix{background:linear-gradient(160deg,#9B4FE8 0%,#621cff 70%);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;}
 .elix h2{color:#fff;margin:0 0 14px;}
 .elix p{font-size:18px;line-height:1.6;margin:0 0 12px;color:rgba(255,255,255,.92);}
 .elix .ph-wrap{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.25);}
@@ -178,7 +178,7 @@ def page():
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700;800&family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}{A_CSS}{B_CSS}{TST_CSS}{WHY_CSS}{ICON_CSS}{PRODUCT_CSS}{HAND_CSS}{C_CSS}</style>
 </head>

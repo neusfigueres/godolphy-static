@@ -92,7 +92,7 @@ B_CSS = r'''
 .vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
 .vs > div{border-radius:20px;padding:22px 24px;}
 .vs .no{background:#fff;border:1px solid var(--line);}
-.vs .si{background:linear-gradient(160deg,#9B4FE8 0%,#631cff 70%);color:#fff;}
+.vs .si{background:linear-gradient(160deg,#9B4FE8 0%,#621cff 70%);color:#fff;}
 .vs h3{font-family:'Gabarito',sans-serif;font-size:22px;margin:0 0 12px;}
 .vs ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:16px;line-height:1.45;}
 .vs .no li::before{content:"✗ ";color:#c0392b;font-weight:800;}
@@ -161,7 +161,7 @@ def page():
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700;800&family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}{A_CSS}{B_CSS}{TST_CSS}{SALON_CSS}{WHY_CSS}{ICON_CSS}{PRODUCT_CSS}{WHAT_CSS}{HAND_CSS}</style>
 </head>

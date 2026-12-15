@@ -153,8 +153,8 @@ def inject_hamburger_light(content, btn_html):
     Light sticky nav. Pattern varies but always has a buttons div closing before
     the wrapper div and nav close. We look for the buttons div close.
     The light nav buttons are:
-      <a href="#" style="border:2px solid #631cff;...">Demo</a>
-      <a href="/lista-de-espera/" style="background:#631cff;...">Lista de espera</a>
+      <a href="#" style="border:2px solid #621cff;...">Demo</a>
+      <a href="/lista-de-espera/" style="background:#621cff;...">Lista de espera</a>
     followed by </div> (buttons div), </div> (wrapper), </nav>
     """
     # The light nav always ends with </div>\n  </div>\n</nav>

@@ -39,7 +39,7 @@ HEAD_ADD = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
             '<script src="/assets/gx-motion.js?v=15" defer></script>')
 
 FEAT_ICON = ('<div style="width:36px;height:36px;background:#f0ebff;border-radius:10px;display:flex;align-items:center;'
-             'justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="none" stroke="#631cff" '
+             'justify-content:center;margin-bottom:12px;"><svg width="18" height="18" fill="none" stroke="#621cff" '
              'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">{p}</svg></div>')
 P = {
     'tag': '<path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
@@ -61,7 +61,7 @@ def feat_card(icon, title, text, href):
 
 def faq_item(q, a):
     return ('    <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">'
-            f'{q}</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24">'
+            f'{q}</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#621cff" stroke-width="2.5" viewBox="0 0 24 24">'
             '<path d="M12 5v14M5 12h14"/></svg></button><div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">'
             f'{a}</p></div></div>\n')
 
@@ -247,7 +247,7 @@ def refresh(key):
     mini = ('\n        <div style="border-bottom:1px solid rgba(2,2,30,.1);padding:16px 0;"><button onclick="var b=this.nextElementSibling;b.classList.toggle(\'open\');'
             'this.querySelector(\'.mini-faq-icon\').classList.toggle(\'open\')" style="width:100%;background:none;border:none;text-align:left;cursor:pointer;display:flex;'
             'justify-content:space-between;align-items:center;padding:0;"><span style="color:#02021e;font-size:15px;font-weight:600;">' + q + '</span>'
-            '<svg class="mini-faq-icon" width="18" height="18" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>'
+            '<svg class="mini-faq-icon" width="18" height="18" fill="none" stroke="#621cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>'
             '</button><div class="mini-faq-body"><p style="color:rgba(2,2,30,.6);font-size:14px;line-height:1.6;margin:0;">' + ans + '</p></div></div>')
     s = s.replace(a, a + mini, 1)
     # Plan financiero: CTA secundario hacia la landing del plan del sector

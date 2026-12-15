@@ -53,7 +53,7 @@ CSS = '''
 .pf-col i{font-style:normal;font-size:11.5px;color:rgba(2,2,30,.5);}
 .pf-pair{display:flex;align-items:flex-end;gap:4px;height:100%;width:100%;justify-content:center;}
 .pf-pair span{display:block;width:42%;max-width:18px;height:6%;border-radius:6px 6px 3px 3px;transition:height .9s cubic-bezier(.2,.8,.2,1);}
-.pf-plan{background:#e6dcff;}.pf-real{background:linear-gradient(180deg,#9B4FE8,#631cff);}
+.pf-plan{background:#e6dcff;}.pf-real{background:linear-gradient(180deg,#9B4FE8,#621cff);}
 .pf-pair .pf-empty{background:none;border:1.5px dashed #d6c9ff;height:20%!important;}
 .pf-leg{display:flex;gap:16px;margin-top:12px;font-size:12.5px;color:rgba(2,2,30,.6);}
 .pf-leg span{display:flex;align-items:center;gap:6px;}.pf-leg i{display:inline-block;width:12px;height:12px;border-radius:3px;}

@@ -75,7 +75,7 @@ def icon(name, cls='ico'):
 
 
 ICON_CSS = r"""
-.ico{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:linear-gradient(160deg,#9B4FE8 0%,#631cff 70%);color:#fff;box-shadow:0 6px 16px rgba(99,28,255,.25);}
+.ico{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:linear-gradient(160deg,#9B4FE8 0%,#621cff 70%);color:#fff;box-shadow:0 6px 16px rgba(98,28,255,.25);}
 .ico svg{width:21px;height:21px;}
 .ico--s{width:30px;height:30px;}.ico--s svg{width:16px;height:16px;}
 .ico--i{display:inline-flex;vertical-align:-4px;color:currentColor;}.ico--i svg{width:18px;height:18px;}
@@ -243,14 +243,14 @@ def mark(text):
 
 
 HAND_CSS = r"""
-.mark{position:relative;z-index:0;font-style:italic;white-space:nowrap;padding:0 .06em;}
+.mark{position:relative;z-index:0;white-space:nowrap;padding:0 .06em;}
 .mark::before{content:"";position:absolute;z-index:-1;left:-.08em;right:-.12em;bottom:.06em;height:.46em;background:var(--y);border-radius:.25em .6em .35em .7em;transform:rotate(-1.6deg) skewX(-8deg);transform-origin:left;animation:mk .7s .25s ease-out both;}
 @keyframes mk{from{transform:rotate(-1.6deg) skewX(-8deg) scaleX(0);}}
 .circ{position:relative;display:inline-block;white-space:nowrap;margin:0 .12em;}
 .circ-svg{position:absolute;left:-5%;top:-16%;width:110%;height:134%;overflow:visible;pointer-events:none;}
 .circ-svg path{fill:none;stroke:var(--v);stroke-width:3.2;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:900;stroke-dashoffset:900;animation:cdraw 1.1s .5s ease-out forwards;}
 @keyframes cdraw{to{stroke-dashoffset:0;}}
-.h2 .grad{font-style:italic;padding-right:.08em;}
+.h2 .grad{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:1.12em;line-height:1;letter-spacing:0;padding-right:.08em;}
 @media(prefers-reduced-motion:reduce){.mark::before,.circ-svg path{animation:none;stroke-dashoffset:0;}}
 """
 
@@ -382,7 +382,7 @@ def page():
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700;800&family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}{EXTRA_CSS}{TST_CSS}{SALON_CSS}{WHY_CSS}{ICON_CSS}{PRODUCT_CSS}{WHAT_CSS}{HAND_CSS}</style>
 </head>

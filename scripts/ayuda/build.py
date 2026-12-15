@@ -36,8 +36,8 @@ def chrome():
 
 
 CSS = """
-:root{--lila:#631cff;--lila-50:#f4f0ff;--lila-100:#e9e1ff;--ink:#02021e;--ink-2:rgba(2,2,30,.7);--ink-3:rgba(2,2,30,.5);--line:rgba(2,2,30,.1);--yellow:#EEFE3A}
-.ay-hero{background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);padding:120px 40px 56px;color:#fff}
+:root{--lila:#621cff;--lila-50:#f4f0ff;--lila-100:#e9e1ff;--ink:#02021e;--ink-2:rgba(2,2,30,.7);--ink-3:rgba(2,2,30,.5);--line:rgba(2,2,30,.1);--yellow:#EEFE3A}
+.ay-hero{background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#621cff 65%,#3a0aaa 100%);padding:120px 40px 56px;color:#fff}
 .ay-hero-in{max-width:1120px;margin:0 auto}
 .ay-crumbs{font-size:13px;color:rgba(255,255,255,.75);margin:0 0 16px}
 .ay-crumbs a{color:rgba(255,255,255,.75);text-decoration:none}.ay-crumbs a:hover{color:#fff}
@@ -76,7 +76,7 @@ CSS = """
 .tip-label{display:inline-block;background:var(--yellow);color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:20px;padding:4px 12px;margin-bottom:12px}
 .tip h2{color:#fff;margin-top:0!important}
 .tip p{color:rgba(255,255,255,.78)}.tip strong{color:#fff}.tip a{color:var(--yellow)}
-.shot{margin:20px 0 28px;border:1.5px dashed rgba(99,28,255,.35);border-radius:14px;background:var(--lila-50);min-height:140px;display:flex;align-items:flex-end;padding:14px 16px}
+.shot{margin:20px 0 28px;border:1.5px dashed rgba(98,28,255,.35);border-radius:14px;background:var(--lila-50);min-height:140px;display:flex;align-items:flex-end;padding:14px 16px}
 .shot img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:10px}
 .shot figcaption{font-size:13px;color:var(--ink-3)}
 .shot.has-img{border:1px solid var(--line);background:#fff;padding:0;display:block}
@@ -88,7 +88,7 @@ dl.faq dd{margin:0;padding:0 0 18px;border-bottom:1px solid var(--line);color:va
 .ay-related h2{font-size:22px!important;margin:0 0 14px!important}
 .ay-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
 .ay-card{display:block;border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none!important;color:var(--ink)!important;transition:border-color .15s,box-shadow .15s}
-a.ay-card:hover{border-color:var(--lila);box-shadow:0 6px 20px rgba(99,28,255,.12)}
+a.ay-card:hover{border-color:var(--lila);box-shadow:0 6px 20px rgba(98,28,255,.12)}
 .ay-card small{display:block;color:var(--ink-3);font-size:12px;margin-top:4px}
 .ay-card.soon{color:rgba(2,2,30,.4)!important;background:#fafafa}
 .ay-help{margin-top:40px;background:var(--lila-50);border-radius:16px;padding:22px 24px;font-size:15px;color:var(--ink-2)}
@@ -109,7 +109,7 @@ a.ay-card:hover{border-color:var(--lila);box-shadow:0 6px 20px rgba(99,28,255,.1
 @media(max-width:768px){.ay-hero{padding:104px 20px 40px}.ay-hero h1{font-size:30px}.ay-hero p{font-size:15px}.ay-wrap,.ay-index-wrap{padding:36px 20px 64px}.ay-art h2{font-size:24px}.tip{padding:24px 20px 10px}}
 """
 
-SEARCH_ICON = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#631cff" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>'
+SEARCH_ICON = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#621cff" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>'
 
 
 def esc(s):

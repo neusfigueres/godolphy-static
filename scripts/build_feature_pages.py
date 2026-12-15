@@ -25,7 +25,7 @@ ICONS = {
     'shield': '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
 }
 
-CHIP = '<a href="{href}" style="display:inline-block;padding:10px 18px;border-radius:999px;background:#f3eeff;color:#631cff;font-weight:600;font-size:15px;text-decoration:none;">{text}</a>'
+CHIP = '<a href="{href}" style="display:inline-block;padding:10px 18px;border-radius:999px;background:#f3eeff;color:#621cff;font-weight:600;font-size:15px;text-decoration:none;">{text}</a>'
 PRO_MAX = 'Incluido en los planes Pro y Max, y en la prueba gratuita.'
 
 
@@ -43,7 +43,7 @@ def roles_card():
     rows=[('Propietaria','Lo puede hacer todo: configuración, servicios, equipo, ventas, marketing, análisis y el plan.'),
           ('Recepcionista','Agenda, citas, clientes, cobros y caja. Sin configuración ni borrar datos.'),
           ('Profesional','Su calendario y su perfil. Nada más.')]
-    li=''.join(f'<div style="padding:18px 20px;border-radius:16px;background:#fff;border:1px solid rgba(99,28,255,.12);margin-bottom:12px;"><div style="font-weight:700;color:#631cff;font-size:15px;margin-bottom:4px;">{a}</div><div style="color:rgba(2,2,30,.7);font-size:15px;line-height:1.55;">{b}</div></div>' for a,b in rows)
+    li=''.join(f'<div style="padding:18px 20px;border-radius:16px;background:#fff;border:1px solid rgba(98,28,255,.12);margin-bottom:12px;"><div style="font-weight:700;color:#621cff;font-size:15px;margin-bottom:4px;">{a}</div><div style="color:rgba(2,2,30,.7);font-size:15px;line-height:1.55;">{b}</div></div>' for a,b in rows)
     return f'<div class="feat-img" style="padding:28px;min-height:0;display:block;">{li}</div>'
 
 
@@ -66,7 +66,7 @@ PAGES = [
     ],
     seo=('Bonos de sesiones: cobra por adelantado y fideliza', [
       'Los <strong>bonos de sesiones</strong> son el formato natural para los tratamientos que se hacen en varias visitas: depilación láser, presoterapia, faciales, masajes. Quien compra un bono de 5 o 10 sesiones vuelve hasta terminarlo, y tú cobras por adelantado.',
-      'Con Godolphy no necesitas tarjetas de cartón ni hojas de cálculo para saber cuántas sesiones le quedan a cada persona: el bono vive en su ficha, se descuenta solo en cada cita y avisa antes de caducar. Funciona junto a los <a href="/funcionalidades/cupones-y-tarjetas-regalo/" style="color:#631cff;font-weight:600;text-decoration:none;">cupones y las tarjetas regalo</a> y a los <a href="/funcionalidades/pagos-y-depositos/" style="color:#631cff;font-weight:600;text-decoration:none;">pagos y depósitos</a>.']),
+      'Con Godolphy no necesitas tarjetas de cartón ni hojas de cálculo para saber cuántas sesiones le quedan a cada persona: el bono vive en su ficha, se descuenta solo en cada cita y avisa antes de caducar. Funciona junto a los <a href="/funcionalidades/cupones-y-tarjetas-regalo/" style="color:#621cff;font-weight:600;text-decoration:none;">cupones y las tarjetas regalo</a> y a los <a href="/funcionalidades/pagos-y-depositos/" style="color:#621cff;font-weight:600;text-decoration:none;">pagos y depósitos</a>.']),
     faq=[
       ('¿Puedo vender bonos en mi web de reservas?', 'Sí. Activa «Vender en el booking» en el tipo de bono y aparecerá el menú Bonos en tu web. Se paga con tarjeta a través de tu cuenta de Stripe.'),
       ('¿Qué pasa si cancelan una cita pagada con bono?', 'Sigue tu política de cancelación: si cancelas tú o se cancela a tiempo, la sesión vuelve al bono. Si se cancela tarde o no se presentan, la sesión se pierde.'),
@@ -91,7 +91,7 @@ PAGES = [
     ],
     seo=('Comisiones de peluquería y estética sin errores', [
       'Calcular las <strong>comisiones de las profesionales</strong> a mano es lento y genera dudas cada fin de mes. Godolphy lo hace solo con los datos de la agenda y de los cobros, con las mismas reglas para todo el equipo.',
-      'Las sesiones de bono y lo pagado con tarjeta regalo también cuentan, y los cupones se descuentan antes de calcular. Todo encaja con tu <a href="/funcionalidades/equipo-y-horarios/" style="color:#631cff;font-weight:600;text-decoration:none;">gestión del equipo y los horarios</a>.']),
+      'Las sesiones de bono y lo pagado con tarjeta regalo también cuentan, y los cupones se descuentan antes de calcular. Todo encaja con tu <a href="/funcionalidades/equipo-y-horarios/" style="color:#621cff;font-weight:600;text-decoration:none;">gestión del equipo y los horarios</a>.']),
     faq=[
       ('¿Sobre qué se calcula la comisión?', 'Sobre lo cobrado de las citas completadas de cada profesional, sin IVA y menos las devoluciones, en el mes de la cita.'),
       ('¿Puedo poner comisiones por tramos?', 'Sí. Cada tramo se aplica solo a la parte que supera su importe, como en el IRPF.'),
@@ -116,7 +116,7 @@ PAGES = [
     ],
     seo=('Control de gastos para peluquerías y centros de estética', [
       'Saber cuánto facturas es fácil; saber <strong>cuánto ganas</strong> no tanto. Para eso necesitas tus gastos al día, y nadie quiere pasar facturas a mano a una hoja de cálculo.',
-      'Con Godolphy, los gastos viven en el mismo sitio que tu agenda y tus cobros. Así el beneficio sale solo en <a href="/funcionalidades/facturacion-y-reporte/" style="color:#631cff;font-weight:600;text-decoration:none;">tus informes</a>, en la <a href="/funcionalidades/calculadora-de-precios/" style="color:#631cff;font-weight:600;text-decoration:none;">calculadora de precios</a> y en tu <a href="/funcionalidades/plan-financiero/" style="color:#631cff;font-weight:600;text-decoration:none;">plan financiero</a>.']),
+      'Con Godolphy, los gastos viven en el mismo sitio que tu agenda y tus cobros. Así el beneficio sale solo en <a href="/funcionalidades/facturacion-y-reporte/" style="color:#621cff;font-weight:600;text-decoration:none;">tus informes</a>, en la <a href="/funcionalidades/calculadora-de-precios/" style="color:#621cff;font-weight:600;text-decoration:none;">calculadora de precios</a> y en tu <a href="/funcionalidades/plan-financiero/" style="color:#621cff;font-weight:600;text-decoration:none;">plan financiero</a>.']),
     faq=[
       ('¿Qué puede leer la IA?', 'Facturas y tiques en foto o PDF (hasta 5 a la vez) y extractos del banco en Excel o CSV.'),
       ('¿Los gastos cuentan con IVA?', 'No. Para el beneficio cuenta la base, sin IVA.'),
@@ -140,7 +140,7 @@ PAGES = [
     ],
     seo=('Cómo calcular el precio de tus servicios de belleza', [
       'Poner precios mirando a la competencia es arriesgado: tu alquiler, tu equipo y tu ocupación no son los suyos. La <strong>calculadora de precios</strong> de Godolphy reparte tus costes reales entre las horas de servicio y te dice cuánto cuesta cada uno.',
-      'Funciona mejor con tus <a href="/funcionalidades/gastos/" style="color:#631cff;font-weight:600;text-decoration:none;">gastos con IA</a> apuntados. Si quieres saber más, lee <a href="/como-calcular-los-precios-de-mis-servicios-de-belleza/" style="color:#631cff;font-weight:600;text-decoration:none;">cómo calcular los precios de tus servicios de belleza</a>.']),
+      'Funciona mejor con tus <a href="/funcionalidades/gastos/" style="color:#621cff;font-weight:600;text-decoration:none;">gastos con IA</a> apuntados. Si quieres saber más, lee <a href="/como-calcular-los-precios-de-mis-servicios-de-belleza/" style="color:#621cff;font-weight:600;text-decoration:none;">cómo calcular los precios de tus servicios de belleza</a>.']),
     faq=[
       ('¿De dónde salen los costes?', 'De tus horarios, tus citas y tus gastos de los últimos tres meses completos. Puedes cambiar cualquier dato a mano.'),
       ('¿Cómo se redondea el precio recomendado?', 'Hacia arriba, a 0,50 €, con IVA incluido.'),
@@ -172,7 +172,7 @@ PAGES = [
     ],
     seo=('Plan financiero para centros de estética y peluquerías', [
       'Un <strong>plan financiero</strong> no tiene por qué ser un Excel que nadie mira. En Godolphy se crea con tus datos reales y se compara solo, cada día, con lo que pasa en tu salón.',
-      'Se alimenta de tu agenda, tus cobros y tus <a href="/funcionalidades/gastos/" style="color:#631cff;font-weight:600;text-decoration:none;">gastos</a>, y se conecta con las <a href="/funcionalidades/comisiones/" style="color:#631cff;font-weight:600;text-decoration:none;">comisiones</a> de tu equipo. Si estás empezando, te ayuda también nuestra guía para <a href="/abrir-centro-de-estetica-en-espana/" style="color:#631cff;font-weight:600;text-decoration:none;">abrir un centro de estética en España</a>.']),
+      'Se alimenta de tu agenda, tus cobros y tus <a href="/funcionalidades/gastos/" style="color:#621cff;font-weight:600;text-decoration:none;">gastos</a>, y se conecta con las <a href="/funcionalidades/comisiones/" style="color:#621cff;font-weight:600;text-decoration:none;">comisiones</a> de tu equipo. Si estás empezando, te ayuda también nuestra guía para <a href="/abrir-centro-de-estetica-en-espana/" style="color:#621cff;font-weight:600;text-decoration:none;">abrir un centro de estética en España</a>.']),
     faq=[
       ('¿Necesito historial para crear el plan?', 'No. Si aún no tienes citas en Godolphy, sube la facturación del año pasado (un Excel o tus declaraciones de IVA), escríbela mes a mes o pon un mes normal y aplicamos la temporada de tu sector.'),
       ('¿Me sirve para pedir un préstamo?', 'Sí. Simulas el préstamo y descargas un dossier en PDF con tus números para llevarlo al banco. Es orientativo: Godolphy no garantiza la aprobación.'),
@@ -196,7 +196,7 @@ PAGES = [
     ],
     seo=('Un gestor para tu salón, cada día', [
       'Los datos sirven de poco si nadie los mira. El <strong>gestor diario</strong> de Godolphy los mira por ti y te dice lo importante en tres líneas, antes de abrir.',
-      'Se apoya en tu agenda, tus cobros, tu <a href="/funcionalidades/calculadora-de-precios/" style="color:#631cff;font-weight:600;text-decoration:none;">calculadora de precios</a> y tu <a href="/funcionalidades/plan-financiero/" style="color:#631cff;font-weight:600;text-decoration:none;">plan financiero</a>, y se complementa con la <a href="/funcionalidades/fidelizacion-ai/" style="color:#631cff;font-weight:600;text-decoration:none;">fidelización con IA</a>.']),
+      'Se apoya en tu agenda, tus cobros, tu <a href="/funcionalidades/calculadora-de-precios/" style="color:#621cff;font-weight:600;text-decoration:none;">calculadora de precios</a> y tu <a href="/funcionalidades/plan-financiero/" style="color:#621cff;font-weight:600;text-decoration:none;">plan financiero</a>, y se complementa con la <a href="/funcionalidades/fidelizacion-ai/" style="color:#621cff;font-weight:600;text-decoration:none;">fidelización con IA</a>.']),
     faq=[
       ('¿Cuándo llegan las recomendaciones?', 'Las ves en el inicio del panel y te llegan por email a las 8:00, si hay algo que recomendar.'),
       ('¿Puedo dejar de recibir el email?', 'Sí, con el enlace para darte de baja del pie del email.'),
@@ -218,7 +218,7 @@ PAGES = [
     ],
     seo=('Precios dinámicos para peluquerías y centros de estética', [
       'Los sábados por la mañana se llenan solos; los martes por la tarde, no. Con el <strong>precio según día y hora</strong> puedes cobrar un poco más cuando hay más demanda y ofrecer un descuento en las horas valle.',
-      'Se configura en minutos y convive con los <a href="/funcionalidades/servicios-a-domicilio/" style="color:#631cff;font-weight:600;text-decoration:none;">recargos a domicilio</a> y los <a href="/funcionalidades/cupones-y-tarjetas-regalo/" style="color:#631cff;font-weight:600;text-decoration:none;">cupones</a>.']),
+      'Se configura en minutos y convive con los <a href="/funcionalidades/servicios-a-domicilio/" style="color:#621cff;font-weight:600;text-decoration:none;">recargos a domicilio</a> y los <a href="/funcionalidades/cupones-y-tarjetas-regalo/" style="color:#621cff;font-weight:600;text-decoration:none;">cupones</a>.']),
     faq=[
       ('¿Mi clientela ve que hay un recargo?', 'Ve directamente el precio final al elegir la hora, sin etiquetas.'),
       ('¿Se aplica a las citas ya reservadas?', 'No. Solo a las nuevas o a las que muevas a otra hora desde el panel.'),
@@ -243,7 +243,7 @@ PAGES = [
     ],
     seo=('Agenda para peluquerías y centros de estética con tiempos de exposición', [
       'En una peluquería, el tinte deja a la persona del equipo libre durante media hora o más. Si la agenda bloquea todo el servicio, ese tiempo se pierde cada día. Con los <strong>tiempos de exposición</strong> de Godolphy, ese hueco se puede reservar para otro servicio.',
-      'Funciona igual en un centro de estética, con el lifting y tinte de pestañas o el laminado de cejas. Los tramos se aplican a las citas en el local; las citas a <a href="/funcionalidades/servicios-a-domicilio/" style="color:#631cff;font-weight:600;text-decoration:none;">domicilio</a> se reservan siempre como un solo bloque.']),
+      'Funciona igual en un centro de estética, con el lifting y tinte de pestañas o el laminado de cejas. Los tramos se aplican a las citas en el local; las citas a <a href="/funcionalidades/servicios-a-domicilio/" style="color:#621cff;font-weight:600;text-decoration:none;">domicilio</a> se reservan siempre como un solo bloque.']),
     faq=[
       ('¿Mis clientes ven los tramos al reservar?', 'No. Ven las horas disponibles, que ya tienen en cuenta los tiempos de exposición.'),
       ('¿Se pueden solapar dos tramos de trabajo?', 'No. Solo se puede poner otra cita dentro del tiempo de exposición.'),
@@ -266,7 +266,7 @@ PAGES = [
     ],
     seo=('Gestionar las vacaciones del equipo de tu salón', [
       'Las <strong>vacaciones y las bajas</strong> son el momento en que más clientela se pierde: citas que nadie recoloca, llamadas que no llegan. Godolphy convierte ese trabajo en un par de clics.',
-      'Todo encaja con los <a href="/funcionalidades/equipo-y-horarios/" style="color:#631cff;font-weight:600;text-decoration:none;">horarios del equipo</a> y las <a href="/funcionalidades/chat-y-notificaciones/" style="color:#631cff;font-weight:600;text-decoration:none;">notificaciones por WhatsApp</a>.']),
+      'Todo encaja con los <a href="/funcionalidades/equipo-y-horarios/" style="color:#621cff;font-weight:600;text-decoration:none;">horarios del equipo</a> y las <a href="/funcionalidades/chat-y-notificaciones/" style="color:#621cff;font-weight:600;text-decoration:none;">notificaciones por WhatsApp</a>.']),
     faq=[
       ('¿Cambia el precio si paso la cita a otra persona?', 'No. El precio se mantiene y se avisa del cambio a quien reservó y a la nueva profesional.'),
       ('¿Hace falta iniciar sesión para usar el enlace?', 'No. Cada cliente elige desde el enlace sin iniciar sesión.'),
@@ -287,7 +287,7 @@ PAGES = [
     ],
     seo=('Migrar desde Treatwell, Booksy o Fresha', [
       'El miedo a <strong>cambiar de software</strong> suele ser volver a escribir todo. Con Godolphy, tus servicios y tu equipo se importan en minutos y los revisas antes de guardar.',
-      'Si vienes de otra plataforma, mira nuestras comparativas: <a href="/alternativa-a-treatwell/" style="color:#631cff;font-weight:600;text-decoration:none;">alternativa a Treatwell</a> y <a href="/alternativa-a-booksy/" style="color:#631cff;font-weight:600;text-decoration:none;">alternativa a Booksy</a>.']),
+      'Si vienes de otra plataforma, mira nuestras comparativas: <a href="/alternativa-a-treatwell/" style="color:#621cff;font-weight:600;text-decoration:none;">alternativa a Treatwell</a> y <a href="/alternativa-a-booksy/" style="color:#621cff;font-weight:600;text-decoration:none;">alternativa a Booksy</a>.']),
     faq=[
       ('¿Desde dónde puedo importar mis servicios?', 'Desde un Excel o CSV (con plantilla o tu propio archivo), capturas de pantalla o el enlace de tu ficha en Treatwell, Booksy, Fresha o tu web.'),
       ('¿Se importan los horarios del equipo?', 'No. Después de importar, configura el horario de cada profesional.'),
@@ -304,13 +304,13 @@ PAGES = [
       ('Cobra cada cita en segundos.', ['Desde la cita, en efectivo, TPV, Bizum, transferencia o con la tarjeta que se guardó al reservar online. Si paga con dos medios, repartes el importe; si paga una parte, el resto queda pendiente.',
         'Cada cobro tiene su tique para imprimirlo o enviarlo por email.'], img('/ayuda/img/ventas-detalle-cobros.jpg', 'Cobros de una cita en Godolphy')),
       ('Devoluciones sin líos.', ['Devuelve un cobro hecho en el salón, entero o una parte, o reembolsa un pago online: Stripe devuelve el dinero a la tarjeta.',
-        'Con <a href="/verifactu/" style="color:#631cff;font-weight:600;text-decoration:none;">Verifactu</a>, cada cobro y cada devolución genera su tique con QR enviado a Hacienda.'], img('/ayuda/img/verifactu-tique.jpg', 'Tique con código QR de Verifactu')),
+        'Con <a href="/verifactu/" style="color:#621cff;font-weight:600;text-decoration:none;">Verifactu</a>, cada cobro y cada devolución genera su tique con QR enviado a Hacienda.'], img('/ayuda/img/verifactu-tique.jpg', 'Tique con código QR de Verifactu')),
       ('Una caja que cuadra cada día.', ['Apunta las entradas y retiradas de efectivo, como el fondo inicial o un pago a un proveedor. Al cerrar, escribe el efectivo contado y verás al momento la diferencia con lo esperado.',
         'El informe de cierre se descarga en CSV o se imprime. Un cierre hecho ya no se puede modificar.'], img('/ayuda/img/ventas-caja.jpg', 'Caja del día y cierre de caja')),
     ],
     seo=('Cobros y cierre de caja para peluquerías y centros de estética', [
       'Un <strong>cierre de caja</strong> que no cuadra suele venir de cobros que no se apuntaron o de salidas de efectivo olvidadas. Con Godolphy, cada cobro queda en su cita y la caja sabe qué debería haber en cada medio de pago.',
-      'Godolphy no se conecta a ningún datáfono: cobras con el TPV de tu banco como siempre, lo apuntas en la cita en un clic y en el cierre lo comparas con lo que dice el datáfono. Los depósitos y los pagos online van aparte, con <a href="/funcionalidades/pagos-y-depositos/" style="color:#631cff;font-weight:600;text-decoration:none;">pagos y depósitos</a>.']),
+      'Godolphy no se conecta a ningún datáfono: cobras con el TPV de tu banco como siempre, lo apuntas en la cita en un clic y en el cierre lo comparas con lo que dice el datáfono. Los depósitos y los pagos online van aparte, con <a href="/funcionalidades/pagos-y-depositos/" style="color:#621cff;font-weight:600;text-decoration:none;">pagos y depósitos</a>.']),
     faq=[
       ('¿Qué medios de pago puedo usar?', 'Vienen Efectivo, TPV, Bizum y Transferencia, y puedes añadir los tuyos. También puedes cobrar con la tarjeta que se guardó al reservar online.'),
       ('¿Godolphy se conecta con mi datáfono?', 'No. Cobras con tu datáfono como siempre y apuntas el cobro en la cita. En el cierre de caja comparas lo apuntado con lo que dice el datáfono.'),
@@ -335,7 +335,7 @@ PAGES = [
     ],
     seo=('Permisos del equipo en peluquerías y centros de estética', [
       'Compartir una contraseña entre todo el equipo es cómodo hasta el día que alguien cambia algo por error o deja el salón. Con <strong>usuarios y permisos</strong> separados, cada persona entra con su acceso y tú decides qué ve.',
-      'Encaja con la <a href="/funcionalidades/equipo-y-horarios/" style="color:#631cff;font-weight:600;text-decoration:none;">gestión del equipo y los horarios</a>, los <a href="/funcionalidades/caja-y-cobros/" style="color:#631cff;font-weight:600;text-decoration:none;">cobros y la caja</a> y las <a href="/funcionalidades/comisiones/" style="color:#631cff;font-weight:600;text-decoration:none;">comisiones</a>.']),
+      'Encaja con la <a href="/funcionalidades/equipo-y-horarios/" style="color:#621cff;font-weight:600;text-decoration:none;">gestión del equipo y los horarios</a>, los <a href="/funcionalidades/caja-y-cobros/" style="color:#621cff;font-weight:600;text-decoration:none;">cobros y la caja</a> y las <a href="/funcionalidades/comisiones/" style="color:#621cff;font-weight:600;text-decoration:none;">comisiones</a>.']),
     faq=[
       ('¿Puede haber más de una recepcionista?', 'Sí. Invita a cada persona con su email desde Configuración → Equipo.'),
       ('¿Qué no puede hacer la recepcionista?', 'Cambiar la configuración del salón, borrar datos ni ver las comisiones.'),
@@ -359,9 +359,9 @@ def faq_block(faq):
     items = []
     for q, a in faq:
         items.append('<div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span style="color:#02021e;font-size:17px;font-weight:600;">'
-                     + html.escape(q) + '</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#631cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>'
+                     + html.escape(q) + '</span><svg class="faq-icon" width="20" height="20" fill="none" stroke="#621cff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>'
                      '<div class="faq-body"><p style="color:rgba(2,2,30,.65);font-size:16px;line-height:1.65;margin:0;">' + html.escape(a) + '</p></div></div>')
-    return ('<section style="background:#fff;padding:96px 40px;"><div style="max-width:780px;margin:0 auto;"><div style="text-align:center;margin-bottom:56px;"><h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#631cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;font-weight:700;margin:0;">Preguntas frecuentes</h2></div>\n'
+    return ('<section style="background:#fff;padding:96px 40px;"><div style="max-width:780px;margin:0 auto;"><div style="text-align:center;margin-bottom:56px;"><h2 class="font-gabarito" style="background:linear-gradient(90deg,#9B4FE8,#621cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:42px;font-weight:700;margin:0;">Preguntas frecuentes</h2></div>\n'
             + '\n'.join(items) + '\n</div></section>\n<script>function toggleFaq(btn){var body=btn.nextElementSibling;var icon=btn.querySelector(".faq-icon");body.classList.toggle("open");icon.classList.toggle("open");}</script>')
 
 
@@ -391,7 +391,7 @@ def main_html(p):
 
 {p.get('video','')}{chr(10).join(secs)}
 
-<section style="background:#f8f7ff;padding:80px 40px;"><div style="max-width:900px;margin:0 auto;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#631cff 65%,#3a0aaa 100%);border-radius:32px;padding:80px 60px;text-align:center;"><h2 class="font-gabarito" style="color:#fff;font-size:46px;line-height:1.1;font-weight:700;margin:0 0 20px;">Empieza gratis hoy mismo</h2><p style="color:rgba(255,255,255,.85);font-size:18px;line-height:1.6;max-width:560px;margin:0 auto 40px;">Sin tarjeta de crédito. Sin permanencia. 30 días para probar todo el potencial de Godolphy.</p><div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;"><a href="{SIGNUP}" style="background:#EEFE3A;color:#02021e;font-size:18px;font-weight:700;padding:16px 40px;border-radius:20px;text-decoration:none;">Prueba gratis 30 días</a></div><p style="color:rgba(255,255,255,.6);font-size:14px;margin:20px 0 0;">30 días gratis · Sin tarjeta de crédito</p></div></section>
+<section style="background:#f8f7ff;padding:80px 40px;"><div style="max-width:900px;margin:0 auto;background:linear-gradient(160deg,#9B4FE8 0%,#7835C3 30%,#621cff 65%,#3a0aaa 100%);border-radius:32px;padding:80px 60px;text-align:center;"><h2 class="font-gabarito" style="color:#fff;font-size:46px;line-height:1.1;font-weight:700;margin:0 0 20px;">Empieza gratis hoy mismo</h2><p style="color:rgba(255,255,255,.85);font-size:18px;line-height:1.6;max-width:560px;margin:0 auto 40px;">Sin tarjeta de crédito. Sin permanencia. 30 días para probar todo el potencial de Godolphy.</p><div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;"><a href="{SIGNUP}" style="background:#EEFE3A;color:#02021e;font-size:18px;font-weight:700;padding:16px 40px;border-radius:20px;text-decoration:none;">Prueba gratis 30 días</a></div><p style="color:rgba(255,255,255,.6);font-size:14px;margin:20px 0 0;">30 días gratis · Sin tarjeta de crédito</p></div></section>
 
 <section style="background:#fff;padding:80px 40px 20px;">
   <div style="max-width:780px;margin:0 auto;">
