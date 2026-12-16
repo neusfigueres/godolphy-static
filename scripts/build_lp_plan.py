@@ -92,7 +92,7 @@ FAQ = [
     ('¿Necesito saber de finanzas?', 'No. Pones tus números y Godolphy hace los cálculos.'),
     ('¿Sirve si no tengo historial?', 'Sí, empiezas con tus números de partida.'),
     ('¿Lo puedo cambiar?', 'Sí, cada mes es editable.'),
-    ('¿Cuánto cuesta después?', 'Los primeros 30 días son gratis. Después, el plan financiero está incluido en el plan Pro, desde 45 €/mes. Si no eliges plan, no pagas nada.'),
+    ('¿De verdad es gratis?', 'Sí. Crear tu plan, verlo y editarlo es gratis para siempre. Además, los primeros 30 días pruebas Godolphy completo. Después, si quieres el seguimiento automático, los avisos de la inteligencia artificial y el resto de funciones, están en el plan Pro, desde 45 €/mes. Si no eliges plan, no pagas nada y conservas tu plan financiero.'),
 ]
 
 TESTIMONIALS = [
@@ -366,7 +366,7 @@ def page():
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
     title = 'Crea el plan financiero de tu salón para 2027 | Godolphy'
-    desc = 'Mete tus números y Godolphy te monta el plan financiero de tu salón para 2027, mes a mes, con tus datos reales. Gratis 30 días.'
+    desc = 'Mete tus números y Godolphy te monta el plan financiero de tu salón para 2027, mes a mes, con tus datos reales. Gratis para siempre. Sin tarjeta.'
     return f'''<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -397,7 +397,7 @@ def page():
       <h1>{mark('Mueve el culo')} y crea el {circ('plan financiero')} de tu salón para 2027</h1>
       <p class="sub"><span id="cd" hidden>Quedan <b id="cd-n"></b> para enero. </span>Mete tus números y Godolphy te monta el plan mes a mes, con tus datos reales.</p>
       {cta('hero')}
-      <p class="micro">Gratis 30 días.</p>
+      <p class="micro">Gratis para siempre. Sin tarjeta.</p>
     </div>
     <div class="devices">
       <div class="lap">{shot('plan-portatil.webp', 1600, 1000, 'Plan financiero 2027 en el panel de Godolphy (ordenador)', 'captura del plan en el ordenador')}</div>
@@ -454,7 +454,7 @@ def page():
 
 <section class="sec sec--soft">
   <div class="w">
-    <h2 class="h2">¿Dudas? <span class="grad">30 días gratis y sin tarjeta</span></h2>
+    <h2 class="h2">¿Dudas? <span class="grad">Es gratis y sin tarjeta</span></h2>
     <div class="faq">{faq}</div>
   </div>
 </section>

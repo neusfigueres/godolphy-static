@@ -54,7 +54,7 @@ PHOTOS = {
     'mu': ('/images/sectores/hero/maquilladora-poster.webp', 'Maquilladoras', '50% center'),
 }
 
-FUD = ['30 días gratis', 'Sin tarjeta', 'Sin saber de finanzas']
+FUD = ['Gratis para siempre', 'Sin tarjeta', 'Sin saber de finanzas']
 
 YEAR = [  # (mes, texto con las palabras clave resaltadas, foto)
     ('Enero', 'Te dices que <mark class="hl">este año será distinto</mark>: subir precios, llenar los martes, guardar un colchón.', 'pelu'),
@@ -96,7 +96,7 @@ FAQ = [
     ('¿Sirve si no tengo historial?', 'Sí, empiezas con tus números de partida.'),
     ('¿Lo puedo cambiar?', 'Sí, cada mes es editable.'),
     ('¿Necesito tarjeta?', 'No. Te das de alta solo con tu email.'),
-    ('¿Cuánto cuesta después?', 'Los primeros 30 días son gratis. Después, el plan financiero está incluido en el plan Pro, desde 45 €/mes. Si no eliges plan, no pagas nada.'),
+    ('¿De verdad es gratis?', 'Sí. Crear tu plan, verlo y editarlo es gratis para siempre. Además, los primeros 30 días pruebas Godolphy completo. Después, si quieres el seguimiento automático, los avisos de la inteligencia artificial y el resto de funciones, están en el plan Pro, desde 45 €/mes. Si no eliges plan, no pagas nada y conservas tu plan financiero.'),
 ]
 
 C_CSS = r'''
@@ -162,7 +162,7 @@ def page():
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
     title = 'Este año ibas a hacer crecer tu salón. ¿Qué ha pasado? Crea tu plan financiero 2027 | Godolphy'
-    desc = 'Te haces tu plan financiero 2027: eliges cuánto quieres crecer y cada mes sabes si vas bien. Sin Excel y sin saber de finanzas. Gratis 30 días, sin tarjeta.'
+    desc = 'Te haces tu plan financiero 2027: eliges cuánto quieres crecer y cada mes sabes si vas bien. Sin Excel y sin saber de finanzas. Gratis para siempre. Sin tarjeta.'
     return f'''<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -288,7 +288,7 @@ def page():
 
 <section class="sec sec--soft">
   <div class="w">
-    <h2 class="h2">¿Dudas? <span class="grad">30 días gratis y sin tarjeta</span></h2>
+    <h2 class="h2">¿Dudas? <span class="grad">Es gratis y sin tarjeta</span></h2>
     <div class="faq">{faq}</div>
   </div>
 </section>
@@ -313,7 +313,7 @@ def page():
   <div class="w">
     <div class="final">
       <h2 style="margin-bottom:12px;">Enero llega igual. Que te pille con un plan.</h2>
-      <p>30 días gratis · Sin tarjeta</p>
+      <p>Gratis para siempre · Sin tarjeta</p>
       {cta('final', 'btn')}
     </div>
   </div>

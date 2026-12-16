@@ -41,7 +41,7 @@ def shot(file, w, h, alt, label, cls=''):
             f'loading="lazy" onerror="this.parentNode.classList.add(\'ph\');this.remove();"></div>')
 
 
-FUD = ['30 días gratis', 'Sin tarjeta', 'Si no eliges plan, no pagas nada']
+FUD = ['Gratis para siempre', 'Sin tarjeta', 'Si no eliges plan, no pagas nada']
 
 CONTRAST = [
     ('Cada año, igual que el anterior.', 'Un objetivo claro: +20 % en 2027.'),
@@ -69,7 +69,7 @@ FAQ = [
     ('¿Necesito saber de finanzas?', 'No. Pones tus números y Godolphy hace los cálculos.'),
     ('¿Sirve si no tengo historial?', 'Sí, empiezas con tus números de partida.'),
     ('¿Necesito tarjeta?', 'No. Te das de alta solo con tu email.'),
-    ('¿Cuánto cuesta después?', 'Los primeros 30 días son gratis. Después, el plan financiero está incluido en el plan Pro, desde 45 €/mes. Si no eliges plan, no pagas nada.'),
+    ('¿De verdad es gratis?', 'Sí. Crear tu plan, verlo y editarlo es gratis para siempre. Además, los primeros 30 días pruebas Godolphy completo. Después, si quieres el seguimiento automático, los avisos de la inteligencia artificial y el resto de funciones, están en el plan Pro, desde 45 €/mes. Si no eliges plan, no pagas nada y conservas tu plan financiero.'),
 ]
 
 B_CSS = r'''
@@ -145,7 +145,7 @@ def page():
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
     title = 'Incrementa tu beneficio un 20 % este 2027 creando tu plan financiero | Godolphy'
-    desc = 'Marca tu objetivo para 2027 y Godolphy lo convierte en una cifra para cada mes, con tus datos reales. Gratis 30 días, sin tarjeta.'
+    desc = 'Marca tu objetivo para 2027 y Godolphy lo convierte en una cifra para cada mes, con tus datos reales. Gratis para siempre. Sin tarjeta.'
     return f'''<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -224,7 +224,7 @@ def page():
 
 <section class="sec">
   <div class="w">
-    <h2 class="h2">¿Dudas? <span class="grad">30 días gratis y sin tarjeta</span></h2>
+    <h2 class="h2">¿Dudas? <span class="grad">Es gratis y sin tarjeta</span></h2>
     <div class="faq">{faq}</div>
   </div>
 </section>
@@ -246,7 +246,7 @@ def page():
   <div class="w">
     <div class="final">
       <h2 style="margin-bottom:12px;">Enero llega igual. Que te pille con un objetivo.</h2>
-      <p>30 días gratis · Sin tarjeta</p>
+      <p>Gratis para siempre · Sin tarjeta</p>
       {cta('final', 'btn')}
     </div>
   </div>
