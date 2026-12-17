@@ -1,0 +1,15 @@
+{
+ "out": "imagegen/hook-precios/videos/hook3_kling.mp4",
+ "model": "kling-v3",
+ "frames": [
+  "imagegen/hook-precios/inicio_b.png"
+ ],
+ "prompt": "The woman in image 1, the owner of this aesthetic clinic, looks straight into the camera and speaks to the viewer with energy and a mischievous, excited smile, like a friend sharing a discovery. She says in Spanish, with a natural accent from Spain (peninsular Spanish, Madrid, NOT Latin American): \"Si tienes un centro de estética, te va a volar la cabeza esta calculadora de precios casi automática. Lo subes todo, te lo calcula, paso a paso. ¡Madre mía, la tienes que probar!\" Natural human micro-gestures: she slightly tilts her head, raises her eyebrows on 'te va a volar la cabeza', touches her glasses once, small hand gesture near her chest, blinks naturally. Lips perfectly synchronized with her voice. Only her voice, no music. Static camera, medium shot, no zoom. Keep her face, curly hair, glasses, clothes and the clinic background exactly as in the image. No text, no numbers on screen.",
+ "negative_prompt": "latin american accent, music, text, subtitles, distorted face, extra fingers, zoom, camera shake",
+ "body": {
+  "duration": 10,
+  "mode": "pro",
+  "aspect_ratio": "9:16",
+  "sound": "on"
+ }
+}
