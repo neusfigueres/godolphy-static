@@ -1,0 +1,39 @@
+{
+  "model": "grok-imagine-video",
+  "frames": [
+    "imagegen/hook-precios/inicio_b.png"
+  ],
+  "prompt": "The woman in image 1, the owner of this aesthetic clinic, looks straight into the camera and speaks to the viewer with energy and a mischievous, excited smile, like a friend sharing a discovery. She says in Spanish, with a natural accent from Spain (peninsular Spanish, Madrid, NOT Latin American): \"Si tienes un centro de estética, te va a volar la cabeza esta calculadora de precios casi automática. Lo subes todo, te lo calcula, paso a paso. ¡Madre mía, la tienes que probar!\" Natural human micro-gestures: she slightly tilts her head, raises her eyebrows on 'te va a volar la cabeza', touches her glasses once, small hand gesture near her chest, blinks naturally. Lips perfectly synchronized with her voice. Only her voice, no music. Static camera, medium shot, no zoom. Keep her face, curly hair, glasses, clothes and the clinic background exactly as in the image. No text, no numbers on screen.",
+  "poll": 300,
+  "out": "imagegen/hook-precios/videos/hook3_grok.mp4",
+  "body": {
+    "duration": 10,
+    "resolution": "720p",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 127,
+      "billing_status": "settled",
+      "completed": 1797516591,
+      "cost": 0.6669,
+      "created": 1797516464,
+      "credits_cost": 6.669,
+      "estimated_time": 100,
+      "id": "task_01MA2594QY435J2FSR33NPE83Z",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1797775791,
+            "url": [
+              "https://getapib.org/video/9998202483409311-1b9aa2bc-2418-46e5-a740-604ec6483ad7-video_task_01MA2594QY435J2FSR33NPE83Z.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}
