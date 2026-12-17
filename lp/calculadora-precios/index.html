@@ -82,6 +82,10 @@ a{color:inherit;}
  .steps{grid-template-columns:1fr;}
  .sticky.on{display:block;}
 }
+.vid{position:relative;max-width:980px;margin:0 auto;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 20px 60px rgba(40,10,120,.18);}
+.vid video{display:block;width:100%;height:auto;}
+.vid .snd{position:absolute;left:16px;bottom:16px;border:0;cursor:pointer;background:var(--y);color:var(--ink);font:800 15px 'Plus Jakarta Sans',sans-serif;padding:11px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);}
+@media(max-width:860px){.vid{max-width:420px;}}
 </style>
 </head>
 <body data-lp="calculadora-precios">
@@ -98,6 +102,28 @@ a{color:inherit;}
     <div class="shot"><img src="/lp/calculadora-precios/precios-panel.jpg" alt="Pantalla Precios de Godolphy: coste real, precio recomendado y servicios que pierden dinero" width="800" height="655"></div>
   </div>
 </section>
+
+<section class="sec" id="video">
+  <div class="w">
+    <h2 class="h2" style="text-align:center;">Mira cómo se calcula, <span class="it">paso a paso</span></h2>
+    <div class="vid">
+      <video id="tut" muted playsinline loop preload="none" poster="/lp/calculadora-precios/tutorial-poster.webp" data-h="/lp/calculadora-precios/tutorial-calculadora.mp4" data-v="/lp/calculadora-precios/tutorial-calculadora-movil.mp4" data-ph="/lp/calculadora-precios/tutorial-poster.webp" data-pv="/lp/calculadora-precios/tutorial-poster-movil.webp" aria-label="Tutorial de la calculadora de precios"></video>
+      <button class="snd" id="tut-snd" type="button">🔊 Activar sonido</button>
+    </div>
+    <p style="text-align:center;margin:28px 0 0;"><a class="btn btn--v" href="https://app.godolphy.com/auth/sign-up?entrada=precios" data-cta="video" data-gd-direct>Calcula tus precios gratis →</a></p>
+  </div>
+</section>
+<script>
+(function(){
+  var v=document.getElementById('tut'),b=document.getElementById('tut-snd');if(!v)return;
+  var mob=window.matchMedia('(max-width:860px)').matches;
+  v.poster=mob?v.dataset.pv:v.dataset.ph; v.src=mob?v.dataset.v:v.dataset.h;
+  var started=false;
+  function play(){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){play();if(!started){started=true;try{window.posthog&&posthog.capture('lp_video_autoplay',{video:'tutorial-calculadora',page:location.pathname});}catch(_){}}}else{v.pause();}});},{threshold:.4}).observe(v);}else{play();}
+  b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.currentTime=v.currentTime<2?0:v.currentTime;play();b.textContent='🔇 Silenciar';try{window.posthog&&posthog.capture('lp_video_unmute',{video:'tutorial-calculadora'});}catch(_){}}else{b.textContent='🔊 Activar sonido';}});
+})();
+</script>
 
 <section class="sec">
   <div class="w ex">
