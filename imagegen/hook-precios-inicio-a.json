@@ -1,0 +1,10 @@
+{
+ "out": "imagegen/hook-precios/inicio_a.png",
+ "model": "gemini-3.1-flash-image-preview",
+ "size": "9:16",
+ "no_style": true,
+ "ref_files": [
+  "imagegen/hook-precios/ref_propietaria.jpg"
+ ],
+ "prompt": "Use the reference photo ONLY for the woman identity: keep exactly the same face, the same dark curly hair loosely tied up with loose curls, the same tortoiseshell oval glasses worn normally, the same small gold hoop earrings and the same black top. Vertical 9:16 realistic photo, cinematic editorial style, natural skin texture, not retouched. She is the owner of a modern aesthetic clinic (centro de estética) and stands inside a treatment cabin: a white facial treatment bed, a magnifying lamp, neat shelves with skincare products, warm neutral interior (cream, beige, light wood slats), soft natural daylight from a window. Medium shot from the waist up, centered, looking straight into the camera with a confident, slightly mischievous half smile, about to speak. Leave clean space above her head. No purple or lilac in clothes or decor, no text, no numbers, no logos."
+}
