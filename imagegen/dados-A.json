@@ -1,0 +1,7 @@
+{
+ "out": "imagegen/dados/frames/A_general.png",
+ "model": "gpt-image-2-ext",
+ "prompt": "Photorealistic vertical 9:16 editorial photo inside the reception of a modern, warm aesthetics centre in Spain. Warm neutral palette: cream walls, light oak wood reception counter with vertical wooden slats, a light wood shelf behind with a few skincare bottles and a green plant, soft natural daylight from a window. Camera A: frontal medium-wide shot of the counter at chest height. On the LEFT side of the frame, behind the counter, the receptionist: Spanish woman about 30, dark brown hair in a low bun, plain black t-shirt, smiling, looking to the right of the frame towards the client. On the RIGHT side of the frame, in front of the counter, the client: ordinary Spanish woman about 35, shoulder-length wavy light brown hair, beige knit jumper, blue jeans, a tan tote bag on her shoulder, looking to the left of the frame towards the receptionist. On the counter between them, two large inflatable white dice with black dots, each about 30 cm, like giant party dice. Candid, spontaneous moment, real salon, not glossy advertising. No purple or lilac anywhere. No text, no numbers, no logos, no watermark. Natural hands with five fingers.",
+ "size": "9:16",
+ "extra": {"resolution": "2K"}
+}
