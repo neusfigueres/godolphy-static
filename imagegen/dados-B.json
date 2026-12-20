@@ -1,0 +1,8 @@
+{
+ "out": "imagegen/dados/frames/B_clienta.png",
+ "model": "gpt-image-2-ext",
+ "prompt": "Same scene, same people, same clothes, same light and same reception as the reference image. Photorealistic vertical 9:16. Camera B: close-up three-quarter shot of the CLIENT only (the woman with shoulder-length wavy light brown hair, beige knit jumper, tan tote bag), from chest up, she looks towards the LEFT of the frame (towards the receptionist, who is out of frame), smiling naturally. Background: softly blurred window and plant of the same reception. Nobody else in the frame. No purple or lilac. No text, no numbers, no logos, no watermark. Natural hands.",
+ "size": "9:16",
+ "ref_files": ["imagegen/dados/frames/A_general.png"],
+ "extra": {"resolution": "2K"}
+}
