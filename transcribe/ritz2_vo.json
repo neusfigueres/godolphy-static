@@ -1,0 +1,972 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.3,
+  "word": " Hay"
+ },
+ {
+  "start": 0.3,
+  "end": 0.56,
+  "word": " algo"
+ },
+ {
+  "start": 0.56,
+  "end": 0.8,
+  "word": " que"
+ },
+ {
+  "start": 0.8,
+  "end": 0.94,
+  "word": " hace"
+ },
+ {
+  "start": 0.94,
+  "end": 1.16,
+  "word": " el"
+ },
+ {
+  "start": 1.16,
+  "end": 1.36,
+  "word": " Ritz"
+ },
+ {
+  "start": 1.36,
+  "end": 1.76,
+  "word": "-Carlton"
+ },
+ {
+  "start": 1.76,
+  "end": 2.04,
+  "word": " que"
+ },
+ {
+  "start": 2.04,
+  "end": 2.32,
+  "word": " tú"
+ },
+ {
+  "start": 2.32,
+  "end": 2.62,
+  "word": " puedes"
+ },
+ {
+  "start": 2.62,
+  "end": 2.88,
+  "word": " hacer"
+ },
+ {
+  "start": 2.88,
+  "end": 3.22,
+  "word": " mañana"
+ },
+ {
+  "start": 3.22,
+  "end": 3.4,
+  "word": " en"
+ },
+ {
+  "start": 3.4,
+  "end": 3.5,
+  "word": " tu"
+ },
+ {
+  "start": 3.5,
+  "end": 3.8,
+  "word": " centro"
+ },
+ {
+  "start": 3.8,
+  "end": 4.0,
+  "word": " de"
+ },
+ {
+  "start": 4.0,
+  "end": 4.46,
+  "word": " estética"
+ },
+ {
+  "start": 4.46,
+  "end": 4.78,
+  "word": " para"
+ },
+ {
+  "start": 4.78,
+  "end": 4.92,
+  "word": " que"
+ },
+ {
+  "start": 4.92,
+  "end": 5.08,
+  "word": " tus"
+ },
+ {
+  "start": 5.08,
+  "end": 5.52,
+  "word": " clientes"
+ },
+ {
+  "start": 5.52,
+  "end": 5.72,
+  "word": " se"
+ },
+ {
+  "start": 5.72,
+  "end": 6.06,
+  "word": " vayan"
+ },
+ {
+  "start": 6.06,
+  "end": 6.84,
+  "word": " felices,"
+ },
+ {
+  "start": 6.9,
+  "end": 7.58,
+  "word": " incluso"
+ },
+ {
+  "start": 7.58,
+  "end": 7.98,
+  "word": " cuando"
+ },
+ {
+  "start": 7.98,
+  "end": 8.22,
+  "word": " algo"
+ },
+ {
+  "start": 8.22,
+  "end": 8.44,
+  "word": " sale"
+ },
+ {
+  "start": 8.44,
+  "end": 8.98,
+  "word": " mal."
+ },
+ {
+  "start": 9.36,
+  "end": 9.56,
+  "word": " Quédate"
+ },
+ {
+  "start": 9.56,
+  "end": 9.76,
+  "word": " hasta"
+ },
+ {
+  "start": 9.76,
+  "end": 9.94,
+  "word": " el"
+ },
+ {
+  "start": 9.94,
+  "end": 10.14,
+  "word": " final"
+ },
+ {
+  "start": 10.14,
+  "end": 10.38,
+  "word": " que"
+ },
+ {
+  "start": 10.38,
+  "end": 10.7,
+  "word": " te"
+ },
+ {
+  "start": 10.7,
+  "end": 11.0,
+  "word": " explico"
+ },
+ {
+  "start": 11.0,
+  "end": 11.32,
+  "word": " cómo"
+ },
+ {
+  "start": 11.32,
+  "end": 11.88,
+  "word": " aplicarlo."
+ },
+ {
+  "start": 12.34,
+  "end": 12.44,
+  "word": " En"
+ },
+ {
+  "start": 12.44,
+  "end": 12.66,
+  "word": " el"
+ },
+ {
+  "start": 12.66,
+  "end": 13.02,
+  "word": " Ritz,"
+ },
+ {
+  "start": 13.4,
+  "end": 13.58,
+  "word": " cualquier"
+ },
+ {
+  "start": 13.58,
+  "end": 14.14,
+  "word": " empleado,"
+ },
+ {
+  "start": 14.3,
+  "end": 14.46,
+  "word": " de"
+ },
+ {
+  "start": 14.46,
+  "end": 14.98,
+  "word": " recepción"
+ },
+ {
+  "start": 14.98,
+  "end": 15.24,
+  "word": " a"
+ },
+ {
+  "start": 15.24,
+  "end": 15.86,
+  "word": " limpieza,"
+ },
+ {
+  "start": 16.1,
+  "end": 16.18,
+  "word": " puede"
+ },
+ {
+  "start": 16.18,
+  "end": 16.62,
+  "word": " gastar"
+ },
+ {
+  "start": 16.62,
+  "end": 16.92,
+  "word": " hasta"
+ },
+ {
+  "start": 16.92,
+  "end": 17.42,
+  "word": " 2000"
+ },
+ {
+  "start": 17.42,
+  "end": 17.84,
+  "word": " dólares"
+ },
+ {
+  "start": 17.84,
+  "end": 18.06,
+  "word": " por"
+ },
+ {
+  "start": 18.06,
+  "end": 18.56,
+  "word": " cliente"
+ },
+ {
+  "start": 18.56,
+  "end": 18.86,
+  "word": " para"
+ },
+ {
+  "start": 18.86,
+  "end": 19.2,
+  "word": " arreglar"
+ },
+ {
+  "start": 19.2,
+  "end": 19.46,
+  "word": " un"
+ },
+ {
+  "start": 19.46,
+  "end": 19.78,
+  "word": " problema,"
+ },
+ {
+  "start": 20.14,
+  "end": 20.42,
+  "word": " sin"
+ },
+ {
+  "start": 20.42,
+  "end": 20.74,
+  "word": " pedir"
+ },
+ {
+  "start": 20.74,
+  "end": 21.26,
+  "word": " permiso"
+ },
+ {
+  "start": 21.26,
+  "end": 21.52,
+  "word": " a"
+ },
+ {
+  "start": 21.52,
+  "end": 21.78,
+  "word": " nadie."
+ },
+ {
+  "start": 22.26,
+  "end": 22.44,
+  "word": " En"
+ },
+ {
+  "start": 22.44,
+  "end": 22.8,
+  "word": " Dubai,"
+ },
+ {
+  "start": 23.22,
+  "end": 23.34,
+  "word": " un"
+ },
+ {
+  "start": 23.34,
+  "end": 23.72,
+  "word": " huésped"
+ },
+ {
+  "start": 23.72,
+  "end": 23.98,
+  "word": " no"
+ },
+ {
+  "start": 23.98,
+  "end": 24.22,
+  "word": " podía"
+ },
+ {
+  "start": 24.22,
+  "end": 24.5,
+  "word": " llevar"
+ },
+ {
+  "start": 24.5,
+  "end": 24.64,
+  "word": " a"
+ },
+ {
+  "start": 24.64,
+  "end": 24.74,
+  "word": " su"
+ },
+ {
+  "start": 24.74,
+  "end": 25.08,
+  "word": " mujer"
+ },
+ {
+  "start": 25.08,
+  "end": 25.42,
+  "word": " en"
+ },
+ {
+  "start": 25.42,
+  "end": 25.64,
+  "word": " silla"
+ },
+ {
+  "start": 25.64,
+  "end": 25.82,
+  "word": " de"
+ },
+ {
+  "start": 25.82,
+  "end": 26.22,
+  "word": " ruedas"
+ },
+ {
+  "start": 26.22,
+  "end": 26.46,
+  "word": " hasta"
+ },
+ {
+  "start": 26.46,
+  "end": 26.7,
+  "word": " la"
+ },
+ {
+  "start": 26.7,
+  "end": 27.36,
+  "word": " playa."
+ },
+ {
+  "start": 27.48,
+  "end": 27.72,
+  "word": " ¿Sabes"
+ },
+ {
+  "start": 27.72,
+  "end": 27.84,
+  "word": " qué"
+ },
+ {
+  "start": 27.84,
+  "end": 28.0,
+  "word": " hizo"
+ },
+ {
+  "start": 28.0,
+  "end": 28.16,
+  "word": " el"
+ },
+ {
+  "start": 28.16,
+  "end": 28.38,
+  "word": " equipo?"
+ },
+ {
+  "start": 28.84,
+  "end": 29.12,
+  "word": " De"
+ },
+ {
+  "start": 29.12,
+  "end": 29.36,
+  "word": " un"
+ },
+ {
+  "start": 29.36,
+  "end": 29.5,
+  "word": " día"
+ },
+ {
+  "start": 29.5,
+  "end": 29.78,
+  "word": " para"
+ },
+ {
+  "start": 29.78,
+  "end": 30.04,
+  "word": " otro,"
+ },
+ {
+  "start": 30.5,
+  "end": 30.74,
+  "word": " construyó"
+ },
+ {
+  "start": 30.74,
+  "end": 30.94,
+  "word": " una"
+ },
+ {
+  "start": 30.94,
+  "end": 31.38,
+  "word": " pasarela"
+ },
+ {
+  "start": 31.38,
+  "end": 31.56,
+  "word": " de"
+ },
+ {
+  "start": 31.56,
+  "end": 31.92,
+  "word": " madera"
+ },
+ {
+  "start": 31.92,
+  "end": 32.24,
+  "word": " hasta"
+ },
+ {
+  "start": 32.24,
+  "end": 32.44,
+  "word": " la"
+ },
+ {
+  "start": 32.44,
+  "end": 32.66,
+  "word": " arena."
+ },
+ {
+  "start": 33.18,
+  "end": 33.36,
+  "word": " No"
+ },
+ {
+  "start": 33.36,
+  "end": 33.54,
+  "word": " va"
+ },
+ {
+  "start": 33.54,
+  "end": 33.7,
+  "word": " de"
+ },
+ {
+  "start": 33.7,
+  "end": 34.04,
+  "word": " dinero,"
+ },
+ {
+  "start": 34.44,
+  "end": 34.7,
+  "word": " va"
+ },
+ {
+  "start": 34.7,
+  "end": 34.9,
+  "word": " de"
+ },
+ {
+  "start": 34.9,
+  "end": 34.96,
+  "word": " que"
+ },
+ {
+  "start": 34.96,
+  "end": 35.24,
+  "word": " el"
+ },
+ {
+  "start": 35.24,
+  "end": 35.46,
+  "word": " problema"
+ },
+ {
+  "start": 35.46,
+  "end": 35.8,
+  "word": " se"
+ },
+ {
+  "start": 35.8,
+  "end": 36.2,
+  "word": " resuelva"
+ },
+ {
+  "start": 36.2,
+  "end": 36.46,
+  "word": " en"
+ },
+ {
+  "start": 36.46,
+  "end": 36.7,
+  "word": " el"
+ },
+ {
+  "start": 36.7,
+  "end": 37.04,
+  "word": " momento,"
+ },
+ {
+  "start": 37.28,
+  "end": 37.5,
+  "word": " y"
+ },
+ {
+  "start": 37.5,
+  "end": 37.62,
+  "word": " que"
+ },
+ {
+  "start": 37.62,
+  "end": 37.88,
+  "word": " lo"
+ },
+ {
+  "start": 37.88,
+  "end": 38.26,
+  "word": " resuelva"
+ },
+ {
+  "start": 38.26,
+  "end": 38.42,
+  "word": " quien"
+ },
+ {
+  "start": 38.42,
+  "end": 38.68,
+  "word": " lo"
+ },
+ {
+  "start": 38.68,
+  "end": 38.82,
+  "word": " tiene"
+ },
+ {
+  "start": 38.82,
+  "end": 39.28,
+  "word": " delante."
+ },
+ {
+  "start": 39.76,
+  "end": 39.8,
+  "word": " En"
+ },
+ {
+  "start": 39.8,
+  "end": 39.98,
+  "word": " tu"
+ },
+ {
+  "start": 39.98,
+  "end": 40.32,
+  "word": " centro"
+ },
+ {
+  "start": 40.32,
+  "end": 40.72,
+  "word": " no"
+ },
+ {
+  "start": 40.72,
+  "end": 40.9,
+  "word": " te"
+ },
+ {
+  "start": 40.9,
+  "end": 41.04,
+  "word": " hacen"
+ },
+ {
+  "start": 41.04,
+  "end": 41.34,
+  "word": " falta"
+ },
+ {
+  "start": 41.34,
+  "end": 41.66,
+  "word": " 2000"
+ },
+ {
+  "start": 41.66,
+  "end": 42.14,
+  "word": " dólares,"
+ },
+ {
+  "start": 42.6,
+  "end": 42.84,
+  "word": " basta"
+ },
+ {
+  "start": 42.84,
+  "end": 43.08,
+  "word": " con"
+ },
+ {
+  "start": 43.08,
+  "end": 43.26,
+  "word": " que"
+ },
+ {
+  "start": 43.26,
+  "end": 43.52,
+  "word": " cada"
+ },
+ {
+  "start": 43.52,
+  "end": 44.14,
+  "word": " profesional"
+ },
+ {
+  "start": 44.14,
+  "end": 44.72,
+  "word": " sepa"
+ },
+ {
+  "start": 44.72,
+  "end": 44.94,
+  "word": " qué"
+ },
+ {
+  "start": 44.94,
+  "end": 45.24,
+  "word": " puede"
+ },
+ {
+  "start": 45.24,
+  "end": 45.6,
+  "word": " hacer"
+ },
+ {
+  "start": 45.6,
+  "end": 46.06,
+  "word": " sin"
+ },
+ {
+  "start": 46.06,
+  "end": 46.68,
+  "word": " preguntarte."
+ },
+ {
+  "start": 47.04,
+  "end": 47.22,
+  "word": " Un"
+ },
+ {
+  "start": 47.22,
+  "end": 47.58,
+  "word": " retoque"
+ },
+ {
+  "start": 47.58,
+  "end": 48.12,
+  "word": " gratis,"
+ },
+ {
+  "start": 48.32,
+  "end": 48.46,
+  "word": " un"
+ },
+ {
+  "start": 48.46,
+  "end": 48.88,
+  "word": " tratamiento"
+ },
+ {
+  "start": 48.88,
+  "end": 49.34,
+  "word": " exprés,"
+ },
+ {
+  "start": 49.74,
+  "end": 49.92,
+  "word": " un"
+ },
+ {
+  "start": 49.92,
+  "end": 50.3,
+  "word": " descuento"
+ },
+ {
+  "start": 50.3,
+  "end": 50.44,
+  "word": " en"
+ },
+ {
+  "start": 50.44,
+  "end": 50.58,
+  "word": " la"
+ },
+ {
+  "start": 50.58,
+  "end": 50.96,
+  "word": " próxima"
+ },
+ {
+  "start": 50.96,
+  "end": 51.54,
+  "word": " cita,"
+ },
+ {
+  "start": 51.74,
+  "end": 52.02,
+  "word": " ponle"
+ },
+ {
+  "start": 52.02,
+  "end": 52.14,
+  "word": " un"
+ },
+ {
+  "start": 52.14,
+  "end": 52.54,
+  "word": " límite,"
+ },
+ {
+  "start": 52.58,
+  "end": 52.76,
+  "word": " por"
+ },
+ {
+  "start": 52.76,
+  "end": 53.14,
+  "word": " ejemplo"
+ },
+ {
+  "start": 53.14,
+  "end": 53.66,
+  "word": " 20"
+ },
+ {
+  "start": 53.66,
+  "end": 54.02,
+  "word": " euros,"
+ },
+ {
+  "start": 54.34,
+  "end": 54.62,
+  "word": " y"
+ },
+ {
+  "start": 54.62,
+  "end": 55.0,
+  "word": " confía."
+ },
+ {
+  "start": 55.0,
+  "end": 55.62,
+  "word": " La"
+ },
+ {
+  "start": 55.62,
+  "end": 56.08,
+  "word": " cliente"
+ },
+ {
+  "start": 56.08,
+  "end": 56.24,
+  "word": " se"
+ },
+ {
+  "start": 56.24,
+  "end": 56.36,
+  "word": " va"
+ },
+ {
+  "start": 56.36,
+  "end": 56.52,
+  "word": " con"
+ },
+ {
+  "start": 56.52,
+  "end": 56.74,
+  "word": " el"
+ },
+ {
+  "start": 56.74,
+  "end": 56.98,
+  "word": " problema"
+ },
+ {
+  "start": 56.98,
+  "end": 57.66,
+  "word": " resuelto,"
+ },
+ {
+  "start": 57.94,
+  "end": 58.04,
+  "word": " y"
+ },
+ {
+  "start": 58.04,
+  "end": 58.26,
+  "word": " tú"
+ },
+ {
+  "start": 58.26,
+  "end": 58.84,
+  "word": " dejas"
+ },
+ {
+  "start": 58.84,
+  "end": 59.02,
+  "word": " de"
+ },
+ {
+  "start": 59.02,
+  "end": 59.14,
+  "word": " ser"
+ },
+ {
+  "start": 59.14,
+  "end": 59.36,
+  "word": " el"
+ },
+ {
+  "start": 59.36,
+  "end": 59.58,
+  "word": " cuello"
+ },
+ {
+  "start": 59.58,
+  "end": 59.74,
+  "word": " de"
+ },
+ {
+  "start": 59.74,
+  "end": 60.18,
+  "word": " botella."
+ },
+ {
+  "start": 60.6,
+  "end": 60.86,
+  "word": " Comenta"
+ },
+ {
+  "start": 60.86,
+  "end": 61.2,
+  "word": " Ritz"
+ },
+ {
+  "start": 61.2,
+  "end": 61.38,
+  "word": " y"
+ },
+ {
+  "start": 61.38,
+  "end": 61.56,
+  "word": " te"
+ },
+ {
+  "start": 61.56,
+  "end": 61.7,
+  "word": " paso"
+ },
+ {
+  "start": 61.7,
+  "end": 61.88,
+  "word": " la"
+ },
+ {
+  "start": 61.88,
+  "end": 62.12,
+  "word": " lista"
+ },
+ {
+  "start": 62.12,
+  "end": 62.3,
+  "word": " de"
+ },
+ {
+  "start": 62.3,
+  "end": 62.42,
+  "word": " lo"
+ },
+ {
+  "start": 62.42,
+  "end": 62.52,
+  "word": " que"
+ },
+ {
+  "start": 62.52,
+  "end": 62.68,
+  "word": " tu"
+ },
+ {
+  "start": 62.68,
+  "end": 63.04,
+  "word": " equipo"
+ },
+ {
+  "start": 63.04,
+  "end": 63.4,
+  "word": " puede"
+ },
+ {
+  "start": 63.4,
+  "end": 63.88,
+  "word": " resolver"
+ },
+ {
+  "start": 63.88,
+  "end": 64.42,
+  "word": " sin"
+ },
+ {
+  "start": 64.42,
+  "end": 64.96,
+  "word": " preguntarte."
+ }
+]
