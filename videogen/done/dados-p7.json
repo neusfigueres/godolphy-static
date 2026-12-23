@@ -1,0 +1,38 @@
+{
+  "out": "imagegen/dados/videos/p7_reaccion.mp4",
+  "model": "kling-v3",
+  "prompt": "Photorealistic, real footage look. Keep exactly the same people, clothes, reception, light and the two large inflatable white dice as the start frame. Vertical 9:16, one single continuous shot, static camera, no zoom, no cuts. Camera B close-up three-quarter of the client only, looking towards the left of the frame. She looks down at something on the counter, then laughs with genuine surprise, raises her eyebrows and runs her hand through her hair. Nobody else in the frame. Nobody speaks, no lip movement. No music, no text, no numbers or captions overlaid, no logos, no morphing faces, natural hands with five fingers. No purple or lilac.",
+  "frames": [
+    "imagegen/dados/frames/B_clienta.png"
+  ],
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 212,
+      "billing_status": "settled",
+      "completed": 1798037766,
+      "cost": 0.448,
+      "created": 1798037554,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAHP7HEZVD5Z8M2QSAGH3G79",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798296966,
+            "url": [
+              "https://getapib.org/video/9998201962244236-19f1d36a-e27a-4e50-8ec1-ace011da1ca0-video_task_01MAHP7HEZVD5Z8M2QSAGH3G79.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

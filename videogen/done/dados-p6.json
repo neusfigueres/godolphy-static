@@ -1,0 +1,39 @@
+{
+  "out": "imagegen/dados/videos/p6_dados.mp4",
+  "model": "kling-v3",
+  "prompt": "Photorealistic, real footage look. Keep exactly the same people, clothes, reception, light and the two large inflatable white dice as the start frame. Vertical 9:16, one single continuous shot, static camera, no zoom, no cuts. Camera C high-angle detail of the counter top. The client's hands lift the two inflatable dice a few centimetres and let them drop; the dice bounce softly and roll a little on the light wood counter, then settle exactly as in the end frame, staying fully inside the frame on the counter. No faces. Nobody speaks, no lip movement. No music, no text, no numbers or captions overlaid, no logos, no morphing faces, natural hands with five fingers. No purple or lilac.",
+  "frames": [
+    "imagegen/dados/frames/C_dados.png",
+    "imagegen/dados/frames/C_dados.png"
+  ],
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 248,
+      "billing_status": "settled",
+      "completed": 1798037625,
+      "cost": 0.448,
+      "created": 1798037377,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAHP24MXPFGTF564BNXYWNAG",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798296825,
+            "url": [
+              "https://getapib.org/video/9998201962378345-beca6292-d1a6-41f1-abf4-3bbc33563cdd-video_task_01MAHP24MXPFGTF564BNXYWNAG.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

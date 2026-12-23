@@ -1,0 +1,38 @@
+{
+  "out": "imagegen/dados/videos/p8_tarjeta.mp4",
+  "model": "kling-v3",
+  "prompt": "Photorealistic, real footage look. Keep exactly the same people, clothes, reception, light and the two large inflatable white dice as the start frame. Vertical 9:16, one single continuous shot, static camera, no zoom, no cuts. Camera A frontal. The receptionist on the left picks up a small plain white card from the counter and hands it to the client on the right, smiling; the client takes it with a happy nod. The two dice stay still on the counter. The card is blank, no writing. Nobody speaks, no lip movement. No music, no text, no numbers or captions overlaid, no logos, no morphing faces, natural hands with five fingers. No purple or lilac.",
+  "frames": [
+    "imagegen/dados/frames/A_general.png"
+  ],
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 216,
+      "billing_status": "settled",
+      "completed": 1798037786,
+      "cost": 0.448,
+      "created": 1798037570,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAHP81590CY7YHHV67P05J6N",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798296986,
+            "url": [
+              "https://getapib.org/video/9998201962217564-91bcd9bf-7727-4ee2-ba3f-79b6de6ade94-video_task_01MAHP81590CY7YHHV67P05J6N.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}
