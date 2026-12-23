@@ -1,0 +1,38 @@
+{
+  "out": "imagegen/dados/videos/p1_hook.mp4",
+  "model": "kling-v3",
+  "prompt": "Photorealistic, real footage look. Keep exactly the same two women, clothes, reception counter, light and the two large inflatable white dice as the start frame. Vertical 9:16, one single continuous shot, Camera A static frontal, no zoom, no cuts. The client on the right picks up the two inflatable dice from the counter with both hands, laughs and tosses them gently onto the light wood counter; the dice bounce softly and roll a little towards the receptionist, who smiles and leans forward to look at them. Natural human micro-gestures: the client tucks her hair behind her ear after the throw, the receptionist claps her hands once. Nobody speaks, no lip movement. No music, no text, no numbers or captions overlaid, no logos, no morphing faces, natural hands with five fingers.",
+  "frames": [
+    "imagegen/dados/frames/A_general.png"
+  ],
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 321,
+      "billing_status": "settled",
+      "completed": 1798037131,
+      "cost": 0.448,
+      "created": 1798036810,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAHNGV5J6HC2TCCBZFRRXT9V",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798296331,
+            "url": [
+              "https://getapib.org/video/9998201962874450-15f1d4a5-0535-4d22-ad97-ef49e512a17c-video_task_01MAHNGV5J6HC2TCCBZFRRXT9V.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}
