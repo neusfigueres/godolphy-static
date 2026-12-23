@@ -1,0 +1,13 @@
+{
+ "out": "imagegen/dados/videos/p5_reserva.mp4",
+ "model": "kling-v3",
+ "prompt": "Photorealistic, real footage look. Keep exactly the same people, clothes, reception, light and the two large inflatable white dice as the start frame. Vertical 9:16, one single continuous shot, static camera, no zoom, no cuts. Camera A frontal. The receptionist on the left looks down at a tablet lying on the counter and taps it with one finger as if booking the next appointment, then looks up and nods with a smile; the client on the right leans in slightly, nods and touches her necklace. The two dice stay still on the counter. Nobody speaks, no lip movement. No music, no text, no numbers or captions overlaid, no logos, no morphing faces, natural hands with five fingers. No purple or lilac.",
+ "frames": [
+  "imagegen/dados/frames/A_general.png"
+ ],
+ "body": {
+  "duration": 5,
+  "mode": "pro",
+  "aspect_ratio": "9:16"
+ }
+}
