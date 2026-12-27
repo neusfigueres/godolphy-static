@@ -410,6 +410,15 @@ def main_html(p):
 </main>'''
 
 
+# Sign-up door per page (?entrada=…). The page's own buttons go straight to the app (data-gd-direct, lands on
+# the calculator); the menu and footer keep the quick modal, which sends the entrada of the link it was opened from.
+ENTRY = {'calculadora-de-precios': 'calculadora'}
+
+
+def add_entry(s, entrada, direct):
+    return s.replace(f'href="{SIGNUP}"', f'href="{SIGNUP}?entrada={entrada}"' + (' data-gd-direct' if direct else ''))
+
+
 def build_page(chrome, p):
     url = f"{BASE}/funcionalidades/{p['slug']}/"
     s = chrome
@@ -434,6 +443,11 @@ def build_page(chrome, p):
     ]
     s = s.replace('</head>', ''.join(keep) + ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld) + '</head>', 1)
     s = re.sub(r'<main>.*?</main>', lambda m: main_html(p), s, count=1, flags=re.S)
+    if p['slug'] in ENTRY:
+        # Page buttons go straight to the app; the menu and footer links (font-size:14px) keep the quick modal.
+        e = ENTRY[p['slug']]
+        s = re.sub(r'<a href="' + re.escape(SIGNUP) + r'"([^>]*)>',
+                   lambda m: add_entry(m.group(0), e, 'font-size:14px' not in m.group(1)), s)
     os.makedirs(f"funcionalidades/{p['slug']}", exist_ok=True)
     open(f"funcionalidades/{p['slug']}/index.html", 'w', encoding='utf-8').write(s)
     return url

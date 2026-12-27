@@ -109,7 +109,17 @@
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
 
+  // Door of the sign-up (?entrada=… on the link that opened the modal, else on the page URL), 27/12/2026
+  var entrada = '';
+  function entryOf(e) {
+    try {
+      var a = e && e.target && e.target.closest && e.target.closest('a[href]');
+      var v = a ? new URL(a.href).searchParams.get('entrada') : null;
+      return (v || new URLSearchParams(location.search).get('entrada') || '').slice(0, 32);
+    } catch (x) { return ''; }
+  }
   function open(e) {
+    entrada = entryOf(e);
     if (e && e.preventDefault) e.preventDefault();
     if (!root) build();
     lastFocus = document.activeElement;
@@ -167,6 +177,7 @@
       utm_source: u.utm_source || '', utm_medium: u.utm_medium || '', utm_campaign: u.utm_campaign || '', utm_content: u.utm_content || '',
       referrer: document.referrer || '', website: hpIn.value || ''
     };
+    if (entrada) body.entrada = entrada;
     if (c) body.country = c;
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { s: r.status, d: d || {} }; }); })
