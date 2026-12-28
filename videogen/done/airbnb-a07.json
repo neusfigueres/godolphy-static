@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/airbnb-a07.mp4",
+  "model": "kling-v3",
+  "prompt": "The massage therapist smooths the cream towel on the massage table with both hands, looks up and smiles; the leaves sway gently and the sunlight shimmers through the window. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text, no music, no speech.",
+  "frames": [
+    "imagegen/airbnb/a07.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 112,
+      "billing_status": "settled",
+      "completed": 1798493373,
+      "cost": 0.448,
+      "created": 1798493261,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAZ8TKZH02VNKTGEDSNMKZF4",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798752573,
+            "url": [
+              "https://getapib.org/video/9998201506630913-8b6eaee6-bdb6-4eae-89db-7ec7b6db4559-video_task_01MAZ8TKZH02VNKTGEDSNMKZF4.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}
