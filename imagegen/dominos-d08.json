@@ -1,0 +1,15 @@
+{
+ "out": "imagegen/dominos/d08.png",
+ "model": "gpt-image-2-ext",
+ "prompt": "Flat 2D editorial illustration in exactly the same style, palette and grain as the reference images: cream background, deep violet and lime green palette, dark ink outlines. Vertical 9:16. Close-up inside the barbershop of the reference: the barber's hand holds a big round purple stopwatch with a blank dial, one hand and a lime sector, glowing slightly; blurred barber chairs behind. The top third of the image is empty calm cream space. Natural correct hands with five fingers. No text, no letters, no numbers, no logos.",
+ "size": "9:16",
+ "ref_files": [
+  "imagegen/dominos/d07.png",
+  "imagegen/ritz/r12.jpg",
+  "imagegen/zappos/p09.jpg"
+ ],
+ "extra": {
+  "resolution": "2K"
+ },
+ "no_style": true
+}
