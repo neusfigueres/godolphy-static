@@ -1,0 +1,14 @@
+{
+ "out": "imagegen/airbnb/a07_grok.png",
+ "model": "grok-imagine-image-quality",
+ "prompt": "Flat 2D editorial illustration in exactly the same style, palette and grain as the reference images: cream background, deep violet and lime green palette, dark ink outlines. Vertical 9:16. A small modern massage room with arches: a massage table with a cream towel and a lime rolled towel, a big window with soft morning daylight, plants, a hanging lamp, a small shelf with oil bottles. The massage therapist (a woman in her thirties, dark hair in a low bun, plain black tunic and black trousers) stands beside the table smiling warmly. The top third of the image is empty calm cream space. Natural correct hands with five fingers. No text, no letters, no numbers, no logos.",
+ "image_urls": [
+  "https://raw.githubusercontent.com/neusfigueres/godolphy-static/main/imagegen/ritz/r12.jpg",
+  "https://raw.githubusercontent.com/neusfigueres/godolphy-static/main/imagegen/zappos/p09.jpg"
+ ],
+ "extra": {
+  "aspect_ratio": "9:16",
+  "resolution": "2k"
+ },
+ "no_style": true
+}
