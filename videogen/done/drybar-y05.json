@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/drybar-y05.mp4",
+  "model": "kling-v3",
+  "prompt": "The products on the shelves glow brighter, golden coins shimmer and a few more coins drop softly onto the piles, sparkles twinkle, leaves sway. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/drybar/y05.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 152,
+      "billing_status": "settled",
+      "completed": 1798478542,
+      "cost": 0.448,
+      "created": 1798478390,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAYTMRTVQ53RN0KBR5JJWDET",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798737742,
+            "url": [
+              "https://getapib.org/video/9998201521461742-53c8cc79-24be-44a8-8170-16473efe2344-video_task_01MAYTMRTVQ53RN0KBR5JJWDET.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

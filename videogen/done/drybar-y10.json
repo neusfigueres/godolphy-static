@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/drybar-y10.mp4",
+  "model": "kling-v3",
+  "prompt": "The hairdresser presses the lime star onto the first row of the menu board, the row lights up with a glow, she steps back slightly and smiles proudly. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/drybar/y10.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 143,
+      "billing_status": "settled",
+      "completed": 1798478688,
+      "cost": 0.448,
+      "created": 1798478545,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAYTSGNWDJGBMCP997YZA96Y",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798737888,
+            "url": [
+              "https://getapib.org/video/9998201521315285-921a167c-cd77-47a0-b978-f1ba0501d507-video_task_01MAYTSGNWDJGBMCP997YZA96Y.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

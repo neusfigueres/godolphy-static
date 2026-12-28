@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/dominos-d06.mp4",
+  "model": "kling-v3",
+  "prompt": "The out-of-breath rider offers the open pizza box to the woman with an apologetic smile, she claps her hands happily, steam rises from the pizza. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/dominos/d06.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 151,
+      "billing_status": "settled",
+      "completed": 1798477885,
+      "cost": 0.448,
+      "created": 1798477734,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAYT0R6JT0T87SE40YXF6XG2",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798737085,
+            "url": [
+              "https://getapib.org/video/9998201522118961-7947e2f7-c612-4966-ac88-f1dd03c83dea-video_task_01MAYT0R6JT0T87SE40YXF6XG2.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

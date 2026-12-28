@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/dominos-d11.mp4",
+  "model": "kling-v3",
+  "prompt": "The barber combs and snips the client's hair with small precise scissor movements, tiny hair clippings fall; the hand of the stopwatch on the counter turns clockwise. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/dominos/d11.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 171,
+      "billing_status": "settled",
+      "completed": 1798478238,
+      "cost": 0.448,
+      "created": 1798478067,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAYTAY3VRR0C9XG08K7PHZV7",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798737438,
+            "url": [
+              "https://getapib.org/video/9998201521765172-76c14ea7-7fe5-43eb-93c9-fd8efd401c3b-video_task_01MAYTAY3VRR0C9XG08K7PHZV7.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

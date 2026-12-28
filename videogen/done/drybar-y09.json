@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/drybar-y09.mp4",
+  "model": "kling-v3",
+  "prompt": "The salon owner lifts the glowing hair dryer card a little higher and looks at it delighted, the star above it shines and the lime rays pulse; the other cards stay still. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/drybar/y09.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 152,
+      "billing_status": "settled",
+      "completed": 1798478697,
+      "cost": 0.448,
+      "created": 1798478545,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAYTSG6FEWH3MNFQ0JEK3Q6M",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798737897,
+            "url": [
+              "https://getapib.org/video/9998201521305654-6f2cb8a7-56ca-4d38-a7f3-a3c5ab6d3d24-video_task_01MAYTSG6FEWH3MNFQ0JEK3Q6M.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

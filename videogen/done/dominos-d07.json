@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/dominos-d07.mp4",
+  "model": "kling-v3",
+  "prompt": "The barber smiles, nods gently and lifts his chin with pride, arms staying crossed; the hanging lamps sway slightly and leaves move. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/dominos/d07.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 156,
+      "billing_status": "settled",
+      "completed": 1798477900,
+      "cost": 0.448,
+      "created": 1798477744,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAYT11W2VDPZ14KEQH893A8Z",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798737100,
+            "url": [
+              "https://getapib.org/video/9998201522103459-8be38823-fe4b-4656-ab35-7c2dc45b7378-video_task_01MAYT11W2VDPZ14KEQH893A8Z.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

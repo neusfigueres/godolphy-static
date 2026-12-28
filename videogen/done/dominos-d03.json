@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/dominos-d03.mp4",
+  "model": "kling-v3",
+  "prompt": "The delivery rider speeds along on the scooter, wheels spinning, the street scrolling past behind him, dust puffs; the single hand of the giant stopwatch behind him turns steadily clockwise. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/dominos/d03.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 122,
+      "billing_status": "settled",
+      "completed": 1798477731,
+      "cost": 0.448,
+      "created": 1798477609,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAYSWY1KHT8TSFE4JS4E9KZE",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798736931,
+            "url": [
+              "https://getapib.org/video/9998201522272423-015ecb99-6117-47d4-9dad-93d21971aff5-video_task_01MAYSWY1KHT8TSFE4JS4E9KZE.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

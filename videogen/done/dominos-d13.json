@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/dominos-d13.mp4",
+  "model": "kling-v3",
+  "prompt": "The hand raises the phone slightly towards us, the lime speech bubble on the phone screen pops gently and then the one on the mirror pops too; the barber nods smiling. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/dominos/d13.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 141,
+      "billing_status": "settled",
+      "completed": 1798478380,
+      "cost": 0.448,
+      "created": 1798478239,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAYTG5J1HAPE898RD2CKKFNX",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798737580,
+            "url": [
+              "https://getapib.org/video/9998201521623637-658482d8-4b68-461c-893c-a2bf03597907-video_task_01MAYTG5J1HAPE898RD2CKKFNX.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

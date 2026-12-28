@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/dominos-d04.mp4",
+  "model": "kling-v3",
+  "prompt": "The little scooters ride along the dotted routes around the globe, the globe turns very slowly, the location pins bounce gently, sparkles twinkle. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/dominos/d04.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 133,
+      "billing_status": "settled",
+      "completed": 1798477741,
+      "cost": 0.448,
+      "created": 1798477608,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MAYSWXZ67HWM2T3X3KVF0E2D",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798736941,
+            "url": [
+              "https://getapib.org/video/9998201522263055-22511bc7-d96a-4052-bfbb-8ba5b291273a-video_task_01MAYSWXZ67HWM2T3X3KVF0E2D.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}
