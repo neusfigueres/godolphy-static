@@ -1,0 +1,14 @@
+{
+ "out": "imagegen/detalle/g07.png",
+ "model": "gpt-image-2-ext",
+ "prompt": "Flat 2D editorial illustration in exactly the same style, palette and grain as the reference images: cream background, deep violet and lime green palette, dark ink outlines. Vertical 9:16. A modern warm nail salon with arches, a shelf of nail polish bottles, plants and a hanging lamp. The nail technician (a woman in her thirties, dark wavy hair in a low ponytail, plain black tunic) sits at a manicure table filing the nails of a client (a woman with a short violet bob and a lime sweater) who is telling a story, laughing; the nail technician listens attentively, smiling, looking at her face. Manicure lamp, files and polish on the table. The top third of the image is empty calm cream space. Natural correct hands with five fingers. No text, no letters, no numbers, no logos.",
+ "size": "9:16",
+ "ref_files": [
+  "imagegen/ritz/r12.jpg",
+  "imagegen/zappos/p09.jpg"
+ ],
+ "extra": {
+  "resolution": "2K"
+ },
+ "no_style": true
+}
