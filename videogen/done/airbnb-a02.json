@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/airbnb-a02.mp4",
+  "model": "kling-v3",
+  "prompt": "The three worried founders sigh around the table: the one in the hoodie rubs his head, the woman lowers her eyes, the one with glasses taps his chin; a curtain of night light flickers softly, leaves sway. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/airbnb/a02.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 141,
+      "billing_status": "settled",
+      "completed": 1798541520,
+      "cost": 0.448,
+      "created": 1798541379,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB0PQ23J328T1HF1FJWQG5FH",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798800720,
+            "url": [
+              "https://getapib.org/video/9998201458481502-1db9f15f-3c52-41fe-a1ee-baa8e1feae0d-video_task_01MB0PQ23J328T1HF1FJWQG5FH.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/airbnb-a11.mp4",
+  "model": "kling-v3",
+  "prompt": "The therapist opens her eyes, looks at us and smiles warmly, tilting her head slightly, breathing naturally; leaves sway and window light shimmers. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/airbnb/a11.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 140,
+      "billing_status": "settled",
+      "completed": 1798541799,
+      "cost": 0.448,
+      "created": 1798541659,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB0PZK2BBCD8ZK13271BBH5F",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798800999,
+            "url": [
+              "https://getapib.org/video/9998201458201124-68c1758a-7f33-4cbe-9f7d-4b131b29dbb7-video_task_01MB0PZK2BBCD8ZK13271BBH5F.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

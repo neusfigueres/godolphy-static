@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/airbnb-a06.mp4",
+  "model": "kling-v3",
+  "prompt": "The woman scrolls the phone with her thumb, raises an eyebrow, purses her lips and slowly shakes her head unconvinced; leaves sway. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/airbnb/a06.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 130,
+      "billing_status": "settled",
+      "completed": 1798541633,
+      "cost": 0.448,
+      "created": 1798541503,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB0PTTZMGBQYBTSJWQXHFY27",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798800833,
+            "url": [
+              "https://getapib.org/video/9998201458367780-0a3db15b-eee5-4543-bbe7-68c57ceb9281-video_task_01MB0PTTZMGBQYBTSJWQXHFY27.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

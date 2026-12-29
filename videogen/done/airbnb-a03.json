@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/airbnb-a03.mp4",
+  "model": "kling-v3",
+  "prompt": "The two founders lean closer to the laptop, frown and shake their heads slowly, then look at each other with a sudden idea; the photo on the screen stays dark and blurry. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/airbnb/a03.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 119,
+      "billing_status": "settled",
+      "completed": 1798541498,
+      "cost": 0.448,
+      "created": 1798541379,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB0PQ23K2EP4QF5RGYYW00C8",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798800698,
+            "url": [
+              "https://getapib.org/video/9998201458502544-53341c57-5094-4707-add9-4c33b58864b3-video_task_01MB0PQ23K2EP4QF5RGYYW00C8.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/airbnb-a04.mp4",
+  "model": "kling-v3",
+  "prompt": "The founders knock and greet, the smiling woman opens the door a little wider and invites them in with her hand; tree leaves and the lamp light move gently. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/airbnb/a04.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 119,
+      "billing_status": "settled",
+      "completed": 1798541498,
+      "cost": 0.448,
+      "created": 1798541379,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB0PQ23JQ9TCK5YSNXS6RNP0",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798800698,
+            "url": [
+              "https://getapib.org/video/9998201458502786-8fdc7729-a519-41ea-bbca-68a237e1dfc3-video_task_01MB0PQ23JQ9TCK5YSNXS6RNP0.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

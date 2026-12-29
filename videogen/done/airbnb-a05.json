@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/airbnb-a05.mp4",
+  "model": "kling-v3",
+  "prompt": "The founder adjusts the camera and takes a photo with a soft flash of light, sunlight shimmers across the bed, the taller stack of gold coins sparkles. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/airbnb/a05.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 129,
+      "billing_status": "settled",
+      "completed": 1798541632,
+      "cost": 0.448,
+      "created": 1798541503,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB0PTTYAQJWPC62N7VD9THKY",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798800832,
+            "url": [
+              "https://getapib.org/video/9998201458368152-54a9fd13-c724-45f7-b72b-7c400490780e-video_task_01MB0PTTYAQJWPC62N7VD9THKY.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}
