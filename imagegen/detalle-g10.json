@@ -1,0 +1,15 @@
+{
+ "out": "imagegen/detalle/g10.png",
+ "model": "gpt-image-2-ext",
+ "prompt": "Flat 2D editorial illustration in exactly the same style, palette and grain as the reference images: cream background, deep violet and lime green palette, dark ink outlines. Vertical 9:16. Close still life on the manicure table of the nail salon of the reference: a chocolate bar in plain violet paper tied with a lime ribbon, next to a small blank folded cream card with only a drawn four-leaf clover on it, a pencil, a nail polish bottle and a small plant. The top third of the image is empty calm cream space. Natural correct hands with five fingers. No text, no letters, no numbers, no logos.",
+ "size": "9:16",
+ "ref_files": [
+  "imagegen/detalle/g07.png",
+  "imagegen/ritz/r12.jpg",
+  "imagegen/zappos/p09.jpg"
+ ],
+ "extra": {
+  "resolution": "2K"
+ },
+ "no_style": true
+}

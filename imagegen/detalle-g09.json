@@ -1,0 +1,15 @@
+{
+ "out": "imagegen/detalle/g09.png",
+ "model": "gpt-image-2-ext",
+ "prompt": "Flat 2D editorial illustration in exactly the same style, palette and grain as the reference images: cream background, deep violet and lime green palette, dark ink outlines. Vertical 9:16. On the wooden counter of the nail salon of the reference, a tablet on a stand shows a simple day agenda made of plain violet blocks with one single bright glowing lime block with a small star; in front of the tablet exactly three gold coins in a small neat row; the same nail technician leans on the counter with a cup of coffee, looking at it. The top third of the image is empty calm cream space. Natural correct hands with five fingers. No text, no letters, no numbers, no logos.",
+ "size": "9:16",
+ "ref_files": [
+  "imagegen/detalle/g07.png",
+  "imagegen/ritz/r12.jpg",
+  "imagegen/zappos/p09.jpg"
+ ],
+ "extra": {
+  "resolution": "2K"
+ },
+ "no_style": true
+}

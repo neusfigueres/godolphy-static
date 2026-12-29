@@ -1,0 +1,15 @@
+{
+ "out": "imagegen/detalle/g05.png",
+ "model": "gpt-image-2-ext",
+ "prompt": "Flat 2D editorial illustration in exactly the same style, palette and grain as the reference images: cream background, deep violet and lime green palette, dark ink outlines. Vertical 9:16. On a New York street corner at dusk, the restaurant manager (a man in his early thirties, short wavy dark hair, clean shaven, elegant dark violet suit, white shirt, lime tie) (same man as the reference) runs fast, tie flying, towards a small hot dog cart with a lime and violet striped umbrella, where a friendly vendor holds out a hot dog in a paper tray. Brownstone buildings, motion lines. The top third of the image is empty calm cream space. Natural correct hands with five fingers. No text, no letters, no numbers, no logos.",
+ "size": "9:16",
+ "ref_files": [
+  "imagegen/detalle/g04.png",
+  "imagegen/ritz/r12.jpg",
+  "imagegen/zappos/p09.jpg"
+ ],
+ "extra": {
+  "resolution": "2K"
+ },
+ "no_style": true
+}

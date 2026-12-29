@@ -1,0 +1,15 @@
+{
+ "out": "imagegen/detalle/g12.png",
+ "model": "gpt-image-2-ext",
+ "prompt": "Flat 2D editorial illustration in exactly the same style, palette and grain as the reference images: cream background, deep violet and lime green palette, dark ink outlines. Vertical 9:16. At the entrance of the nail salon of the reference, a client (a woman with long violet hair, coat, bag slipping off her shoulder, in a hurry and out of breath) comes in through an arched door and her face lights up, because the same nail technician is already holding out a steaming cup of coffee to her. The top third of the image is empty calm cream space. Natural correct hands with five fingers. No text, no letters, no numbers, no logos.",
+ "size": "9:16",
+ "ref_files": [
+  "imagegen/detalle/g07.png",
+  "imagegen/ritz/r12.jpg",
+  "imagegen/zappos/p09.jpg"
+ ],
+ "extra": {
+  "resolution": "2K"
+ },
+ "no_style": true
+}
