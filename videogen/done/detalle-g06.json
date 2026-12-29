@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/detalle-g06.mp4",
+  "model": "kling-v3",
+  "prompt": "The manager lifts the silver cloche a little higher with a proud smile, light steam rises from the plated hot dog; the four tourists laugh with amazement and clap softly. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/detalle/g06.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing, extra objects appearing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 140,
+      "billing_status": "settled",
+      "completed": 1798552599,
+      "cost": 0.448,
+      "created": 1798552459,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB11963JPSMMMFMMG36D3SY4",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798811799,
+            "url": [
+              "https://getapib.org/video/9998201447402105-fc7f613a-fff2-4b3c-8703-7bc0af7fd8f2-video_task_01MB11963JPSMMMFMMG36D3SY4.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

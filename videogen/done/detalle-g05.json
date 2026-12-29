@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/detalle-g05.mp4",
+  "model": "kling-v3",
+  "prompt": "The manager in the suit runs towards the hot dog cart, tie flapping, and reaches the hot dog that the smiling vendor holds out; the umbrella fringe and tree leaves move in the breeze. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/detalle/g05.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing, extra objects appearing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 252,
+      "billing_status": "settled",
+      "completed": 1798552575,
+      "cost": 0.448,
+      "created": 1798552323,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB1151N5SMHMNHVDFNMP4BET",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798811775,
+            "url": [
+              "https://getapib.org/video/9998201447425586-807efb7b-749e-46b8-90b9-f6bf504eda8d-video_task_01MB1151N5SMHMNHVDFNMP4BET.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

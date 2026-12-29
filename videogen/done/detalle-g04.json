@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/detalle-g04.mp4",
+  "model": "kling-v3",
+  "prompt": "The restaurant manager holding two plates stops, blinks and turns his eyes and head slightly towards the table behind him, listening with a small smile of having an idea; the four tourists behind chat and laugh. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/detalle/g04.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing, extra objects appearing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 132,
+      "billing_status": "settled",
+      "completed": 1798552455,
+      "cost": 0.448,
+      "created": 1798552323,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB1151WFK7TADXQ4R3H4JB2X",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798811655,
+            "url": [
+              "https://getapib.org/video/9998201447547796-82901da5-ac22-41b3-90ef-5c27867c8dfe-video_task_01MB1151WFK7TADXQ4R3H4JB2X.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

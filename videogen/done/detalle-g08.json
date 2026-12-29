@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/detalle-g08.mp4",
+  "model": "kling-v3",
+  "prompt": "The nail technician taps the glowing lime bar on the tablet with her finger, the bar and its small heart glow brighter for a moment, she smiles and nods. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/detalle/g08.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing, extra objects appearing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 110,
+      "billing_status": "settled",
+      "completed": 1798552701,
+      "cost": 0.448,
+      "created": 1798552591,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB11D7CN5HM9JSB3KN4Y47KA",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798811901,
+            "url": [
+              "https://getapib.org/video/9998201447301234-0926995e-a0ee-4d29-bd89-a172f89ceed5-video_task_01MB11D7CN5HM9JSB3KN4Y47KA.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

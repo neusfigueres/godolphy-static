@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/detalle-g07.mp4",
+  "model": "kling-v3",
+  "prompt": "The client in the lime sweater tells a story moving one hand and laughing; the nail technician keeps gently filing her nail, nods and smiles, listening. Lips move naturally. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/detalle/g07.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing, extra objects appearing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 134,
+      "billing_status": "settled",
+      "completed": 1798552715,
+      "cost": 0.448,
+      "created": 1798552581,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB11CWWSB0X9RH91FT7T02JQ",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798811915,
+            "url": [
+              "https://getapib.org/video/9998201447286361-69a96fc8-9795-42b5-ae2a-ea9e1bcc09f3-video_task_01MB11CWWSB0X9RH91FT7T02JQ.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

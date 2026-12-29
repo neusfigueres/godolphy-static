@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/detalle-g10.mp4",
+  "model": "kling-v3",
+  "prompt": "Still life: soft light moves slowly across the chocolate bar and the card with the four-leaf clover, the lime ribbon ends and the plant leaves sway gently, the chocolate foil glints. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/detalle/g10.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing, extra objects appearing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 131,
+      "billing_status": "settled",
+      "completed": 1798552836,
+      "cost": 0.448,
+      "created": 1798552705,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB11GPE9EY3HEQGY5486NV4G",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798812036,
+            "url": [
+              "https://getapib.org/video/9998201447164976-dba5c7d3-74a6-49eb-a096-ba37aba4d3b1-video_task_01MB11GPE9EY3HEQGY5486NV4G.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/detalle-g12.mp4",
+  "model": "kling-v3",
+  "prompt": "The client comes in through the door, her hair and coat settle, she puts her hand on her chest and smiles with surprise; the nail technician holds out the steaming cup of coffee towards her with a big smile. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/detalle/g12.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing, extra objects appearing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 119,
+      "billing_status": "settled",
+      "completed": 1798552840,
+      "cost": 0.448,
+      "created": 1798552721,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB11H5ZG5JHJVD69QC34W4HG",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798812040,
+            "url": [
+              "https://getapib.org/video/9998201447160540-f4d4605e-3aec-447b-87ec-42902c9f2c40-video_task_01MB11H5ZG5JHJVD69QC34W4HG.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}

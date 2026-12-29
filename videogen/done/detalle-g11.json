@@ -1,0 +1,39 @@
+{
+  "out": "videogen/out/detalle-g11.mp4",
+  "model": "kling-v3",
+  "prompt": "The hands gently settle the clothes in the suitcase; the small nail file in the centre glows softly with tiny sparkles, its ribbon moves lightly. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+  "frames": [
+    "imagegen/detalle/g11.jpg"
+  ],
+  "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing, extra objects appearing",
+  "body": {
+    "duration": 5,
+    "mode": "pro",
+    "aspect_ratio": "9:16"
+  },
+  "task": {
+    "code": 200,
+    "data": {
+      "actual_time": 120,
+      "billing_status": "settled",
+      "completed": 1798552839,
+      "cost": 0.448,
+      "created": 1798552719,
+      "credits_cost": 4.48,
+      "estimated_time": 300,
+      "id": "task_01MB11H3VR685VRNHZVH6CHRR0",
+      "progress": 100,
+      "result": {
+        "videos": [
+          {
+            "expires_at": 1798812039,
+            "url": [
+              "https://getapib.org/video/9998201447162223-04b92639-f2c9-4b23-8447-464c68fda2a8-video_task_01MB11H3VR685VRNHZVH6CHRR0.mp4"
+            ]
+          }
+        ]
+      },
+      "status": "completed"
+    }
+  }
+}
