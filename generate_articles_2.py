@@ -186,7 +186,7 @@ build(
     <p><strong>Ventajas:</strong> plan gratuito, marketplace con tráfico real, interfaz muy pulida y fácil de usar, expansión internacional si tienes varios centros en diferentes países.</p>
     <p><strong>Desventajas:</strong> las comisiones del marketplace (2,19% + 0,20€ por transacción) pueden ser muy elevadas en volumen. Sin WhatsApp automático. Sin servicios a domicilio. Sin IA. El soporte en español es limitado.</p>
     <p><strong>Ideal para:</strong> negocios que empiezan y quieren aprovechar el tráfico del marketplace para captar clientes nuevos, o para negocios con bajo volumen que quieren comenzar sin inversión.</p>
-    <p>Lee también nuestra <a href="/alternativa-a-fresha/">comparativa con Fresha</a>.</p>
+    <p>Lee también nuestra <a href="/diferencias-entre-fresha-y-godolphy/">comparativa con Fresha</a>.</p>
 
     <h2>Godolphy — para quién es ideal</h2>
     <p>Godolphy está diseñado para negocios que quieren crecer con datos, reducir no-shows con depósitos, automatizar la comunicación con WhatsApp y ofrecer servicios tanto en local como a domicilio. El copiloto de IA analiza automáticamente la rentabilidad del negocio sin que tengas que exportar datos ni hacer cálculos manuales.</p>
