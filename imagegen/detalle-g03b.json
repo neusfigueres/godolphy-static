@@ -1,0 +1,15 @@
+{
+ "out": "imagegen/detalle/g03b.png",
+ "model": "gpt-image-2-ext",
+ "prompt": "Flat 2D editorial illustration in exactly the same style, palette and grain as the reference images: cream background, deep violet and lime green palette, dark ink outlines. Vertical 9:16. In the elegant restaurant of the reference, close view of the same table with exactly the same four tourists as in the reference: the young woman with dark hair in a bun and lime top, the man with straw hat and lime shirt (now with a camera hanging from his neck), the young woman with long wavy blonde hair and violet top, and the dark-haired man with the violet flowered shirt. They finish dinner; the woman with the bun rests her chin on her hand and daydreams, and a small thought cloud at mid height beside her head contains only a simple hot dog. The top third of the image is empty calm cream space. Natural correct hands with five fingers. No text, no letters, no numbers, no logos.",
+ "size": "9:16",
+ "ref_files": [
+  "imagegen/detalle/g04.png",
+  "imagegen/ritz/r12.jpg",
+  "imagegen/zappos/p09.jpg"
+ ],
+ "extra": {
+  "resolution": "2K"
+ },
+ "no_style": true
+}
