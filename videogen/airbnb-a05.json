@@ -1,0 +1,14 @@
+{
+ "out": "videogen/out/airbnb-a05.mp4",
+ "model": "kling-v3",
+ "prompt": "The founder adjusts the camera and takes a photo with a soft flash of light, sunlight shimmers across the bed, the taller stack of gold coins sparkles. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+ "frames": [
+  "imagegen/airbnb/a05.jpg"
+ ],
+ "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+ "body": {
+  "duration": 5,
+  "mode": "pro",
+  "aspect_ratio": "9:16"
+ }
+}

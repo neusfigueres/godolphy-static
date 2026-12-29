@@ -1,0 +1,14 @@
+{
+ "out": "videogen/out/airbnb-a09.mp4",
+ "model": "kling-v3",
+ "prompt": "The therapist opens the purple door and welcomes with an open hand, the round blank sign swings slightly, the lime awning flutters in the breeze. Flat 2D illustration animation, keep the exact art style, colours and characters of the image. Smooth gentle motion, static camera, no zoom, no cuts, no text.",
+ "frames": [
+  "imagegen/airbnb/a09.jpg"
+ ],
+ "negative_prompt": "text, letters, numbers, logos, zoom, camera shake, distorted faces, extra fingers, morphing",
+ "body": {
+  "duration": 5,
+  "mode": "pro",
+  "aspect_ratio": "9:16"
+ }
+}
