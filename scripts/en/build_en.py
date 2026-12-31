@@ -92,6 +92,16 @@ def build(src, dst, es_path, en_path, T):
         h = h.replace(f'href="https://www.godolphy.com{es}"', f'href="{ROUTES[es]}"')
         h = h.replace(f'content="https://www.godolphy.com{es}"', f'content="https://www.godolphy.com{ROUTES[es]}"')
         h = h.replace(f'"https://www.godolphy.com{es}"', f'"https://www.godolphy.com{ROUTES[es]}"')
+    # Relative images (img/…) live next to the Spanish page: point them there unless the EN folder has its own copy.
+    es_dir = os.path.dirname(src); en_dir = os.path.dirname(dst)
+    def abs_img(m):
+        v = m.group(2)
+        if v.startswith(('/', 'http', 'data:', '#')) or os.path.exists(os.path.join(en_dir, v.split('?')[0])):
+            return m.group(0)
+        if not os.path.exists(os.path.join(es_dir, v.split('?')[0])):
+            return m.group(0)
+        return f'{m.group(1)}="{es_path}{v}"'
+    h = re.sub(r'\b(src|poster)="([^"]+\.(?:png|jpe?g|webp|gif|svg|avif)(?:\?[^"]*)?)"', abs_img, h)
     alt = (f'<link rel="alternate" hreflang="es" href="{BASE}{es_path}" />\n  '
            f'<link rel="alternate" hreflang="en" href="{BASE}{en_path}" />\n  '
            f'<link rel="alternate" hreflang="x-default" href="{BASE}{es_path}" />\n  ')
