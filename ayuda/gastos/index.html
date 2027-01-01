@@ -146,7 +146,7 @@ a.ay-card:hover{border-color:var(--lila);box-shadow:0 6px 20px rgba(98,28,255,.1
 @media(max-width:960px){.ay-wrap{grid-template-columns:1fr;gap:32px}.ay-side{position:static;max-height:none;order:2;border-top:1px solid var(--line);padding-top:24px}}
 @media(max-width:768px){.ay-hero{padding:104px 20px 40px}.ay-hero h1{font-size:30px}.ay-hero p{font-size:15px}.ay-wrap,.ay-index-wrap{padding:36px 20px 64px}.ay-art h2{font-size:24px}.tip{padding:24px 20px 10px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Gastos: sube tus facturas y el extracto del banco", "description": "Sube tus facturas en foto o PDF, o el extracto del banco en Excel o CSV, y la IA registra los gastos de tu salón. Así ves tu beneficio real cada mes.", "dateModified": "2026-10-26", "inLanguage": "es", "mainEntityOfPage": "https://www.godolphy.com/ayuda/gastos/", "publisher": {"@type": "Organization", "name": "Godolphy", "url": "https://www.godolphy.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Gastos: sube tus facturas y el extracto del banco", "description": "Sube tus facturas en foto o PDF, o el extracto del banco en Excel o CSV, y la IA registra los gastos de tu salón. Así ves tu beneficio real cada mes.", "dateModified": "2027-01-01", "inLanguage": "es", "mainEntityOfPage": "https://www.godolphy.com/ayuda/gastos/", "publisher": {"@type": "Organization", "name": "Godolphy", "url": "https://www.godolphy.com"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Centro de ayuda", "item": "https://www.godolphy.com/ayuda/"}, {"@type": "ListItem", "position": 2, "name": "Gastos: sube tus facturas y el extracto del banco", "item": "https://www.godolphy.com/ayuda/gastos/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Por qué el total no coincide con lo que he pagado?", "acceptedAnswer": {"@type": "Answer", "text": "Porque Godolphy suma los gastos sin IVA."}}, {"@type": "Question", "name": "He importado el extracto y el alquiler sale dos veces", "acceptedAnswer": {"@type": "Answer", "text": "Si ya lo tenías como gasto que se repite cada mes, desmarca ese cargo al importar el extracto."}}, {"@type": "Question", "name": "La IA no ha leído bien la factura", "acceptedAnswer": {"@type": "Answer", "text": "Corrige los datos en la ventana de revisión antes de guardar, o después con el lápiz."}}]}</script>
 </head>
@@ -200,7 +200,7 @@ function toggleMobileNav(){
 <p class="ay-crumbs"><a href="/ayuda/">Centro de ayuda</a> › Negocio</p>
 <h1>Gastos: sube tus facturas y el extracto del banco</h1>
 <p>Sube tus facturas o el extracto del banco y la IA los registra por ti. Con tus gastos reales, Godolphy calcula tu beneficio, tus precios y tu plan financiero.</p>
-<p class="ay-meta">Lectura: 5 min · Actualizado el 26 de octubre de 2026</p>
+<p class="ay-meta">Lectura: 5 min · Actualizado el 1 de enero de 2027</p>
 </div></section>
 <div class="ay-wrap">
 <nav class="ay-side" aria-label="Índice del centro de ayuda">
@@ -288,9 +288,10 @@ function toggleMobileNav(){
 <article class="ay-art">
 <h2 id="que-es">Para qué sirve</h2>
 <p>En <strong>Gastos</strong> apuntas lo que te cuesta el salón: alquiler, nóminas, producto, marketing… Con esos datos, Godolphy calcula tu beneficio real en <a href="/ayuda/analisis-ia/">Análisis IA</a>, el coste de cada servicio en <a href="/ayuda/precios/">Precios</a> y lo real de tu <a href="/ayuda/plan-financiero/">Plan financiero</a>.</p>
-<p>Está en el menú <strong>Negocio → Gastos</strong>. Lo tienen los planes <strong>Pro</strong> y <strong>Max</strong>, y también la <a href="/ayuda/prueba-gratuita/">prueba gratuita</a>. Con el plan Solo verás «Disponible en los planes Pro y Max». Solo lo ven los administradores del salón; la recepcionista no.</p>
+<p>Está en el menú <strong>Negocio → Gastos</strong>. Lo tienen los planes <strong>Pro</strong> y <strong>Max</strong>, y también la <a href="/ayuda/prueba-gratuita/">prueba gratuita</a>. Con el plan Solo verás «Disponible en los planes Pro y Max». Solo lo ven los administradores del salón; recepción no.</p>
 <figure class="shot has-img"><img src="/ayuda/img/gastos-lista.jpg" width="800" height="655" alt="Negocio → Gastos" loading="lazy"/><figcaption>Negocio → Gastos</figcaption></figure>
 
+<p>Si el mes que miras no tiene ningún gasto, no verás el resumen ni las categorías a 0 €, solo los botones para subir tus facturas, importar el extracto o añadir un gasto. El resumen aparece en cuanto guardas el primero.</p>
 <p>Arriba eliges el <strong>Mes</strong>. Verás el total del mes <strong>sin IVA</strong>, repartido en cinco categorías: Equipo, Alquiler y suministros, Producto y material, Otros gastos y Marketing. Debajo, en <strong>Detalle</strong>, cada gasto con su proveedor, fecha, categoría y origen (Factura, Banco o Manual).</p>
 <div class="callout">
   <strong>Lo que cuenta es la base, sin IVA</strong>
@@ -306,6 +307,7 @@ function toggleMobileNav(){
   <li>Pulsa <strong>Guardar</strong>.</li>
 </ol>
 <figure class="shot has-img"><img src="/ayuda/img/gastos-revisar-factura.jpg" width="481" height="787" alt="Revisar una factura leída por la IA" loading="lazy"/><figcaption>Revisar una factura leída por la IA</figcaption></figure>
+<p>También puedes subir facturas y nóminas desde la <a href="/ayuda/precios/#paso-gastos">calculadora de precios</a>, sin salir de ella: se guardan aquí igual.</p>
 <p>El archivo original queda guardado: ábrelo cuando quieras con el icono <strong>Ver archivo</strong> del gasto.</p>
 
 <h2 id="extracto">Importar el extracto del banco</h2>
